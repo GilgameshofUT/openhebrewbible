@@ -18,10 +18,16 @@ export function useReadingPosition(
   setBook: (book: Book) => void,
   setChapter: (chapter: number) => void,
   setPendingReference: (reference: PendingReference) => void,
+  restore = true,
 ) {
   const [restored, setRestored] = useState(false)
 
   useEffect(() => {
+    // Passage URLs carry their own position, so there is nothing to restore.
+    if (!restore) {
+      setRestored(true)
+      return
+    }
     setRestored(true)
     const saved = window.localStorage.getItem(STORAGE_KEY)
     if (!saved) return

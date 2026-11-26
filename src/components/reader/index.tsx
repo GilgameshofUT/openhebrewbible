@@ -1,7 +1,8 @@
 'use client'
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { books, findBook, loadChapter, loadLexiconEntry, loadPlacesForLexicon, parseReference, type Book, type GeoPlace, type LexiconEntry, type Verse, type Word } from '@/data/tanakh'
+import { books, findBook, getBookById, loadChapter, loadLexiconEntry, loadPlacesForLexicon, parseReference, type Book, type GeoPlace, type LexiconEntry, type Verse, type Word } from '@/data/tanakh'
+import { passagePath, passageTitle } from '@/lib/passage'
 import { ChapterResources } from './chapter-resources'
 import { ContextBar, NavigationDrawer, ReaderToolbar, TopBar } from './chrome'
 import { ImageViewer, NoteModal, OccurrencesModal } from './modals'
@@ -14,11 +15,24 @@ import { useKaraoke } from './use-karaoke'
 import { useNotes } from './use-notes'
 import { useReadingPosition } from './use-reading-position'
 
-export default function Reader() {
-  const [book, setBook] = useState<Book>(books[0])
-  const [chapter, setChapter] = useState(1)
-  const [verses, setVerses] = useState<Verse[]>([])
-  const [chapterLoading, setChapterLoading] = useState(true)
+export default function Reader({
+  initialBookId,
+  initialChapter,
+  initialVerse,
+  initialVerses,
+  syncUrl = false,
+}: {
+  initialBookId?: string
+  initialChapter?: number
+  initialVerse?: number
+  initialVerses?: Verse[]
+  syncUrl?: boolean
+} = {}) {
+  const initialBook = (initialBookId ? getBookById(initialBookId) : undefined) ?? books[0]
+  const [book, setBook] = useState<Book>(initialBook)
+  const [chapter, setChapter] = useState(initialChapter ?? 1)
+  const [verses, setVerses] = useState<Verse[]>(initialVerses ?? [])
+  const [chapterLoading, setChapterLoading] = useState(initialVerses === undefined)
 
   const [selectedWord, setSelectedWord] = useState<Word | null>(null)
   const [selectedEntry, setSelectedEntry] = useState<LexiconEntry | null>(null)
@@ -34,7 +48,9 @@ export default function Reader() {
   const [occurrencesLoading, setOccurrencesLoading] = useState(false)
   const [pendingOccurrence, setPendingOccurrence] = useState<Occurrence | null>(null)
 
-  const [pendingReference, setPendingReference] = useState<PendingReference | null>(null)
+  const [pendingReference, setPendingReference] = useState<PendingReference | null>(
+    initialVerse ? { bookId: initialBook.id, chapter: initialChapter ?? 1, verse: initialVerse } : null,
+  )
   const [referenceQuery, setReferenceQuery] = useState('')
   const [query, setQuery] = useState('')
   const [menuOpen, setMenuOpen] = useState(false)
@@ -61,9 +77,26 @@ export default function Reader() {
     return map
   }, {}), [verses, verseStartById])
   const { chapterNotes, verseNotes, lemmaNotes, loadLemmaNotes } = useNotes(book.id, chapter)
-  useReadingPosition(book, chapter, setBook, setChapter, setPendingReference)
+  // A passage URL always wins over the stored position; the stored position
+  // is only restored on the root page, which passes no initial book.
+  useReadingPosition(book, chapter, setBook, setChapter, setPendingReference, initialBookId === undefined)
+
+  // Server-rendered chapters arrive with their verses, so the first effect run
+  // must not refetch (and flash "Loading chapter…") for the same passage.
+  const initialKeyRef = useRef(initialVerses ? `${initialBook.id}:${initialChapter ?? 1}:jps` : null)
+
+  // Keep the address bar shareable: every navigation updates the passage URL.
+  useEffect(() => {
+    if (!syncUrl || typeof window === 'undefined') return
+    window.history.replaceState(null, '', passagePath(book.id, chapter))
+    document.title = passageTitle(book, chapter)
+  }, [syncUrl, book, chapter])
 
   useEffect(() => {
+    if (initialKeyRef.current === `${book.id}:${chapter}:${translation}`) {
+      initialKeyRef.current = null
+      return
+    }
     let active = true
     setChapterLoading(true)
     loadChapter(book.id, chapter, translation).then((loaded) => {

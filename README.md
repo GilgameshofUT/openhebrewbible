@@ -222,10 +222,12 @@ Known gap: a chapter renders hundreds of word buttons, each a tab stop. Roving
 
 ## Known gaps
 
-- **Passages are not URL-addressable.** Book and chapter live in component state
-  and `localStorage`, so a passage cannot be linked or shared, and the back
-  button does not navigate. Moving to `/[book]/[chapter]` is the main outstanding
-  feature.
+- **Passages are URL-addressable and indexed.** Every chapter lives at
+  `/[book]/[chapter]` (929 pages), server-rendered with a per-chapter title,
+  description and canonical URL, plus `/sitemap.xml` and `/robots.txt`. The
+  reader still resumes the stored position on `/`, and navigation keeps the
+  address bar in sync via `replaceState`. Back-button history across chapters
+  is not yet implemented.
 - **`npm audit` reports advisories** in the pinned Next release and in the
   dev-only esbuild used by Vitest. Both need a deliberate upgrade pass.
 - **Occurrence results are capped at 500** per lemma with no paging.
