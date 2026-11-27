@@ -4,8 +4,1813 @@
   "citationConverter": "https://github.com/GilgameshofUT/Hebrew-Citation-Converter",
   "sourceReferenceSystem": "christian",
   "targetReferenceSystem": "jewish",
-  "crawledAt": "2026-08-13T20:59:24.574Z",
+  "crawledAt": "2026-11-27T17:47:52.542559Z",
   "resources": [
+    {
+      "id": "youtube:video:ZmsT_uv1rS4",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=ZmsT_uv1rS4",
+      "embedUrl": "https://www.youtube.com/embed/ZmsT_uv1rS4",
+      "title": "Nehemiah 6:18",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:6:18"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 6:18"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 6:18."
+    },
+    {
+      "id": "youtube:video:IiSJYi1dW9E",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=IiSJYi1dW9E",
+      "embedUrl": "https://www.youtube.com/embed/IiSJYi1dW9E",
+      "title": "Nehemiah 6:17",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:6:17"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 6:17"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 6:17."
+    },
+    {
+      "id": "youtube:video:GG0iOM6Ofqk",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=GG0iOM6Ofqk",
+      "embedUrl": "https://www.youtube.com/embed/GG0iOM6Ofqk",
+      "title": "Nehemiah 6:16b",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:6:16"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 6:16b"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 6:16b."
+    },
+    {
+      "id": "youtube:video:4HoPajWI8-4",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=4HoPajWI8-4",
+      "embedUrl": "https://www.youtube.com/embed/4HoPajWI8-4",
+      "title": "Nehemiah 6:16a",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:6:16"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 6:16a"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 6:16a."
+    },
+    {
+      "id": "youtube:video:J4yUpWXTyFE",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=J4yUpWXTyFE",
+      "embedUrl": "https://www.youtube.com/embed/J4yUpWXTyFE",
+      "title": "Nehemiah 6:15",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:6:15"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 6:15"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 6:15."
+    },
+    {
+      "id": "youtube:video:u6g2478Q2z4",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=u6g2478Q2z4",
+      "embedUrl": "https://www.youtube.com/embed/u6g2478Q2z4",
+      "title": "Free Hebrew Learning App from Lingua Deo Gloria",
+      "targetType": "unmapped",
+      "targets": [],
+      "status": "review",
+      "mappingMethod": "title-review",
+      "sourceReferences": [],
+      "flags": [],
+      "notes": "No canonical verse reference parsed from title."
+    },
+    {
+      "id": "youtube:video:kHKltvI8YzM",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=kHKltvI8YzM",
+      "embedUrl": "https://www.youtube.com/embed/kHKltvI8YzM",
+      "title": "Nehemiah 6:14",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:6:14"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 6:14"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 6:14."
+    },
+    {
+      "id": "youtube:video:n6lyR-pHa0I",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=n6lyR-pHa0I",
+      "embedUrl": "https://www.youtube.com/embed/n6lyR-pHa0I",
+      "title": "Nehemiah 6:13",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:6:13"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 6:13"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 6:13."
+    },
+    {
+      "id": "youtube:video:Wkj-grGZiAY",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=Wkj-grGZiAY",
+      "embedUrl": "https://www.youtube.com/embed/Wkj-grGZiAY",
+      "title": "Nehemiah 6:12",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:6:12"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 6:12"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 6:12."
+    },
+    {
+      "id": "youtube:video:UVvdQF1NVxw",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=UVvdQF1NVxw",
+      "embedUrl": "https://www.youtube.com/embed/UVvdQF1NVxw",
+      "title": "Nehemiah 6:11",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:6:11"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 6:11"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 6:11."
+    },
+    {
+      "id": "youtube:video:1A7SWLDlcVc",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=1A7SWLDlcVc",
+      "embedUrl": "https://www.youtube.com/embed/1A7SWLDlcVc",
+      "title": "Nehemiah 6:10",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:6:10"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 6:10"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 6:10."
+    },
+    {
+      "id": "youtube:video:1JhFC3B7x9M",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=1JhFC3B7x9M",
+      "embedUrl": "https://www.youtube.com/embed/1JhFC3B7x9M",
+      "title": "God’s Ancient Library: Explore Hebrew Scrolls",
+      "targetType": "unmapped",
+      "targets": [],
+      "status": "review",
+      "mappingMethod": "title-review",
+      "sourceReferences": [],
+      "flags": [],
+      "notes": "No canonical verse reference parsed from title."
+    },
+    {
+      "id": "youtube:video:rExH2vICTvY",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=rExH2vICTvY",
+      "embedUrl": "https://www.youtube.com/embed/rExH2vICTvY",
+      "title": "Nehemiah 6:9",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:6:9"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 6:9"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 6:9."
+    },
+    {
+      "id": "youtube:video:Zzd3KJc6ZiQ",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=Zzd3KJc6ZiQ",
+      "embedUrl": "https://www.youtube.com/embed/Zzd3KJc6ZiQ",
+      "title": "Nehemiah 6:8",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:6:8"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 6:8"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 6:8."
+    },
+    {
+      "id": "youtube:video:cbK6oMzBd3Y",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=cbK6oMzBd3Y",
+      "embedUrl": "https://www.youtube.com/embed/cbK6oMzBd3Y",
+      "title": "Nehemiah 6:7",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:6:7"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 6:7"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 6:7."
+    },
+    {
+      "id": "youtube:video:SleDPUkjDFQ",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=SleDPUkjDFQ",
+      "embedUrl": "https://www.youtube.com/embed/SleDPUkjDFQ",
+      "title": "Nehemiah 6:6",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:6:6"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 6:6"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 6:6."
+    },
+    {
+      "id": "youtube:video:rfqf6vbA6NY",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=rfqf6vbA6NY",
+      "embedUrl": "https://www.youtube.com/embed/rfqf6vbA6NY",
+      "title": "Nehemiah 6:5",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:6:5"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 6:5"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 6:5."
+    },
+    {
+      "id": "youtube:video:cJMKh4wgFd8",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=cJMKh4wgFd8",
+      "embedUrl": "https://www.youtube.com/embed/cJMKh4wgFd8",
+      "title": "Daily Dose of Hebrew in Portuguese",
+      "targetType": "unmapped",
+      "targets": [],
+      "status": "review",
+      "mappingMethod": "title-review",
+      "sourceReferences": [],
+      "flags": [],
+      "notes": "No canonical verse reference parsed from title."
+    },
+    {
+      "id": "youtube:video:4dSyYS2Z7gg",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=4dSyYS2Z7gg",
+      "embedUrl": "https://www.youtube.com/embed/4dSyYS2Z7gg",
+      "title": "Nehemiah 6:4",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:6:4"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 6:4"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 6:4."
+    },
+    {
+      "id": "youtube:video:2GqGdGxRcbE",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=2GqGdGxRcbE",
+      "embedUrl": "https://www.youtube.com/embed/2GqGdGxRcbE",
+      "title": "Nehemiah 6:3",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:6:3"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 6:3"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 6:3."
+    },
+    {
+      "id": "youtube:video:NcySF5n6JKo",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=NcySF5n6JKo",
+      "embedUrl": "https://www.youtube.com/embed/NcySF5n6JKo",
+      "title": "Nehemiah 6:2",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:6:2"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 6:2"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 6:2."
+    },
+    {
+      "id": "youtube:video:ENZJViuxwaQ",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=ENZJViuxwaQ",
+      "embedUrl": "https://www.youtube.com/embed/ENZJViuxwaQ",
+      "title": "Nehemiah 6:1",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:6:1"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 6:1"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 6:1."
+    },
+    {
+      "id": "youtube:video:Dqn_2BXwILc",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=Dqn_2BXwILc",
+      "embedUrl": "https://www.youtube.com/embed/Dqn_2BXwILc",
+      "title": "Nehemiah 5:19",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:5:19"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 5:19"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 5:19."
+    },
+    {
+      "id": "youtube:video:MBo90X0K3yU",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=MBo90X0K3yU",
+      "embedUrl": "https://www.youtube.com/embed/MBo90X0K3yU",
+      "title": "Proverbs 4:11",
+      "targetType": "verse",
+      "targets": [
+        "verse:prov:4:11"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Proverbs 4:11"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Proverbs 4:11."
+    },
+    {
+      "id": "youtube:video:tjfsoHzIqFo",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=tjfsoHzIqFo",
+      "embedUrl": "https://www.youtube.com/embed/tjfsoHzIqFo",
+      "title": "Nehemiah 5:18b",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:5:18"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 5:18b"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 5:18b."
+    },
+    {
+      "id": "youtube:video:20JwvFvq6Qc",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=20JwvFvq6Qc",
+      "embedUrl": "https://www.youtube.com/embed/20JwvFvq6Qc",
+      "title": "Nehemiah 5:18a",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:5:18"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 5:18a"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 5:18a."
+    },
+    {
+      "id": "youtube:video:en9aNYC83M4",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=en9aNYC83M4",
+      "embedUrl": "https://www.youtube.com/embed/en9aNYC83M4",
+      "title": "Nehemiah 5:17",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:5:17"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 5:17"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 5:17."
+    },
+    {
+      "id": "youtube:video:QJRKCdhPY9M",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=QJRKCdhPY9M",
+      "embedUrl": "https://www.youtube.com/embed/QJRKCdhPY9M",
+      "title": "Nehemiah 5:16",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:5:16"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 5:16"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 5:16."
+    },
+    {
+      "id": "youtube:video:8yI1y4l8JVk",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=8yI1y4l8JVk",
+      "embedUrl": "https://www.youtube.com/embed/8yI1y4l8JVk",
+      "title": "Nehemiah 5:15",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:5:15"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 5:15"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 5:15."
+    },
+    {
+      "id": "youtube:video:ldRuUXKVKy0",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=ldRuUXKVKy0",
+      "embedUrl": "https://www.youtube.com/embed/ldRuUXKVKy0",
+      "title": "Proverbs 4:10",
+      "targetType": "verse",
+      "targets": [
+        "verse:prov:4:10"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Proverbs 4:10"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Proverbs 4:10."
+    },
+    {
+      "id": "youtube:video:IklnYLSxBSc",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=IklnYLSxBSc",
+      "embedUrl": "https://www.youtube.com/embed/IklnYLSxBSc",
+      "title": "Nehemiah 5:14",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:5:14"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 5:14"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 5:14."
+    },
+    {
+      "id": "youtube:video:WHIHhQAcyrI",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=WHIHhQAcyrI",
+      "embedUrl": "https://www.youtube.com/embed/WHIHhQAcyrI",
+      "title": "Nehemiah 5:13b",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:5:13"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 5:13b"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 5:13b."
+    },
+    {
+      "id": "youtube:video:iM_p1t4yXZ4",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=iM_p1t4yXZ4",
+      "embedUrl": "https://www.youtube.com/embed/iM_p1t4yXZ4",
+      "title": "Nehemiah 5:13a",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:5:13"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 5:13a"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 5:13a."
+    },
+    {
+      "id": "youtube:video:lZpNU9iWldk",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=lZpNU9iWldk",
+      "embedUrl": "https://www.youtube.com/embed/lZpNU9iWldk",
+      "title": "Nehemiah 5:12",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:5:12"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 5:12"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 5:12."
+    },
+    {
+      "id": "youtube:video:Mv3YL7AqNw0",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=Mv3YL7AqNw0",
+      "embedUrl": "https://www.youtube.com/embed/Mv3YL7AqNw0",
+      "title": "Nehemiah 5:11",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:5:11"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 5:11"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 5:11."
+    },
+    {
+      "id": "youtube:video:nbF26g2pqvE",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=nbF26g2pqvE",
+      "embedUrl": "https://www.youtube.com/embed/nbF26g2pqvE",
+      "title": "Proverbs 4:9",
+      "targetType": "verse",
+      "targets": [
+        "verse:prov:4:9"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Proverbs 4:9"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Proverbs 4:9."
+    },
+    {
+      "id": "youtube:video:Eu89elPb1iA",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=Eu89elPb1iA",
+      "embedUrl": "https://www.youtube.com/embed/Eu89elPb1iA",
+      "title": "Nehemiah 5:10",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:5:10"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 5:10"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 5:10."
+    },
+    {
+      "id": "youtube:video:cD0nJVDe2CM",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=cD0nJVDe2CM",
+      "embedUrl": "https://www.youtube.com/embed/cD0nJVDe2CM",
+      "title": "Nehemiah 5:9",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:5:9"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 5:9"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 5:9."
+    },
+    {
+      "id": "youtube:video:6AKiewfah7U",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=6AKiewfah7U",
+      "embedUrl": "https://www.youtube.com/embed/6AKiewfah7U",
+      "title": "Nehemiah 5:8b",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:5:8"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 5:8b"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 5:8b."
+    },
+    {
+      "id": "youtube:video:bvF1Diai9_Y",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=bvF1Diai9_Y",
+      "embedUrl": "https://www.youtube.com/embed/bvF1Diai9_Y",
+      "title": "Nehemiah 5:8a",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:5:8"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 5:8a"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 5:8a."
+    },
+    {
+      "id": "youtube:video:PQuhw77YiZc",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=PQuhw77YiZc",
+      "embedUrl": "https://www.youtube.com/embed/PQuhw77YiZc",
+      "title": "Nehemiah 5:7b",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:5:7"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 5:7b"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 5:7b."
+    },
+    {
+      "id": "youtube:video:71RDBXe5JKk",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=71RDBXe5JKk",
+      "embedUrl": "https://www.youtube.com/embed/71RDBXe5JKk",
+      "title": "Proverbs 4:8",
+      "targetType": "verse",
+      "targets": [
+        "verse:prov:4:8"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Proverbs 4:8"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Proverbs 4:8."
+    },
+    {
+      "id": "youtube:video:yQR_LKzyXYo",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=yQR_LKzyXYo",
+      "embedUrl": "https://www.youtube.com/embed/yQR_LKzyXYo",
+      "title": "Nehemiah 5:7a",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:5:7"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 5:7a"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 5:7a."
+    },
+    {
+      "id": "youtube:video:SsYoIySuLco",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=SsYoIySuLco",
+      "embedUrl": "https://www.youtube.com/embed/SsYoIySuLco",
+      "title": "Nehemiah 5:6",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:5:6"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 5:6"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 5:6."
+    },
+    {
+      "id": "youtube:video:rAqJVY-pa94",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=rAqJVY-pa94",
+      "embedUrl": "https://www.youtube.com/embed/rAqJVY-pa94",
+      "title": "Nehemiah 5:5b",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:5:5"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 5:5b"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 5:5b."
+    },
+    {
+      "id": "youtube:video:FOCimUV-ACw",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=FOCimUV-ACw",
+      "embedUrl": "https://www.youtube.com/embed/FOCimUV-ACw",
+      "title": "Nehemiah 5:5a",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:5:5"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 5:5a"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 5:5a."
+    },
+    {
+      "id": "youtube:video:ZU4naA7iOu8",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=ZU4naA7iOu8",
+      "embedUrl": "https://www.youtube.com/embed/ZU4naA7iOu8",
+      "title": "Nehemiah 5:4",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:5:4"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 5:4"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 5:4."
+    },
+    {
+      "id": "youtube:video:hUNxNkpyKpY",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=hUNxNkpyKpY",
+      "embedUrl": "https://www.youtube.com/embed/hUNxNkpyKpY",
+      "title": "Proverbs 4:7",
+      "targetType": "verse",
+      "targets": [
+        "verse:prov:4:7"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Proverbs 4:7"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Proverbs 4:7."
+    },
+    {
+      "id": "youtube:video:vKD21FPonDU",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=vKD21FPonDU",
+      "embedUrl": "https://www.youtube.com/embed/vKD21FPonDU",
+      "title": "Nehemiah 5:3",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:5:3"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 5:3"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 5:3."
+    },
+    {
+      "id": "youtube:video:3iRvxqYIv7w",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=3iRvxqYIv7w",
+      "embedUrl": "https://www.youtube.com/embed/3iRvxqYIv7w",
+      "title": "Nehemiah 5:2",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:5:2"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 5:2"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 5:2."
+    },
+    {
+      "id": "youtube:video:D_ACNGTTa70",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=D_ACNGTTa70",
+      "embedUrl": "https://www.youtube.com/embed/D_ACNGTTa70",
+      "title": "Nehemiah 5:1",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:5:1"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 5:1"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 5:1."
+    },
+    {
+      "id": "youtube:video:BbC39ugUCpU",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=BbC39ugUCpU",
+      "embedUrl": "https://www.youtube.com/embed/BbC39ugUCpU",
+      "title": "Nehemiah 4:17",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:4:17"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 4:17"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 4:17."
+    },
+    {
+      "id": "youtube:video:FFb0D1frpPw",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=FFb0D1frpPw",
+      "embedUrl": "https://www.youtube.com/embed/FFb0D1frpPw",
+      "title": "Nehemiah 4:16",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:4:16"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 4:16"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 4:16."
+    },
+    {
+      "id": "youtube:video:-qw5_tWfwRQ",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=-qw5_tWfwRQ",
+      "embedUrl": "https://www.youtube.com/embed/-qw5_tWfwRQ",
+      "title": "Proverbs 4:6",
+      "targetType": "verse",
+      "targets": [
+        "verse:prov:4:6"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Proverbs 4:6"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Proverbs 4:6."
+    },
+    {
+      "id": "youtube:video:vT-rsS0U6zA",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=vT-rsS0U6zA",
+      "embedUrl": "https://www.youtube.com/embed/vT-rsS0U6zA",
+      "title": "Nehemiah 4:15",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:4:15"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 4:15"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 4:15."
+    },
+    {
+      "id": "youtube:video:tSIAjr4VuyA",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=tSIAjr4VuyA",
+      "embedUrl": "https://www.youtube.com/embed/tSIAjr4VuyA",
+      "title": "Nehemiah 4:14",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:4:14"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 4:14"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 4:14."
+    },
+    {
+      "id": "youtube:video:5SZos3NUt2c",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=5SZos3NUt2c",
+      "embedUrl": "https://www.youtube.com/embed/5SZos3NUt2c",
+      "title": "Nehemiah 4:13",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:4:13"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 4:13"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 4:13."
+    },
+    {
+      "id": "youtube:video:MsJaw-Ihdxg",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=MsJaw-Ihdxg",
+      "embedUrl": "https://www.youtube.com/embed/MsJaw-Ihdxg",
+      "title": "Nehemiah 4:12",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:4:12"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 4:12"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 4:12."
+    },
+    {
+      "id": "youtube:video:HPcbrR5hly8",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=HPcbrR5hly8",
+      "embedUrl": "https://www.youtube.com/embed/HPcbrR5hly8",
+      "title": "Nehemiah 4:11",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:4:11"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 4:11"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 4:11."
+    },
+    {
+      "id": "youtube:video:aKsNCeI6JpM",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=aKsNCeI6JpM",
+      "embedUrl": "https://www.youtube.com/embed/aKsNCeI6JpM",
+      "title": "Proverbs 4:5",
+      "targetType": "verse",
+      "targets": [
+        "verse:prov:4:5"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Proverbs 4:5"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Proverbs 4:5."
+    },
+    {
+      "id": "youtube:video:On4-3-RVlWs",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=On4-3-RVlWs",
+      "embedUrl": "https://www.youtube.com/embed/On4-3-RVlWs",
+      "title": "Nehemiah 4:10",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:4:10"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 4:10"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 4:10."
+    },
+    {
+      "id": "youtube:video:1tsktjkC4fw",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=1tsktjkC4fw",
+      "embedUrl": "https://www.youtube.com/embed/1tsktjkC4fw",
+      "title": "Nehemiah 4:9",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:4:9"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 4:9"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 4:9."
+    },
+    {
+      "id": "youtube:video:l9auk6XStlA",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=l9auk6XStlA",
+      "embedUrl": "https://www.youtube.com/embed/l9auk6XStlA",
+      "title": "Nehemiah 4:8b",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:4:8"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 4:8b"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 4:8b."
+    },
+    {
+      "id": "youtube:video:Xejliz3uAcA",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=Xejliz3uAcA",
+      "embedUrl": "https://www.youtube.com/embed/Xejliz3uAcA",
+      "title": "Nehemiah 4:8a",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:4:8"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 4:8a"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 4:8a."
+    },
+    {
+      "id": "youtube:video:6Er16faiceI",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=6Er16faiceI",
+      "embedUrl": "https://www.youtube.com/embed/6Er16faiceI",
+      "title": "Nehemiah 4:7",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:4:7"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 4:7"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 4:7."
+    },
+    {
+      "id": "youtube:video:x0eKYCxmL2w",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=x0eKYCxmL2w",
+      "embedUrl": "https://www.youtube.com/embed/x0eKYCxmL2w",
+      "title": "Proverbs 4:4",
+      "targetType": "verse",
+      "targets": [
+        "verse:prov:4:4"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Proverbs 4:4"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Proverbs 4:4."
+    },
+    {
+      "id": "youtube:video:WEmSRIpCFPU",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=WEmSRIpCFPU",
+      "embedUrl": "https://www.youtube.com/embed/WEmSRIpCFPU",
+      "title": "Nehemiah 4:6",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:4:6"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 4:6"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 4:6."
+    },
+    {
+      "id": "youtube:video:XWZpTwX50V0",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=XWZpTwX50V0",
+      "embedUrl": "https://www.youtube.com/embed/XWZpTwX50V0",
+      "title": "Nehemiah 4:5",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:4:5"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 4:5"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 4:5."
+    },
+    {
+      "id": "youtube:video:Fuq8ba6DvB0",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=Fuq8ba6DvB0",
+      "embedUrl": "https://www.youtube.com/embed/Fuq8ba6DvB0",
+      "title": "Nehemiah 4:4",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:4:4"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 4:4"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 4:4."
+    },
+    {
+      "id": "youtube:video:5JKK2eJa438",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=5JKK2eJa438",
+      "embedUrl": "https://www.youtube.com/embed/5JKK2eJa438",
+      "title": "Nehemiah 4:3",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:4:3"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 4:3"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 4:3."
+    },
+    {
+      "id": "youtube:video:gF7Xtdevaf4",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=gF7Xtdevaf4",
+      "embedUrl": "https://www.youtube.com/embed/gF7Xtdevaf4",
+      "title": "Nehemiah 4:2",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:4:2"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 4:2"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 4:2."
+    },
+    {
+      "id": "youtube:video:xbmiyBhBlYE",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=xbmiyBhBlYE",
+      "embedUrl": "https://www.youtube.com/embed/xbmiyBhBlYE",
+      "title": "Proverbs 4:3",
+      "targetType": "verse",
+      "targets": [
+        "verse:prov:4:3"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Proverbs 4:3"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Proverbs 4:3."
+    },
+    {
+      "id": "youtube:video:XiLM1Wi97Eg",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=XiLM1Wi97Eg",
+      "embedUrl": "https://www.youtube.com/embed/XiLM1Wi97Eg",
+      "title": "Nehemiah 4:1b",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:4:1"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 4:1b"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 4:1b."
+    },
+    {
+      "id": "youtube:video:Da1wa2ds2Ac",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=Da1wa2ds2Ac",
+      "embedUrl": "https://www.youtube.com/embed/Da1wa2ds2Ac",
+      "title": "Nehemiah 4:1a",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:4:1"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 4:1a"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 4:1a."
+    },
+    {
+      "id": "youtube:video:VCvodenXmw0",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=VCvodenXmw0",
+      "embedUrl": "https://www.youtube.com/embed/VCvodenXmw0",
+      "title": "Nehemiah 3:38",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:3:38"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 3:38"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 3:38."
+    },
+    {
+      "id": "youtube:video:AdkxjgylfcU",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=AdkxjgylfcU",
+      "embedUrl": "https://www.youtube.com/embed/AdkxjgylfcU",
+      "title": "Nehemiah 3:37",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:3:37"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 3:37"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 3:37."
+    },
+    {
+      "id": "youtube:video:gqknDndxwYY",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=gqknDndxwYY",
+      "embedUrl": "https://www.youtube.com/embed/gqknDndxwYY",
+      "title": "Nehemiah 3:36",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:3:36"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 3:36"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 3:36."
+    },
+    {
+      "id": "youtube:video:s-lHM1HW0_M",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=s-lHM1HW0_M",
+      "embedUrl": "https://www.youtube.com/embed/s-lHM1HW0_M",
+      "title": "Proverbs 4:2",
+      "targetType": "verse",
+      "targets": [
+        "verse:prov:4:2"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Proverbs 4:2"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Proverbs 4:2."
+    },
+    {
+      "id": "youtube:video:c1M_Xie5FQM",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=c1M_Xie5FQM",
+      "embedUrl": "https://www.youtube.com/embed/c1M_Xie5FQM",
+      "title": "Nehemiah 3:35",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:3:35"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 3:35"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 3:35."
+    },
+    {
+      "id": "youtube:video:mIHO8RKPwDY",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=mIHO8RKPwDY",
+      "embedUrl": "https://www.youtube.com/embed/mIHO8RKPwDY",
+      "title": "Nehemiah 3:34b",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:3:34"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 3:34b"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 3:34b."
+    },
+    {
+      "id": "youtube:video:8Q6VmdZQePg",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=8Q6VmdZQePg",
+      "embedUrl": "https://www.youtube.com/embed/8Q6VmdZQePg",
+      "title": "Nehemiah 3:34a",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:3:34"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 3:34a"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 3:34a."
+    },
+    {
+      "id": "youtube:video:lVkEGX0JB2w",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=lVkEGX0JB2w",
+      "embedUrl": "https://www.youtube.com/embed/lVkEGX0JB2w",
+      "title": "Nehemiah 3:33",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:3:33"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 3:33"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 3:33."
+    },
+    {
+      "id": "youtube:video:jmLU1VI3VUs",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=jmLU1VI3VUs",
+      "embedUrl": "https://www.youtube.com/embed/jmLU1VI3VUs",
+      "title": "Nehemiah 3:32",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:3:32"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 3:32"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 3:32."
+    },
+    {
+      "id": "youtube:video:AYwn3BsEDKw",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=AYwn3BsEDKw",
+      "embedUrl": "https://www.youtube.com/embed/AYwn3BsEDKw",
+      "title": "Proverbs 4:1",
+      "targetType": "verse",
+      "targets": [
+        "verse:prov:4:1"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Proverbs 4:1"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Proverbs 4:1."
+    },
+    {
+      "id": "youtube:video:bzewkKGBMbY",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=bzewkKGBMbY",
+      "embedUrl": "https://www.youtube.com/embed/bzewkKGBMbY",
+      "title": "Nehemiah 3:31",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:3:31"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 3:31"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 3:31."
+    },
+    {
+      "id": "youtube:video:uw7VSsmfOEs",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=uw7VSsmfOEs",
+      "embedUrl": "https://www.youtube.com/embed/uw7VSsmfOEs",
+      "title": "Nehemiah 3:30b",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:3:30"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 3:30b"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 3:30b."
+    },
+    {
+      "id": "youtube:video:P2sU0ti6B8A",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=P2sU0ti6B8A",
+      "embedUrl": "https://www.youtube.com/embed/P2sU0ti6B8A",
+      "title": "Nehemiah 3:30a",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:3:30"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 3:30a"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 3:30a."
+    },
+    {
+      "id": "youtube:video:G0m3-Cdch1o",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=G0m3-Cdch1o",
+      "embedUrl": "https://www.youtube.com/embed/G0m3-Cdch1o",
+      "title": "Nehemiah 3:29",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:3:29"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 3:29"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 3:29."
+    },
+    {
+      "id": "youtube:video:3dQy4we-xYU",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=3dQy4we-xYU",
+      "embedUrl": "https://www.youtube.com/embed/3dQy4we-xYU",
+      "title": "Nehemiah 3:28",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:3:28"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 3:28"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 3:28."
+    },
+    {
+      "id": "youtube:video:xWRoqrD92S4",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=xWRoqrD92S4",
+      "embedUrl": "https://www.youtube.com/embed/xWRoqrD92S4",
+      "title": "Nehemiah 3:27",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:3:27"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 3:27"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 3:27."
+    },
+    {
+      "id": "youtube:video:xtjmDtx7Qh4",
+      "provider": "Daily Dose of Hebrew",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=xtjmDtx7Qh4",
+      "embedUrl": "https://www.youtube.com/embed/xtjmDtx7Qh4",
+      "title": "Nehemiah 3:26",
+      "targetType": "verse",
+      "targets": [
+        "verse:neh:3:26"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "sourceReferenceSystem": "jewish",
+      "sourceReferences": [
+        "Nehemiah 3:26"
+      ],
+      "flags": [],
+      "notes": "Parsed BHS/Jewish-system reference from title: Nehemiah 3:26."
+    },
     {
       "id": "youtube:video:ek58sM25qvo",
       "provider": "Daily Dose of Hebrew",

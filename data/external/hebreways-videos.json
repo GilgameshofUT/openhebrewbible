@@ -17,19 +17,19 @@
       "notes": "Target provided by the site owner."
     },
     {
-      "id": "youtube:video:cTlIhe_AT-c",
+      "id": "youtube:video:CX803XzXvdU",
       "provider": "Hebreways",
       "kind": "video",
-      "url": "https://www.youtube.com/watch?v=cTlIhe_AT-c",
-      "embedUrl": "https://www.youtube.com/embed/cTlIhe_AT-c",
-      "title": "cTlIhe_AT-c",
-      "targetType": "chapter",
+      "url": "https://www.youtube.com/watch?v=CX803XzXvdU",
+      "embedUrl": "https://www.youtube.com/embed/CX803XzXvdU",
+      "title": "The True Meaning Behind the Misunderstood Hebrew Word \"Goy\"",
+      "targetType": "lemma",
       "targets": [
-        "chapter:ps:121"
+        "lemma:oshb-lexicon:cgz"
       ],
       "status": "published",
-      "mappingMethod": "user-specified",
-      "notes": "Target provided by the site owner."
+      "mappingMethod": "title-lexicon-headword",
+      "notes": "Matched גּוֹי (gôy, \"nation\") to OSHB HebrewLexicon (cgz)."
     },
     {
       "id": "youtube:video:GfNDJrg27xI",
@@ -41,6 +41,21 @@
       "targetType": "chapter",
       "targets": [
         "chapter:ps:23"
+      ],
+      "status": "published",
+      "mappingMethod": "user-specified",
+      "notes": "Target provided by the site owner."
+    },
+    {
+      "id": "youtube:video:cTlIhe_AT-c",
+      "provider": "Hebreways",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=cTlIhe_AT-c",
+      "embedUrl": "https://www.youtube.com/embed/cTlIhe_AT-c",
+      "title": "cTlIhe_AT-c",
+      "targetType": "chapter",
+      "targets": [
+        "chapter:ps:121"
       ],
       "status": "published",
       "mappingMethod": "user-specified",
@@ -62,5 +77,5 @@
       "notes": "Target provided by the site owner."
     }
   ],
-  "generatedAt": "2026-08-22T03:54:45.999Z"
+  "generatedAt": "2026-11-27T17:47:52.542559Z"
 }

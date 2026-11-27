@@ -3,6 +3,1958 @@
   "channelId": "UCZf-IYjLW8R1lsyNwGjbwUA",
   "resources": [
     {
+      "id": "youtube:video:SQ8iTuXHTAc",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=SQ8iTuXHTAc",
+      "embedUrl": "https://www.youtube.com/embed/SQ8iTuXHTAc",
+      "title": "What Does Neum (נְאֻם) \"Oracle\" or \"Utterance\" Mean in the Bible?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:hxp"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched נְאֻם (nᵉʾum) \"utterance/oracle\" to OSHB HebrewLexicon (hxp)."
+    },
+    {
+      "id": "youtube:video:uEHKH1riE1Q",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=uEHKH1riE1Q",
+      "embedUrl": "https://www.youtube.com/embed/uEHKH1riE1Q",
+      "title": "What Does Shaar (שַׁעַר) \"Gate\" Mean in the Hebrew Bible?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:ned"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched שַׁעַר (šaʿar) \"gate\" to OSHB HebrewLexicon (ned)."
+    },
+    {
+      "id": "youtube:video:e0nNUrwehQQ",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=e0nNUrwehQQ",
+      "embedUrl": "https://www.youtube.com/embed/e0nNUrwehQQ",
+      "title": "Secret Ancient Origins of the Hebrew Alphabet - Samekh to Tav",
+      "targetType": "unmapped",
+      "targets": [],
+      "status": "review",
+      "mappingMethod": "channel-refresh-unmapped",
+      "notes": "General Hebrew Bible, alphabet, or archaeology video; no single passage or lemma target."
+    },
+    {
+      "id": "youtube:video:OcxfKRRWisg",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=OcxfKRRWisg",
+      "embedUrl": "https://www.youtube.com/embed/OcxfKRRWisg",
+      "title": "What Does Asaf (אסף) \"Gather\" Mean in Biblical Hebrew?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:ayt"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched אָסַף (ʾāsap) \"gather\" to OSHB HebrewLexicon (ayt)."
+    },
+    {
+      "id": "youtube:video:fTlMNU2mo4U",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=fTlMNU2mo4U",
+      "embedUrl": "https://www.youtube.com/embed/fTlMNU2mo4U",
+      "title": "Lavash (לבשׁ) — What \"Clothe\" Means in Biblical Hebrew",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:gcr",
+        "lemma:oshb-lexicon:onl"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched לָבֵשׁ / לְבֵשׁ (l-b-š) \"clothe/put on\" to OSHB HebrewLexicon (gcr, onl)."
+    },
+    {
+      "id": "youtube:video:vEFcpu33gTk",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=vEFcpu33gTk",
+      "embedUrl": "https://www.youtube.com/embed/vEFcpu33gTk",
+      "title": "Rosh (רֹאשׁ) — What \"Head,\" \"Top,\" and \"Beginning\" Mean in Biblical Hebrew",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:lpx",
+        "lemma:oshb-lexicon:oxm"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched רֹאשׁ / רֵאשׁ (rōʾš) \"head\" to OSHB HebrewLexicon (lpx, oxm)."
+    },
+    {
+      "id": "youtube:video:f0dBGqqkqmk",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=f0dBGqqkqmk",
+      "embedUrl": "https://www.youtube.com/embed/f0dBGqqkqmk",
+      "title": "Secret Ancient Origins of the Hebrew Alphabet - Zayin to Nun",
+      "targetType": "unmapped",
+      "targets": [],
+      "status": "review",
+      "mappingMethod": "channel-refresh-unmapped",
+      "notes": "General Hebrew Bible, alphabet, or archaeology video; no single passage or lemma target."
+    },
+    {
+      "id": "youtube:video:-LKXntA_OZk",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=-LKXntA_OZk",
+      "embedUrl": "https://www.youtube.com/embed/-LKXntA_OZk",
+      "title": "What Does Or (אוֹר) \"Light\" Mean in the Hebrew Bible?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:aja",
+        "lemma:oshb-lexicon:ajb"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched אוֹר (ʾôr) \"light / be light\" to OSHB HebrewLexicon (aja, ajb)."
+    },
+    {
+      "id": "youtube:video:eyBngtt6r8Q",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=eyBngtt6r8Q",
+      "embedUrl": "https://www.youtube.com/embed/eyBngtt6r8Q",
+      "title": "Hinneh (הִנֵּה) — What \"Behold\" Means in Biblical Hebrew",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:dck"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched הִנֵּה (hinnēh) \"behold/lo!\" to OSHB HebrewLexicon (dck)."
+    },
+    {
+      "id": "youtube:video:Kz1Eumy43Yw",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=Kz1Eumy43Yw",
+      "embedUrl": "https://www.youtube.com/embed/Kz1Eumy43Yw",
+      "title": "What Does Gemul (גְּמוּל) \"Repayment\" Mean in the Hebrew Bible?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:cll"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched גְּמוּל (gᵉmûl) \"dealing/repayment\" to OSHB HebrewLexicon (cll)."
+    },
+    {
+      "id": "youtube:video:LO-M13EOuVM",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=LO-M13EOuVM",
+      "embedUrl": "https://www.youtube.com/embed/LO-M13EOuVM",
+      "title": "Secret Ancient Origins of the Hebrew Alphabet - Aleph to Vav",
+      "targetType": "unmapped",
+      "targets": [],
+      "status": "review",
+      "mappingMethod": "channel-refresh-unmapped",
+      "notes": "General Hebrew Bible, alphabet, or archaeology video; no single passage or lemma target."
+    },
+    {
+      "id": "youtube:video:R-sqRp0cVPU",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=R-sqRp0cVPU",
+      "embedUrl": "https://www.youtube.com/embed/R-sqRp0cVPU",
+      "title": "Vocabulary word בֶּגֶד (beged) \"clothing\" from the Bible #biblestudy #hebrewbible",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:bjq"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched בֶּגֶד (beged) \"garment/clothing\" to OSHB HebrewLexicon (bjq)."
+    },
+    {
+      "id": "youtube:video:9Kz29UaVSyQ",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=9Kz29UaVSyQ",
+      "embedUrl": "https://www.youtube.com/embed/9Kz29UaVSyQ",
+      "title": "What Does Shemesh (שֶׁמֶשׁ) \"Sun\" Mean in the Hebrew Bible?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:nbw",
+        "lemma:oshb-lexicon:paw"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched שֶׁמֶשׁ / שְׁמַשׁ (šemeš) \"sun\" to OSHB HebrewLexicon (nbw, paw)."
+    },
+    {
+      "id": "youtube:video:o9_WD_8bU-8",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=o9_WD_8bU-8",
+      "embedUrl": "https://www.youtube.com/embed/o9_WD_8bU-8",
+      "title": "Rachav / Rahab (רָחָב) — What \"Broad\" and \"Wide\" Mean in Biblical Hebrew",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:lup"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched רָחָב (rāḥāb) \"broad/wide\" to OSHB HebrewLexicon (lup)."
+    },
+    {
+      "id": "youtube:video:jVUjQk2MCoI",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=jVUjQk2MCoI",
+      "embedUrl": "https://www.youtube.com/embed/jVUjQk2MCoI",
+      "title": "Qavah / Kavah (קוה) — What \"Hope\" and \"Wait\" Mean in Biblical Hebrew",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:lek",
+        "lemma:oshb-lexicon:lel"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched קָוָה (q-w-h) \"wait for / collect\" to OSHB HebrewLexicon (lek, lel)."
+    },
+    {
+      "id": "youtube:video:T8IzO2fvma0",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=T8IzO2fvma0",
+      "embedUrl": "https://www.youtube.com/embed/T8IzO2fvma0",
+      "title": "What Does Barzel (בַּרְזֶל) \"Iron\" Mean in the Hebrew Bible?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:byq"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched בַּרְזֶל (barzel) \"iron\" to OSHB HebrewLexicon (byq)."
+    },
+    {
+      "id": "youtube:video:Gjt8V8HgS68",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=Gjt8V8HgS68",
+      "embedUrl": "https://www.youtube.com/embed/Gjt8V8HgS68",
+      "title": "Let's Study the Bible",
+      "targetType": "unmapped",
+      "targets": [],
+      "status": "review",
+      "mappingMethod": "channel-refresh-unmapped",
+      "notes": "General Hebrew Bible, alphabet, or archaeology video; no single passage or lemma target."
+    },
+    {
+      "id": "youtube:video:ROsToH3sXgM",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=ROsToH3sXgM",
+      "embedUrl": "https://www.youtube.com/embed/ROsToH3sXgM",
+      "title": "What Does Charash / Harash (חרשׁ) \"Plow\" Mean in the Hebrew Bible?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:ekw",
+        "lemma:oshb-lexicon:eky",
+        "lemma:oshb-lexicon:ekx"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched חָרַשׁ / חָרָשׁ (ḥ-r-š) \"plow/engrave/craftsman\" to OSHB HebrewLexicon (ekw, eky, ekx)."
+    },
+    {
+      "id": "youtube:video:uzwfhVOYZT0",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=uzwfhVOYZT0",
+      "embedUrl": "https://www.youtube.com/embed/uzwfhVOYZT0",
+      "title": "Arafel (עֲרָפֶל) — What \"Thick Darkness\" Means in Biblical Hebrew",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:jwx"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched עֲרָפֶל (ʿărāpel) \"thick darkness/cloud\" to OSHB HebrewLexicon (jwx)."
+    },
+    {
+      "id": "youtube:video:LFDGD2QISJ4",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=LFDGD2QISJ4",
+      "embedUrl": "https://www.youtube.com/embed/LFDGD2QISJ4",
+      "title": "Who Awakened the Conqueror? - Isaiah 41:1-14",
+      "targetType": "chapter",
+      "targets": [
+        "chapter:isa:41"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 41:1-14 chapter study."
+    },
+    {
+      "id": "youtube:video:Y1erh4vo4r0",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=Y1erh4vo4r0",
+      "embedUrl": "https://www.youtube.com/embed/Y1erh4vo4r0",
+      "title": "What Does Ani (עָנִי) \"Poor\" and \"Humble\" Mean in the Hebrew Bible?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:jpn",
+        "lemma:oshb-lexicon:jpm",
+        "lemma:oshb-lexicon:otz"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched עָנִי / עֳנִי (ʿānî / ʿŏnî) \"poor/humble/affliction\" to OSHB HebrewLexicon (jpn, jpm, otz)."
+    },
+    {
+      "id": "youtube:video:HHOe8Ncv9wY",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=HHOe8Ncv9wY",
+      "embedUrl": "https://www.youtube.com/embed/HHOe8Ncv9wY",
+      "title": "What Does Melach / Melah (מֶלַח) \"Salt\" Mean in the Hebrew Bible?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:gzr",
+        "lemma:oshb-lexicon:oot"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched מֶלַח / מְלַח (melaḥ) \"salt\" to OSHB HebrewLexicon (gzr, oot)."
+    },
+    {
+      "id": "youtube:video:iq99tHHq13o",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=iq99tHHq13o",
+      "embedUrl": "https://www.youtube.com/embed/iq99tHHq13o",
+      "title": "Beten (בֶּטֶן) — What \"Belly\" and \"Womb\" Mean in Biblical Hebrew",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:bnq"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched בֶּטֶן (beṭen) \"belly/womb\" to OSHB HebrewLexicon (bnq)."
+    },
+    {
+      "id": "youtube:video:IzmNPX1-Zrs",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=IzmNPX1-Zrs",
+      "embedUrl": "https://www.youtube.com/embed/IzmNPX1-Zrs",
+      "title": "The 4,000-Year-Old Secret Behind the Alphabet",
+      "targetType": "unmapped",
+      "targets": [],
+      "status": "review",
+      "mappingMethod": "channel-refresh-unmapped",
+      "notes": "General Hebrew Bible, alphabet, or archaeology video; no single passage or lemma target."
+    },
+    {
+      "id": "youtube:video:-MTcfx4-xVU",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=-MTcfx4-xVU",
+      "embedUrl": "https://www.youtube.com/embed/-MTcfx4-xVU",
+      "title": "What Does Kelev (כֶּלֶב) \"Dog\" Mean in the Hebrew Bible?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:fsg"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched כֶּלֶב (keleb) \"dog\" to OSHB HebrewLexicon (fsg)."
+    },
+    {
+      "id": "youtube:video:P1VpIKi6sq8",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=P1VpIKi6sq8",
+      "embedUrl": "https://www.youtube.com/embed/P1VpIKi6sq8",
+      "title": "Midbar (מִדְבָּר) — What \"Wilderness\" Means in Biblical Hebrew",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:glm"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched מִדְבָּר (midbār) \"wilderness\" to OSHB HebrewLexicon (glm)."
+    },
+    {
+      "id": "youtube:video:QqCYIQLzRkw",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=QqCYIQLzRkw",
+      "embedUrl": "https://www.youtube.com/embed/QqCYIQLzRkw",
+      "title": "Sela (סֶלַע) — What \"Rock\" and \"Cliff\" Mean in Biblical Hebrew",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:iuz"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched סֶלַע (selaʿ) \"crag/cliff/rock\" to OSHB HebrewLexicon (iuz)."
+    },
+    {
+      "id": "youtube:video:cUyGOtO64GU",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=cUyGOtO64GU",
+      "embedUrl": "https://www.youtube.com/embed/cUyGOtO64GU",
+      "title": "What Does Keruv (כְּרוּב) \"Cherub\" Mean in the Hebrew Bible?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:fyd"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched כְּרוּב (kᵉrûb) \"cherub\" to OSHB HebrewLexicon (fyd)."
+    },
+    {
+      "id": "youtube:video:FDUxj9mX6IQ",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=FDUxj9mX6IQ",
+      "embedUrl": "https://www.youtube.com/embed/FDUxj9mX6IQ",
+      "title": "Belial / Beliyaal (בְּלִיַּעַל) — Meaning in the Hebrew Bible",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:brv"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched בְּלִיַּעַל (bᵉliyyaʿal) \"worthlessness/Belial\" to OSHB HebrewLexicon (brv)."
+    },
+    {
+      "id": "youtube:video:g9HIdJBQ6rU",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=g9HIdJBQ6rU",
+      "embedUrl": "https://www.youtube.com/embed/g9HIdJBQ6rU",
+      "title": "10 Tips for Studying the Hebrew Bible",
+      "targetType": "unmapped",
+      "targets": [],
+      "status": "review",
+      "mappingMethod": "channel-refresh-unmapped",
+      "notes": "General Hebrew Bible, alphabet, or archaeology video; no single passage or lemma target."
+    },
+    {
+      "id": "youtube:video:89tr09dK9sg",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=89tr09dK9sg",
+      "embedUrl": "https://www.youtube.com/embed/89tr09dK9sg",
+      "title": "What Does Saraph / Seraph (שָׂרָף) Mean in the Hebrew Bible?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:nkn",
+        "lemma:oshb-lexicon:nkm"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched שָׂרָף (śārāp) \"serpent/seraphim\" to OSHB HebrewLexicon (nkn, nkm)."
+    },
+    {
+      "id": "youtube:video:uyaH-MER6d0",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=uyaH-MER6d0",
+      "embedUrl": "https://www.youtube.com/embed/uyaH-MER6d0",
+      "title": "Tal (טַל) — What \"Dew\" and \"Light Rain\" Mean in Biblical Hebrew",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:eqf",
+        "lemma:oshb-lexicon:oki"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched טַל (ṭal) \"dew/night-mist\" to OSHB HebrewLexicon (eqf, oki)."
+    },
+    {
+      "id": "youtube:video:UPHpbzqycec",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=UPHpbzqycec",
+      "embedUrl": "https://www.youtube.com/embed/UPHpbzqycec",
+      "title": "Why the Nations Are Just a \"Drop in the Bucket\" - Isaiah 40 part 2",
+      "targetType": "chapter",
+      "targets": [
+        "chapter:isa:40"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 40 part 2 chapter study."
+    },
+    {
+      "id": "youtube:video:jA88f_XepoY",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=jA88f_XepoY",
+      "embedUrl": "https://www.youtube.com/embed/jA88f_XepoY",
+      "title": "Yaar (יַעַר) — What \"Forest\" Means in Biblical Hebrew",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:fez",
+        "lemma:oshb-lexicon:fey"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched יַעַר (yaʿar) \"wood/forest\" to OSHB HebrewLexicon (fez, fey)."
+    },
+    {
+      "id": "youtube:video:vSR2uWaWJeI",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=vSR2uWaWJeI",
+      "embedUrl": "https://www.youtube.com/embed/vSR2uWaWJeI",
+      "title": "What Does Kinnor (כִּנּוֹר) \"Lyre\" Mean in the Hebrew Bible?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:fuk"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched כִּנּוֹר (kinnôr) \"lyre\" to OSHB HebrewLexicon (fuk)."
+    },
+    {
+      "id": "youtube:video:TuLqdmGoKVc",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=TuLqdmGoKVc",
+      "embedUrl": "https://www.youtube.com/embed/TuLqdmGoKVc",
+      "title": "What Does Mizbeach (מִזְבֵּחַ) \"Altar\" Mean in the Hebrew Bible?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:gqv"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched מִזְבֵּחַ (mizbēaḥ) \"altar\" to OSHB HebrewLexicon (gqv)."
+    },
+    {
+      "id": "youtube:video:eOf-NK4Swx0",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=eOf-NK4Swx0",
+      "embedUrl": "https://www.youtube.com/embed/eOf-NK4Swx0",
+      "title": "Yovel (יוֹבֵל) — What \"Ram\" and \"Jubilee\" Mean in Biblical Hebrew",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:exf"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched יוֹבֵל (yōbēl) \"ram/jubilee\" to OSHB HebrewLexicon (exf)."
+    },
+    {
+      "id": "youtube:video:huEO98IrW_g",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=huEO98IrW_g",
+      "embedUrl": "https://www.youtube.com/embed/huEO98IrW_g",
+      "title": "How Counting Created Writing",
+      "targetType": "unmapped",
+      "targets": [],
+      "status": "review",
+      "mappingMethod": "channel-refresh-unmapped",
+      "notes": "General Hebrew Bible, alphabet, or archaeology video; no single passage or lemma target."
+    },
+    {
+      "id": "youtube:video:p4856ifSo1I",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=p4856ifSo1I",
+      "embedUrl": "https://www.youtube.com/embed/p4856ifSo1I",
+      "title": "What Does Devorah / Deborah (דְּבוֹרָה) Mean in the Hebrew Bible?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:cpy",
+        "lemma:oshb-lexicon:cpx"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched דְּבוֹרָה (dᵉbôrâ) \"bee / Deborah\" to OSHB HebrewLexicon (cpy, cpx)."
+    },
+    {
+      "id": "youtube:video:eFgtr0_cQ90",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=eFgtr0_cQ90",
+      "embedUrl": "https://www.youtube.com/embed/eFgtr0_cQ90",
+      "title": "Nesher (נֶשֶׁר) — What \"Eagle\" or \"Vulture\" Means in Biblical Hebrew",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:iol",
+        "lemma:oshb-lexicon:orq"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched נֶשֶׁר / נְשַׁר (nešer) \"eagle/griffon-vulture\" to OSHB HebrewLexicon (iol, orq)."
+    },
+    {
+      "id": "youtube:video:_nqJ46Fohio",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=_nqJ46Fohio",
+      "embedUrl": "https://www.youtube.com/embed/_nqJ46Fohio",
+      "title": "Have we found the sealed writings of the prophet Isaiah? Isaiah 40",
+      "targetType": "chapter",
+      "targets": [
+        "chapter:isa:40"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 40 chapter study."
+    },
+    {
+      "id": "youtube:video:80C9aqf4VC0",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=80C9aqf4VC0",
+      "embedUrl": "https://www.youtube.com/embed/80C9aqf4VC0",
+      "title": "What Does Shofar (שׁוֹפָר) Mean in the Hebrew Bible?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:nha"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched שֹׁפָר (šôpār) \"shofar/horn\" to OSHB HebrewLexicon (nha)."
+    },
+    {
+      "id": "youtube:video:C0fN_v43_bs",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=C0fN_v43_bs",
+      "embedUrl": "https://www.youtube.com/embed/C0fN_v43_bs",
+      "title": "What Does Galgal (גַּלְגַּל) \"Wheel\" Mean in the Hebrew Bible?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:cjx",
+        "lemma:oshb-lexicon:oer",
+        "lemma:oshb-lexicon:cjv"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched גַּלְגַּל / גִּלְגָּל (galgal) \"wheel\" to OSHB HebrewLexicon (cjx, oer, cjv)."
+    },
+    {
+      "id": "youtube:video:to52AYc9-xI",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=to52AYc9-xI",
+      "embedUrl": "https://www.youtube.com/embed/to52AYc9-xI",
+      "title": "Yasha (ישע) — Meaning of \"Save\" and \"Hosanna\" in the Hebrew Bible",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:flu",
+        "lemma:oshb-lexicon:flt"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched יָשַׁע / יֵשַׁע (y-š-ʿ) \"deliver/salvation\" to OSHB HebrewLexicon (flu, flt)."
+    },
+    {
+      "id": "youtube:video:mmcBhktgd4o",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=mmcBhktgd4o",
+      "embedUrl": "https://www.youtube.com/embed/mmcBhktgd4o",
+      "title": "What Does Sukkah (סֻכָּה) \"Booth\" Mean in Biblical Hebrew?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:itj"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched סֻכָּה (sukkâ) \"booth/shelter\" to OSHB HebrewLexicon (itj)."
+    },
+    {
+      "id": "youtube:video:lfI8QbxN62k",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=lfI8QbxN62k",
+      "embedUrl": "https://www.youtube.com/embed/lfI8QbxN62k",
+      "title": "What Does Nashaq (נשׁק) \"To Kiss\" Mean in Biblical Hebrew?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:iok"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched נָשַׁק (nāšaq) \"kiss\" to OSHB HebrewLexicon (iok)."
+    },
+    {
+      "id": "youtube:video:U2-nHHMlGQY",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=U2-nHHMlGQY",
+      "embedUrl": "https://www.youtube.com/embed/U2-nHHMlGQY",
+      "title": "What Does Selah (סֶ֫לָה) Mean in the Hebrew Bible?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:iui"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched סֶלָה (selāh) \"selah\" to OSHB HebrewLexicon (iui)."
+    },
+    {
+      "id": "youtube:video:KnLmYwr7pI8",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=KnLmYwr7pI8",
+      "embedUrl": "https://www.youtube.com/embed/KnLmYwr7pI8",
+      "title": "What Does Mayim (מַיִם) \"Water\" Mean in the Hebrew Bible?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:gvs"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched מַיִם (mayim) \"water\" to OSHB HebrewLexicon (gvs)."
+    },
+    {
+      "id": "youtube:video:-TNjJ52gQMI",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=-TNjJ52gQMI",
+      "embedUrl": "https://www.youtube.com/embed/-TNjJ52gQMI",
+      "title": "Laylah / Laila (לַיְלָה) — What \"Night\" Means in Biblical Hebrew",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:gfp"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched לַיְלָה (laylâ) \"night\" to OSHB HebrewLexicon (gfp)."
+    },
+    {
+      "id": "youtube:video:q9Gtkgg9IPU",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=q9Gtkgg9IPU",
+      "embedUrl": "https://www.youtube.com/embed/q9Gtkgg9IPU",
+      "title": "What Does Chata (חטא) \"Sin\" Mean in Biblical Hebrew?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:dsy",
+        "lemma:oshb-lexicon:dsw",
+        "lemma:oshb-lexicon:dsx"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched חָטָא / חֵטְא (ḥ-ṭ-ʾ) \"sin/miss\" to OSHB HebrewLexicon (dsy, dsw, dsx)."
+    },
+    {
+      "id": "youtube:video:uEr5eRbqODQ",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=uEr5eRbqODQ",
+      "embedUrl": "https://www.youtube.com/embed/uEr5eRbqODQ",
+      "title": "What Does Afappim (עַפְעַפִּים) \"Eyelashes\" Mean in the Bible?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:jrd"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched עַפְעַף (ʿapʿappîm) \"eyelids/eyelashes\" to OSHB HebrewLexicon (jrd)."
+    },
+    {
+      "id": "youtube:video:lDo28WhkdCc",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=lDo28WhkdCc",
+      "embedUrl": "https://www.youtube.com/embed/lDo28WhkdCc",
+      "title": "What Does Efes / Epes (אֶפֶס) \"Nothing\" Mean in Biblical Hebrew?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:baa"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched אֶפֶס (ʾepes) \"end/nothing\" to OSHB HebrewLexicon (baa)."
+    },
+    {
+      "id": "youtube:video:Xp37h-P7nv0",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=Xp37h-P7nv0",
+      "embedUrl": "https://www.youtube.com/embed/Xp37h-P7nv0",
+      "title": "What Does Malak (מַלְאָךְ) \"Angel\" Mean in the Hebrew Bible?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:gzb",
+        "lemma:oshb-lexicon:ooq"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched מַלְאָךְ (malʾāk) \"messenger/angel\" to OSHB HebrewLexicon (gzb, ooq)."
+    },
+    {
+      "id": "youtube:video:RL2uTxF93OI",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=RL2uTxF93OI",
+      "embedUrl": "https://www.youtube.com/embed/RL2uTxF93OI",
+      "title": "Naqam / Nakam (נקם) — \"Vengeance\" and Retribution in the Hebrew Bible",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:imq",
+        "lemma:oshb-lexicon:imr"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched נָקַם / נָקָם (n-q-m) \"avenge/vengeance\" to OSHB HebrewLexicon (imq, imr)."
+    },
+    {
+      "id": "youtube:video:_LY285Vn3zQ",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=_LY285Vn3zQ",
+      "embedUrl": "https://www.youtube.com/embed/_LY285Vn3zQ",
+      "title": "Yashav (ישׁב) — Meaning of \"Sit\" and \"Dwell\" in the Hebrew Bible",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:fke"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched יָשַׁב (yāšab) \"sit/dwell\" to OSHB HebrewLexicon (fke)."
+    },
+    {
+      "id": "youtube:video:3kCF5oDAIeU",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=3kCF5oDAIeU",
+      "embedUrl": "https://www.youtube.com/embed/3kCF5oDAIeU",
+      "title": "Taah (תעה) — What \"Wandering\" and \"Straying\" Mean in Biblical Hebrew",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:nve"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched תָּעָה (tāʿâ) \"wander/err\" to OSHB HebrewLexicon (nve)."
+    },
+    {
+      "id": "youtube:video:sLWBbQOYKvY",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=sLWBbQOYKvY",
+      "embedUrl": "https://www.youtube.com/embed/sLWBbQOYKvY",
+      "title": "Kohen / Cohen (כֹּהֵן) — What \"Priest\" Means in Biblical Hebrew",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:fpl",
+        "lemma:oshb-lexicon:omc"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched כֹּהֵן / כָּהֵן (kōhēn) \"priest\" to OSHB HebrewLexicon (fpl, omc)."
+    },
+    {
+      "id": "youtube:video:g-jc0HvEHW8",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=g-jc0HvEHW8",
+      "embedUrl": "https://www.youtube.com/embed/g-jc0HvEHW8",
+      "title": "What Does Tannin (תַּנִּין) \"Sea Monster\" Mean in the Bible?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:nux"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched תַּנִּין (tannîn) \"sea monster/serpent\" to OSHB HebrewLexicon (nux)."
+    },
+    {
+      "id": "youtube:video:wUasvZMU6-8",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=wUasvZMU6-8",
+      "embedUrl": "https://www.youtube.com/embed/wUasvZMU6-8",
+      "title": "Kavod (כָּבוֹד) — What \"Glory\" Means in Biblical Hebrew",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:foc",
+        "lemma:oshb-lexicon:fod"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched כָּבוֹד (kābôd) \"glory/abundance\" to OSHB HebrewLexicon (foc, fod)."
+    },
+    {
+      "id": "youtube:video:SPZqy1E390A",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=SPZqy1E390A",
+      "embedUrl": "https://www.youtube.com/embed/SPZqy1E390A",
+      "title": "Daat (דַּעַת) — \"Knowledge\" and Discernment in Biblical Hebrew",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:cvy"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched דַּעַת (daʿat) \"knowledge\" to OSHB HebrewLexicon (cvy)."
+    },
+    {
+      "id": "youtube:video:Om8XZQh9OYI",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=Om8XZQh9OYI",
+      "embedUrl": "https://www.youtube.com/embed/Om8XZQh9OYI",
+      "title": "What Does Yashar (ישׁר) \"Straight\" or \"Upright\" Mean in the Bible?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:fmc",
+        "lemma:oshb-lexicon:fmd",
+        "lemma:oshb-lexicon:fme"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched יָשַׁר / יָשָׁר / יֹשֶׁר (y-š-r) \"straight/upright\" to OSHB HebrewLexicon (fmc, fmd, fme)."
+    },
+    {
+      "id": "youtube:video:LchS5n_iKMU",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=LchS5n_iKMU",
+      "embedUrl": "https://www.youtube.com/embed/LchS5n_iKMU",
+      "title": "What Does Dor (דּוֹר) \"Generation\" Mean in Biblical Hebrew?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:csp"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched דּוֹר (dôr) \"generation/period\" to OSHB HebrewLexicon (csp)."
+    },
+    {
+      "id": "youtube:video:1KwhKfM5C7Y",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=1KwhKfM5C7Y",
+      "embedUrl": "https://www.youtube.com/embed/1KwhKfM5C7Y",
+      "title": "Chakam / Chokhmah (חכם) — \"Wisdom\" in Biblical Hebrew (Quick Study)",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:duz",
+        "lemma:oshb-lexicon:dva",
+        "lemma:oshb-lexicon:dvb"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched חָכַם / חָכָם / חׇכְמָה (ḥ-k-m) \"wise/wisdom\" to OSHB HebrewLexicon (duz, dva, dvb)."
+    },
+    {
+      "id": "youtube:video:Lmjdv0lry3w",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=Lmjdv0lry3w",
+      "embedUrl": "https://www.youtube.com/embed/Lmjdv0lry3w",
+      "title": "Chalav / Halav (חָלָב) — What \"Milk\" Means in Biblical Hebrew",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:dvm"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched חָלָב (ḥālāb) \"milk\" to OSHB HebrewLexicon (dvm)."
+    },
+    {
+      "id": "youtube:video:qbSDDv24B-I",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=qbSDDv24B-I",
+      "embedUrl": "https://www.youtube.com/embed/qbSDDv24B-I",
+      "title": "Tefillah (תְּפִלָּה) — What \"Prayer\" Means in Biblical Hebrew",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:nwg"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched תְּפִלָּה (tᵉpillâ) \"prayer\" to OSHB HebrewLexicon (nwg)."
+    },
+    {
+      "id": "youtube:video:0-1z0XTYVNk",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=0-1z0XTYVNk",
+      "embedUrl": "https://www.youtube.com/embed/0-1z0XTYVNk",
+      "title": "Yated (יָתֵד) — What \"Peg\" and \"Stake\" Mean in Biblical Hebrew",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:fmo"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched יָתֵד (yātēd) \"peg/pin\" to OSHB HebrewLexicon (fmo)."
+    },
+    {
+      "id": "youtube:video:-cPibag4hlM",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=-cPibag4hlM",
+      "embedUrl": "https://www.youtube.com/embed/-cPibag4hlM",
+      "title": "What Does Karat (כרת) \"Cut\" Mean in Biblical Hebrew?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:fzh"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched כָּרַת (kārat) \"cut/cut off\" to OSHB HebrewLexicon (fzh)."
+    },
+    {
+      "id": "youtube:video:Vti6T0NoSqs",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=Vti6T0NoSqs",
+      "embedUrl": "https://www.youtube.com/embed/Vti6T0NoSqs",
+      "title": "What Does Memshalah (מֶמְשָׁלָה) \"Dominion\" Mean in the Hebrew Bible?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:hcc"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched מֶמְשָׁלָה (memšālâ) \"dominion/rule\" to OSHB HebrewLexicon (hcc)."
+    },
+    {
+      "id": "youtube:video:jxZXpX2eQ_Q",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=jxZXpX2eQ_Q",
+      "embedUrl": "https://www.youtube.com/embed/jxZXpX2eQ_Q",
+      "title": "What Does Kutonet (כֻּתֹנֶת) \"Tunic\" Mean in Biblical Hebrew?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:gal"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched כֻּתֹּנֶת (kuttōnet) \"tunic\" to OSHB HebrewLexicon (gal)."
+    },
+    {
+      "id": "youtube:video:Z_UNTBf1H4w",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=Z_UNTBf1H4w",
+      "embedUrl": "https://www.youtube.com/embed/Z_UNTBf1H4w",
+      "title": "Taqa (תקע) — \"Strike\" and \"Blow the Horn\" in Biblical Hebrew (Quick Study)",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:nxd",
+        "lemma:oshb-lexicon:nxc"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched תָּקַע / תֵּקַע (t-q-ʿ) \"strike/blow\" to OSHB HebrewLexicon (nxd, nxc)."
+    },
+    {
+      "id": "youtube:video:VKFmsg4OrBE",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=VKFmsg4OrBE",
+      "embedUrl": "https://www.youtube.com/embed/VKFmsg4OrBE",
+      "title": "What Does Rasha (רשׁע) \"Wicked\" Mean in Biblical Hebrew?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:mej",
+        "lemma:oshb-lexicon:mek",
+        "lemma:oshb-lexicon:mei"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched רָשַׁע / רָשָׁע / רֶשַׁע (r-š-ʿ) \"wicked/wickedness\" to OSHB HebrewLexicon (mej, mek, mei)."
+    },
+    {
+      "id": "youtube:video:rimfcILK9Rk",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=rimfcILK9Rk",
+      "embedUrl": "https://www.youtube.com/embed/rimfcILK9Rk",
+      "title": "What Does Hamas / Chamas (חָמָס) \"Violence\" Mean in Biblical Hebrew?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:dzv",
+        "lemma:oshb-lexicon:dzu"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched חָמָס / חָמַס (ḥāmās) \"violence\" to OSHB HebrewLexicon (dzv, dzu)."
+    },
+    {
+      "id": "youtube:video:p2hkau0MJd4",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=p2hkau0MJd4",
+      "embedUrl": "https://www.youtube.com/embed/p2hkau0MJd4",
+      "title": "What Does Shamar (שׁמר) \"Guard\" and \"Keep\" Mean in the Bible?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:nbf"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched שָׁמַר (šāmar) \"guard/keep\" to OSHB HebrewLexicon (nbf)."
+    },
+    {
+      "id": "youtube:video:R_f-2oJwHXY",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=R_f-2oJwHXY",
+      "embedUrl": "https://www.youtube.com/embed/R_f-2oJwHXY",
+      "title": "Nephesh / Nefesh (נֶפֶשׁ) — What \"Soul\" Means in Biblical Hebrew",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:ikq"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched נֶפֶשׁ (nepeš) \"soul\" to OSHB HebrewLexicon (ikq)."
+    },
+    {
+      "id": "youtube:video:BpSN7AE0zFk",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=BpSN7AE0zFk",
+      "embedUrl": "https://www.youtube.com/embed/BpSN7AE0zFk",
+      "title": "Mishpat (מִשְׁפָּט) — \"Justice\" and \"Judgment\" in Biblical Hebrew (Quick Study)",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:hvf"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched מִשְׁפָּט (mišpāṭ) \"justice/judgment\" to OSHB HebrewLexicon (hvf)."
+    },
+    {
+      "id": "youtube:video:C6ol8mE9D8A",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=C6ol8mE9D8A",
+      "embedUrl": "https://www.youtube.com/embed/C6ol8mE9D8A",
+      "title": "Shem (שֵׁם) — What \"Name\" Means in Biblical Hebrew",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:myg",
+        "lemma:oshb-lexicon:paq"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched שֵׁם / שֻׁם (šēm) \"name\" to OSHB HebrewLexicon (myg, paq)."
+    },
+    {
+      "id": "youtube:video:WhGB3sBoYhU",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=WhGB3sBoYhU",
+      "embedUrl": "https://www.youtube.com/embed/WhGB3sBoYhU",
+      "title": "What Does Sheol (שְׁאוֹל) Mean in the Hebrew Bible?",
+      "targetType": "lemma",
+      "targets": [
+        "lemma:oshb-lexicon:mfl"
+      ],
+      "status": "published",
+      "mappingMethod": "title-and-description-lexicon",
+      "notes": "Matched שְׁאוֹל (šᵉʾôl) \"Sheol\" to OSHB HebrewLexicon (mfl)."
+    },
+    {
+      "id": "youtube:video:-DIx1sYbTUc",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=-DIx1sYbTUc",
+      "embedUrl": "https://www.youtube.com/embed/-DIx1sYbTUc",
+      "title": "Isaiah 8:23 Zebulun, Naphtali, and Galilee? #biblestudy #bible",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:8:23"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 8:23."
+    },
+    {
+      "id": "youtube:video:T88temsHtGo",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=T88temsHtGo",
+      "embedUrl": "https://www.youtube.com/embed/T88temsHtGo",
+      "title": "Isaiah 8:21 Hungry and Angry #biblestudy #bible",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:8:21"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 8:21."
+    },
+    {
+      "id": "youtube:video:CMTuHzmcuR4",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=CMTuHzmcuR4",
+      "embedUrl": "https://www.youtube.com/embed/CMTuHzmcuR4",
+      "title": "Isaiah 8:20 To the Teaching! #biblestudy #bible",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:8:20"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 8:20."
+    },
+    {
+      "id": "youtube:video:y_xaiqf0xf0",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=y_xaiqf0xf0",
+      "embedUrl": "https://www.youtube.com/embed/y_xaiqf0xf0",
+      "title": "Isaiah 8:19b Inquire of the dead #biblestudy #bible",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:8:19"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 8:19b."
+    },
+    {
+      "id": "youtube:video:n5UNfJTUct4",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=n5UNfJTUct4",
+      "embedUrl": "https://www.youtube.com/embed/n5UNfJTUct4",
+      "title": "Isaiah 8:19 Necromancers #biblestudy #bible",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:8:19"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 8:19."
+    },
+    {
+      "id": "youtube:video:4fKyConnbmY",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=4fKyConnbmY",
+      "embedUrl": "https://www.youtube.com/embed/4fKyConnbmY",
+      "title": "Isaiah 8:17 The LORD of Mount Zion #biblestudy #bible",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:8:17"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 8:17."
+    },
+    {
+      "id": "youtube:video:83sk26O9y94",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=83sk26O9y94",
+      "embedUrl": "https://www.youtube.com/embed/83sk26O9y94",
+      "title": "Isaiah 8:16 Bind the Testimony #biblestudy #bible",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:8:16"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 8:16."
+    },
+    {
+      "id": "youtube:video:tYVGTfxieTE",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=tYVGTfxieTE",
+      "embedUrl": "https://www.youtube.com/embed/tYVGTfxieTE",
+      "title": "Isaiah 8:14 A stone of offense #biblestudy #bibleverse",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:8:14"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 8:14."
+    },
+    {
+      "id": "youtube:video:ARxRn2HPBjM",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=ARxRn2HPBjM",
+      "embedUrl": "https://www.youtube.com/embed/ARxRn2HPBjM",
+      "title": "Isaiah 8:11 A conspiracy! #biblestudy #bibleverse",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:8:11"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 8:11."
+    },
+    {
+      "id": "youtube:video:JKFrODEXSDU",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=JKFrODEXSDU",
+      "embedUrl": "https://www.youtube.com/embed/JKFrODEXSDU",
+      "title": "Isaiah 8:9 Strap on your armor and be shattered #biblestudy #bibleverse",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:8:9"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 8:9."
+    },
+    {
+      "id": "youtube:video:bU952ayllgg",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=bU952ayllgg",
+      "embedUrl": "https://www.youtube.com/embed/bU952ayllgg",
+      "title": "Isaiah 8:7 Outspread wings over Emmanuel's land #biblestudy #bibleverse",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:8:7"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 8:7."
+    },
+    {
+      "id": "youtube:video:AmqhEfxlflg",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=AmqhEfxlflg",
+      "embedUrl": "https://www.youtube.com/embed/AmqhEfxlflg",
+      "title": "Isaiah 8:6 The people will melt #biblestudy #bibleverse",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:8:6"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 8:6."
+    },
+    {
+      "id": "youtube:video:ErVdFFlgtuY",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=ErVdFFlgtuY",
+      "embedUrl": "https://www.youtube.com/embed/ErVdFFlgtuY",
+      "title": "Isaiah 8:5 Waters of Shiloah vs the Euphrates #biblestudy #bibleverse",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:8:5"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 8:5."
+    },
+    {
+      "id": "youtube:video:3KF7G8o4LaQ",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=3KF7G8o4LaQ",
+      "embedUrl": "https://www.youtube.com/embed/3KF7G8o4LaQ",
+      "title": "Isaiah 8:4 Is that really the name we are going to use? #biblestudy #bibleverse #hope",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:8:4"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 8:4."
+    },
+    {
+      "id": "youtube:video:IY5qu8da2Ek",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=IY5qu8da2Ek",
+      "embedUrl": "https://www.youtube.com/embed/IY5qu8da2Ek",
+      "title": "Isaiah 8:3 The prophetess has a boy! #biblicalarchaeology #ancienthebrew #biblestudy #bibleverse",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:8:3"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 8:3."
+    },
+    {
+      "id": "youtube:video:J8yEeS7NoNo",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=J8yEeS7NoNo",
+      "embedUrl": "https://www.youtube.com/embed/J8yEeS7NoNo",
+      "title": "Isaiah 8:2 Calling priests as witnesses #biblestudy #bibleverse",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:8:2"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 8:2."
+    },
+    {
+      "id": "youtube:video:sMFD1bhZ85c",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=sMFD1bhZ85c",
+      "embedUrl": "https://www.youtube.com/embed/sMFD1bhZ85c",
+      "title": "Isaiah 8:1 A big tablet for Maher Shalal Hash Baz #biblestudy #bibleverse",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:8:1"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 8:1."
+    },
+    {
+      "id": "youtube:video:AKaW7MKokvM",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=AKaW7MKokvM",
+      "embedUrl": "https://www.youtube.com/embed/AKaW7MKokvM",
+      "title": "Isaiah 7:23 Fighting with briers and thorns with a bow #biblestudy #bibleverse",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:7:23"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 7:23."
+    },
+    {
+      "id": "youtube:video:2yJhE_wA0R8",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=2yJhE_wA0R8",
+      "embedUrl": "https://www.youtube.com/embed/2yJhE_wA0R8",
+      "title": "Isaiah 7:21 Curds and Honey is good enough for me #biblestudy #bibleverse",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:7:21"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 7:21."
+    },
+    {
+      "id": "youtube:video:9O3gojAVTsA",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=9O3gojAVTsA",
+      "embedUrl": "https://www.youtube.com/embed/9O3gojAVTsA",
+      "title": "Isaiah 7:20 God shaves with a razor #biblestudy #bibleverse",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:7:20"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 7:20."
+    },
+    {
+      "id": "youtube:video:fecMOXYe5rA",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=fecMOXYe5rA",
+      "embedUrl": "https://www.youtube.com/embed/fecMOXYe5rA",
+      "title": "Isaiah 7:19 God sends flies and bees everywhere #biblestudy #bibleverse",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:7:19"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 7:19."
+    },
+    {
+      "id": "youtube:video:er7VNn4ZhC0",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=er7VNn4ZhC0",
+      "embedUrl": "https://www.youtube.com/embed/er7VNn4ZhC0",
+      "title": "Isaiah 7:18 Assyrian invasion of Israel. Can you whistle for a fly? #biblestudy #bibleverse",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:7:18"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 7:18."
+    },
+    {
+      "id": "youtube:video:9hSqTMOXNgU",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=9hSqTMOXNgU",
+      "embedUrl": "https://www.youtube.com/embed/9hSqTMOXNgU",
+      "title": "Isaiah 7:17 Emmanuel, Hezekiah and the King of Assyria #biblestudy #bibleverse",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:7:17"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 7:17."
+    },
+    {
+      "id": "youtube:video:sFgrP6tNR4Q",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=sFgrP6tNR4Q",
+      "embedUrl": "https://www.youtube.com/embed/sFgrP6tNR4Q",
+      "title": "Isaiah 7:15 #biblestudy #bibleverse #bible",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:7:15"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 7:15."
+    },
+    {
+      "id": "youtube:video:EEliucmqRlA",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=EEliucmqRlA",
+      "embedUrl": "https://www.youtube.com/embed/EEliucmqRlA",
+      "title": "Isaiah 7:12 #biblestudy #bibleverse #bible",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:7:12"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 7:12."
+    },
+    {
+      "id": "youtube:video:OtokrXGzDPo",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=OtokrXGzDPo",
+      "embedUrl": "https://www.youtube.com/embed/OtokrXGzDPo",
+      "title": "Isaiah 7:14 #biblestudy #bibleverse #bible",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:7:14"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 7:14."
+    },
+    {
+      "id": "youtube:video:xCJqMRBsKTc",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=xCJqMRBsKTc",
+      "embedUrl": "https://www.youtube.com/embed/xCJqMRBsKTc",
+      "title": "Matthew #biblestudy #bibleverse #bible",
+      "targetType": "unmapped",
+      "targets": [],
+      "status": "review",
+      "mappingMethod": "channel-refresh-unmapped",
+      "notes": "General Hebrew Bible, alphabet, or archaeology video; no single passage or lemma target."
+    },
+    {
+      "id": "youtube:video:UpekFDLk1C4",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=UpekFDLk1C4",
+      "embedUrl": "https://www.youtube.com/embed/UpekFDLk1C4",
+      "title": "Isaiah 7:10 #biblestudy #bibleverse #bible",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:7:10"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 7:10."
+    },
+    {
+      "id": "youtube:video:uuG25LLwcYM",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=uuG25LLwcYM",
+      "embedUrl": "https://www.youtube.com/embed/uuG25LLwcYM",
+      "title": "Pesher  #ancienthebrew #deadseascrolls #biblestudy  #bible",
+      "targetType": "unmapped",
+      "targets": [],
+      "status": "review",
+      "mappingMethod": "channel-refresh-unmapped",
+      "notes": "General Hebrew Bible, alphabet, or archaeology video; no single passage or lemma target."
+    },
+    {
+      "id": "youtube:video:u5gjvvdIFwo",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=u5gjvvdIFwo",
+      "embedUrl": "https://www.youtube.com/embed/u5gjvvdIFwo",
+      "title": "Isaiah 7:7 #biblestudy #bibleverse #bible",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:7:7"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 7:7."
+    },
+    {
+      "id": "youtube:video:a-E6K0gI95U",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=a-E6K0gI95U",
+      "embedUrl": "https://www.youtube.com/embed/a-E6K0gI95U",
+      "title": "Isaiah 7:5 #biblestudy #bibleverse #bible",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:7:5"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 7:5."
+    },
+    {
+      "id": "youtube:video:LFe61JVbfEA",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=LFe61JVbfEA",
+      "embedUrl": "https://www.youtube.com/embed/LFe61JVbfEA",
+      "title": "Carnealian Seal #biblestudy #bibleverse #bible",
+      "targetType": "unmapped",
+      "targets": [],
+      "status": "review",
+      "mappingMethod": "channel-refresh-unmapped",
+      "notes": "General Hebrew Bible, alphabet, or archaeology video; no single passage or lemma target."
+    },
+    {
+      "id": "youtube:video:2DLG86X99AQ",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=2DLG86X99AQ",
+      "embedUrl": "https://www.youtube.com/embed/2DLG86X99AQ",
+      "title": "Isaiah 7:4 #biblestudy #bibleverse #bible",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:7:4"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 7:4."
+    },
+    {
+      "id": "youtube:video:JNeCY7w63hg",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=JNeCY7w63hg",
+      "embedUrl": "https://www.youtube.com/embed/JNeCY7w63hg",
+      "title": "Seal of Ahaz  #jewishhistory #ancientisrael #biblestudy #bible",
+      "targetType": "unmapped",
+      "targets": [],
+      "status": "review",
+      "mappingMethod": "channel-refresh-unmapped",
+      "notes": "General Hebrew Bible, alphabet, or archaeology video; no single passage or lemma target."
+    },
+    {
+      "id": "youtube:video:0x9LJ5SSU1M",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=0x9LJ5SSU1M",
+      "embedUrl": "https://www.youtube.com/embed/0x9LJ5SSU1M",
+      "title": "Hezekiah Tunnel 1  #ancientisrael #biblestudy #bible",
+      "targetType": "unmapped",
+      "targets": [],
+      "status": "review",
+      "mappingMethod": "channel-refresh-unmapped",
+      "notes": "General Hebrew Bible, alphabet, or archaeology video; no single passage or lemma target."
+    },
+    {
+      "id": "youtube:video:QxACRbea3hg",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=QxACRbea3hg",
+      "embedUrl": "https://www.youtube.com/embed/QxACRbea3hg",
+      "title": "Isaiah 7:3 #biblestudy #bibleverse #bible",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:7:3"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 7:3."
+    },
+    {
+      "id": "youtube:video:EF8HYvieJ74",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=EF8HYvieJ74",
+      "embedUrl": "https://www.youtube.com/embed/EF8HYvieJ74",
+      "title": "Hezekiah Tunnel 2  #hezekiahstunnel #ancientisrael #biblestudy #bible",
+      "targetType": "unmapped",
+      "targets": [],
+      "status": "review",
+      "mappingMethod": "channel-refresh-unmapped",
+      "notes": "General Hebrew Bible, alphabet, or archaeology video; no single passage or lemma target."
+    },
+    {
+      "id": "youtube:video:hWdV8ug311U",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=hWdV8ug311U",
+      "embedUrl": "https://www.youtube.com/embed/hWdV8ug311U",
+      "title": "Two Bible words reveal the secret meaning of Law and Sin  #jewishlaw #hebrew #biblestudy #bible",
+      "targetType": "unmapped",
+      "targets": [],
+      "status": "review",
+      "mappingMethod": "channel-refresh-unmapped",
+      "notes": "General Hebrew Bible, alphabet, or archaeology video; no single passage or lemma target."
+    },
+    {
+      "id": "youtube:video:DaUk1y7nEzE",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=DaUk1y7nEzE",
+      "embedUrl": "https://www.youtube.com/embed/DaUk1y7nEzE",
+      "title": "Exodus 3:2 - The Angel of the Lord shares Hair Care Products",
+      "targetType": "verse",
+      "targets": [
+        "verse:exod:3:2"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Exodus 3:2."
+    },
+    {
+      "id": "youtube:video:ctzC24mGJJ0",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=ctzC24mGJJ0",
+      "embedUrl": "https://www.youtube.com/embed/ctzC24mGJJ0",
+      "title": "Chiasmus in Isaiah #chiasm #biblestudy #bibleverse #bible #hebrew",
+      "targetType": "unmapped",
+      "targets": [],
+      "status": "review",
+      "mappingMethod": "channel-refresh-unmapped",
+      "notes": "General Hebrew Bible, alphabet, or archaeology video; no single passage or lemma target."
+    },
+    {
+      "id": "youtube:video:LT7h3Ql5XbY",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=LT7h3Ql5XbY",
+      "embedUrl": "https://www.youtube.com/embed/LT7h3Ql5XbY",
+      "title": "Repetition in Isaiah #biblestudy #bibleverse #bible",
+      "targetType": "unmapped",
+      "targets": [],
+      "status": "review",
+      "mappingMethod": "channel-refresh-unmapped",
+      "notes": "General Hebrew Bible, alphabet, or archaeology video; no single passage or lemma target."
+    },
+    {
+      "id": "youtube:video:d8VRyzftWK0",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=d8VRyzftWK0",
+      "embedUrl": "https://www.youtube.com/embed/d8VRyzftWK0",
+      "title": "The Wife of God? Lady Wisdom - Proverbs 8:22-23 #biblestudy #bibleverse #bible",
+      "targetType": "verse",
+      "targets": [
+        "verse:prov:8:22",
+        "verse:prov:8:23"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Proverbs 8:22-23."
+    },
+    {
+      "id": "youtube:video:aIKLEd2eoWA",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=aIKLEd2eoWA",
+      "embedUrl": "https://www.youtube.com/embed/aIKLEd2eoWA",
+      "title": "Gen 2:25 #biblestudy #bibleverse #bible",
+      "targetType": "verse",
+      "targets": [
+        "verse:gen:2:25"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Genesis 2:25."
+    },
+    {
+      "id": "youtube:video:JgHenoO5ArI",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=JgHenoO5ArI",
+      "embedUrl": "https://www.youtube.com/embed/JgHenoO5ArI",
+      "title": "Isaiah 22:5 #biblestudy #bibleverse #bible",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:22:5"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 22:5."
+    },
+    {
+      "id": "youtube:video:i06dH7FFADY",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=i06dH7FFADY",
+      "embedUrl": "https://www.youtube.com/embed/i06dH7FFADY",
+      "title": "Isaiah 5:7 The Injustice of it all! #biblestudy #bibleverse #bible",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:5:7"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 5:7."
+    },
+    {
+      "id": "youtube:video:A3aMEjz0y2A",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=A3aMEjz0y2A",
+      "embedUrl": "https://www.youtube.com/embed/A3aMEjz0y2A",
+      "title": "Song of Songs 1:1 #biblestudy #bibleverse #bible",
+      "targetType": "verse",
+      "targets": [
+        "verse:song:1:1"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Song of Songs 1:1."
+    },
+    {
+      "id": "youtube:video:Y4zPEwuEpqM",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=Y4zPEwuEpqM",
+      "embedUrl": "https://www.youtube.com/embed/Y4zPEwuEpqM",
+      "title": "Lamentations 3:47 #biblestudy #bibleverse #bible",
+      "targetType": "verse",
+      "targets": [
+        "verse:lam:3:47"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Lamentations 3:47."
+    },
+    {
+      "id": "youtube:video:Fby5pyJ6YfI",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=Fby5pyJ6YfI",
+      "embedUrl": "https://www.youtube.com/embed/Fby5pyJ6YfI",
+      "title": "Job 40:10 #biblestudy #bibleverse #bible",
+      "targetType": "verse",
+      "targets": [
+        "verse:job:40:10"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Job 40:10."
+    },
+    {
+      "id": "youtube:video:c_9rt3lB6sc",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=c_9rt3lB6sc",
+      "embedUrl": "https://www.youtube.com/embed/c_9rt3lB6sc",
+      "title": "Psalm 37:20 #biblestudy #bibleverse #bible",
+      "targetType": "verse",
+      "targets": [
+        "verse:ps:37:20"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Psalm 37:20."
+    },
+    {
+      "id": "youtube:video:i_X9aBR_oNk",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=i_X9aBR_oNk",
+      "embedUrl": "https://www.youtube.com/embed/i_X9aBR_oNk",
+      "title": "Proverbs 13:24 Spare the Rod, Spoil the Child",
+      "targetType": "verse",
+      "targets": [
+        "verse:prov:13:24"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Proverbs 13:24."
+    },
+    {
+      "id": "youtube:video:m5VxW-SRoAc",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=m5VxW-SRoAc",
+      "embedUrl": "https://www.youtube.com/embed/m5VxW-SRoAc",
+      "title": "Isaiah 2:18 #biblestudy #bibleverse #bible",
+      "targetType": "verse",
+      "targets": [
+        "verse:isa:2:18"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Isaiah 2:18."
+    },
+    {
+      "id": "youtube:video:Hm9xsOHm9pM",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=Hm9xsOHm9pM",
+      "embedUrl": "https://www.youtube.com/embed/Hm9xsOHm9pM",
+      "title": "Chiasm in Isaiah 1",
+      "targetType": "chapter",
+      "targets": [
+        "chapter:isa:1"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Chiasm in Isaiah 1."
+    },
+    {
+      "id": "youtube:video:A0-VrBdkwe0",
+      "provider": "Hebrew Bible with Gilgamesh",
+      "kind": "video",
+      "url": "https://www.youtube.com/watch?v=A0-VrBdkwe0",
+      "embedUrl": "https://www.youtube.com/embed/A0-VrBdkwe0",
+      "title": "Genesis 1:2 The First Rhyme #biblestudy #bibleverse #bible",
+      "targetType": "verse",
+      "targets": [
+        "verse:gen:1:2"
+      ],
+      "status": "published",
+      "mappingMethod": "title-reference",
+      "notes": "Parsed passage reference from title: Genesis 1:2."
+    },
+    {
       "id": "youtube:video:av_FvQCwoJU",
       "provider": "Hebrew Bible with Gilgamesh",
       "kind": "video",
@@ -23,7 +1975,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=r_yjC5n033U",
       "embedUrl": "https://www.youtube.com/embed/r_yjC5n033U",
-      "title": "New Website to Study Hebrew Bible - Openhebrewbible.com",
+      "title": "OpenHebrewBible.com — Free Tool to Study the Hebrew Bible",
       "targetType": "unmapped",
       "targets": [],
       "status": "review",
@@ -36,7 +1988,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=vWTAtSBY2Ic",
       "embedUrl": "https://www.youtube.com/embed/vWTAtSBY2Ic",
-      "title": "Vocabulary word noun תֹּף (tōp) \"drum\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Tof (תֹּף) \"Hand-Drum\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:nvu"
@@ -51,7 +2003,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=2OKN7a7GSWE",
       "embedUrl": "https://www.youtube.com/embed/2OKN7a7GSWE",
-      "title": "Vocabulary word אֲחַשְׁדַּרְפַּן (ʾaḥašdarpan) \"satrap\" from the Bible #biblestudy #hebrewbible",
+      "title": "Achashdarpan (אֲחַשְׁדַּרְפַּן) — What \"Satrap\" Means in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:anc"
@@ -81,7 +2033,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=cYWmlV61Qmc",
       "embedUrl": "https://www.youtube.com/embed/cYWmlV61Qmc",
-      "title": "Vocabulary word פַּרְדֵּס (pardēs) \"garden\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Pardes (פַּרְדֵּס) \"Garden\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:kjp"
@@ -96,7 +2048,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=C8LDhRsDAmE",
       "embedUrl": "https://www.youtube.com/embed/C8LDhRsDAmE",
-      "title": "Vocabulary word קִנָּמוֹן (qinnāmôn) \"cinnamon\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Qinnamon (קִנָּמוֹן) \"Cinnamon\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:lji"
@@ -111,7 +2063,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=BJw143IBTto",
       "embedUrl": "https://www.youtube.com/embed/BJw143IBTto",
-      "title": "Vocabulary word  אֵפוֹד (ʾēpôd) \"ephod\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Ephod (אֵפוֹד) Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:azo"
@@ -141,7 +2093,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=VJ0vYl2P2lg",
       "embedUrl": "https://www.youtube.com/embed/VJ0vYl2P2lg",
-      "title": "Vocabulary word רְפָאִים (rᵉp̄āʾîm) \"ghosts/giants\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Rephaim (רְפָאִים) Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:mbu",
@@ -157,7 +2109,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=UIIpmA9puE8",
       "embedUrl": "https://www.youtube.com/embed/UIIpmA9puE8",
-      "title": "Vocabulary word אֲהָהּ (ʾăhāh) \"AHAHAHAH!!!!\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Ahah (אֲהָהּ) \"Alas!\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:agp"
@@ -172,7 +2124,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=AqntP3VZogM",
       "embedUrl": "https://www.youtube.com/embed/AqntP3VZogM",
-      "title": "The Sassy Daughter of Zion - Isaiah 37 Part 2",
+      "title": "Isaiah 37 (Part 2) — Sennacherib's Threat and Zion's Response",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:37"
@@ -187,7 +2139,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=h0u-HGnneVY",
       "embedUrl": "https://www.youtube.com/embed/h0u-HGnneVY",
-      "title": "Vocabulary word שַׁעַטְנֵז (šaʿaṭnēz) \"mixed fabric\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Shatnez (שַׁעַטְנֵז) \"Mixed Fabric\" Mean in the Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:ndi"
@@ -202,7 +2154,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=P3i37z8MTa8",
       "embedUrl": "https://www.youtube.com/embed/P3i37z8MTa8",
-      "title": "Vocabulary word בְּהֵמָה (bᵉhēmâ) \"beast\" from the Bible #biblestudy #hebrewbible",
+      "title": "Behemah (בְּהֵמָה) — What \"Beast\" and \"Behemoth\" Mean in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:bkx"
@@ -217,7 +2169,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=2d8v6S2OKUw",
       "embedUrl": "https://www.youtube.com/embed/2d8v6S2OKUw",
-      "title": "Vocabulary word נוס (n-w-s) \"flee\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Nus (נוס) \"Flee\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:icn"
@@ -247,7 +2199,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=Ey9ML6lVppc",
       "embedUrl": "https://www.youtube.com/embed/Ey9ML6lVppc",
-      "title": "Vocabulary word נֶגֶב (negev) \"south\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Negev (נֶגֶב) \"South\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:hzi"
@@ -262,7 +2214,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=npzMjnuddAQ",
       "embedUrl": "https://www.youtube.com/embed/npzMjnuddAQ",
-      "title": "Vocabulary word חזק (ḥ-z-q) \"strong\" from the Bible #biblestudy #hebrewbible",
+      "title": "Chazaq / Hazaq (חזק) — What \"Strong\" Means in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:dsn",
@@ -281,7 +2233,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=OzsyNyUFjiY",
       "embedUrl": "https://www.youtube.com/embed/OzsyNyUFjiY",
-      "title": "Vocabulary word מִשְׁפָּחָה (mišpāḥāh) “family” from the Bible #biblestudy #hebrewbible",
+      "title": "Mishpachah (מִשְׁפָּחָה) — What \"Family\" and \"Clan\" Mean in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:hve"
@@ -311,7 +2263,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=jGGwYPQiYN8",
       "embedUrl": "https://www.youtube.com/embed/jGGwYPQiYN8",
-      "title": "Vocabulary word כַּף (kap) \"palm\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Kaf / Kap (כַּף) \"Palm\" Mean in Biblical Hebrew?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:fwl",
@@ -327,7 +2279,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=Syki7NWwLRM",
       "embedUrl": "https://www.youtube.com/embed/Syki7NWwLRM",
-      "title": "Vocabulary word יָד (yād) \"hand\" from the Bible #biblestudy #hebrewbible",
+      "title": "Yad (יָד) — What \"Hand\" and \"Power\" Mean in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:eug",
@@ -356,7 +2308,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=raPNxuxGmSQ",
       "embedUrl": "https://www.youtube.com/embed/raPNxuxGmSQ",
-      "title": "Vocabulary word נַחַל (naḥal) \"wadi\" from the Bible #biblestudy #hebrewbible",
+      "title": "Nachal / Nahal (נַחַל) — What \"Wadi\" and \"Stream\" Mean in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:idx",
@@ -373,7 +2325,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=ykStyYyxxhI",
       "embedUrl": "https://www.youtube.com/embed/ykStyYyxxhI",
-      "title": "Vocabulary word גֶּפֶן (gepen) \"vine\" from the Bible #biblestudy #hebrewbible",
+      "title": "Gefen / Gepen (גֶּפֶן) — What \"Vine\" Means in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:cmw"
@@ -401,7 +2353,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=UQ1r_qIu74U",
       "embedUrl": "https://www.youtube.com/embed/UQ1r_qIu74U",
-      "title": "Vocabulary word נְחֹשֶׁת (nᵉḥōšet) \"bronze\" from the Bible #biblestudy #hebrewbible",
+      "title": "Nechoshet (נְחֹשֶׁת) — What \"Bronze\" Means in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:iew",
@@ -417,7 +2369,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=NPLRMVKlQ2o",
       "embedUrl": "https://www.youtube.com/embed/NPLRMVKlQ2o",
-      "title": "Vocabulary word קלל (q-l-l) \"curse\" from the Bible #biblestudy #hebrewbible",
+      "title": "Qalal (קלל) — What \"Curse\" and \"Be Light\" Mean in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:lhw",
@@ -433,7 +2385,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=_dJfd7LwAlA",
       "embedUrl": "https://www.youtube.com/embed/_dJfd7LwAlA",
-      "title": "Vocabulary word מלך (m-l-k) \"king\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Melek / Melech (מלך) \"King\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:hae",
@@ -467,7 +2419,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=7_xs09uWpoY",
       "embedUrl": "https://www.youtube.com/embed/7_xs09uWpoY",
-      "title": "Vocabulary word שלך (š-l-k) \"throw\" from the Bible #biblestudy #hebrewbible",
+      "title": "Shalakh / Hishlikh (שלך) — What \"To Throw\" Means in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:mwl",
@@ -483,7 +2435,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=68ic3dYaA3A",
       "embedUrl": "https://www.youtube.com/embed/68ic3dYaA3A",
-      "title": "Vocabulary word חוּץ (ḥûṣ) \"outside\" from the Bible #biblestudy #hebrewbible",
+      "title": "Chutz / Hutz (חוּץ) — What \"Outside\" and \"Street\" Mean in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:dra"
@@ -498,7 +2450,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=-0pb4XT0Q5c",
       "embedUrl": "https://www.youtube.com/embed/-0pb4XT0Q5c",
-      "title": "Zion Restored! Exiles Return! - Isaiah 35",
+      "title": "Isaiah 35 — Zion Restored and the Highway of Holiness",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:35"
@@ -513,7 +2465,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=caKZhBEJTBc",
       "embedUrl": "https://www.youtube.com/embed/caKZhBEJTBc",
-      "title": "Vocabulary word חסר (ḥ-s-r) \"lacking/want\" from the Bible #biblestudy #hebrewbible",
+      "title": "Chasar / Hasar (חסר) — What \"Lack\" and \"Want\" Mean in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:ojo",
@@ -532,7 +2484,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=Z-SbxSOuDD4",
       "embedUrl": "https://www.youtube.com/embed/Z-SbxSOuDD4",
-      "title": "Lilith: Queen of Hell - Isaiah 34",
+      "title": "Isaiah 34 — Edom's Desolation and Lilith in the Hebrew Text",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:34"
@@ -547,7 +2499,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=gBasXUSYTjo",
       "embedUrl": "https://www.youtube.com/embed/gBasXUSYTjo",
-      "title": "Vocabulary word קָהָל (qāhāl) \"assembly\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Qahal / Kahal (קָהָל) \"Assembly\" Mean in the Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:ldz",
@@ -563,7 +2515,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=I9nuMPBGFm0",
       "embedUrl": "https://www.youtube.com/embed/I9nuMPBGFm0",
-      "title": "Vocabulary word  לחם (l-ḥ-m) \"war\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Lacham (לחם) \"War\" and \"Battle\" Mean in Biblical Hebrew?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:gey",
@@ -582,7 +2534,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=E0JpvcQTQJ8",
       "embedUrl": "https://www.youtube.com/embed/E0JpvcQTQJ8",
-      "title": "Vocabulary word לֶחֶם (leḥem) \"bread\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Lechem / Lehem (לֶחֶם) \"Bread\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:gey",
@@ -601,7 +2553,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=ztE5yt-Sht8",
       "embedUrl": "https://www.youtube.com/embed/ztE5yt-Sht8",
-      "title": "Vocabulary word  ישע (y-š-ʿ) \"save\" from the Bible #biblestudy #hebrewbible",
+      "title": "Yasha (ישע) — What \"Save\" and \"Salvation\" Mean in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:flu",
@@ -617,7 +2569,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=SyaqXDKv0rc",
       "embedUrl": "https://www.youtube.com/embed/SyaqXDKv0rc",
-      "title": "Isaiah 33:15-24: Who Can Dwell with the Consuming Fire?",
+      "title": "Isaiah 33:15–24 — Who Can Dwell with the Consuming Fire?",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:33"
@@ -632,7 +2584,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=Cp_ElLnaeMg",
       "embedUrl": "https://www.youtube.com/embed/Cp_ElLnaeMg",
-      "title": "Vocabulary word סֻכָּה (sukkâ) \"booth\" from the Bible #biblestudy #hebrewbible",
+      "title": "Sukkah (סֻכָּה) — What \"Booth\" and \"Shelter\" Mean in the Hebrew Bible",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:itj"
@@ -660,7 +2612,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=abh8ubjWQXk",
       "embedUrl": "https://www.youtube.com/embed/abh8ubjWQXk",
-      "title": "Vocabulary word נשׁק (n-š-q) \"to kiss\" from the Bible #biblestudy #hebrewbible",
+      "title": "Nashaq (נשׁק) — What \"To Kiss\" Means in the Hebrew Bible",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:ioi",
@@ -677,7 +2629,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=MGcGZ8sNOIc",
       "embedUrl": "https://www.youtube.com/embed/MGcGZ8sNOIc",
-      "title": "Vocabulary word סֶ֫לָה (selāh) ? from the Bible #biblestudy #hebrewbible",
+      "title": "Selah (סֶ֫לָה) — Meaning of \"Selah\" in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:iui",
@@ -709,7 +2661,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=WFOEW9kQDqg",
       "embedUrl": "https://www.youtube.com/embed/WFOEW9kQDqg",
-      "title": "Vocabulary word מַיִם (mayim) \"water\"  from the Bible #biblestudy #hebrewbible",
+      "title": "Mayim (מַיִם) — What \"Water\" Means in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:gvs"
@@ -724,7 +2676,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=QCD-mPNfS2Q",
       "embedUrl": "https://www.youtube.com/embed/QCD-mPNfS2Q",
-      "title": "Vocabulary word לַיְלָה (laylāh) \"night,\"  from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Laylah / Laila (לַיְלָה) \"Night\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:gfp"
@@ -754,7 +2706,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=VXUc6nuqotA",
       "embedUrl": "https://www.youtube.com/embed/VXUc6nuqotA",
-      "title": "Vocabulary word חטא (ḥ-ṭ-ʾ) \"sin\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Chata / Hata (חטא) Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:dsy",
@@ -771,10 +2723,10 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=8CoBYByf_jo",
       "embedUrl": "https://www.youtube.com/embed/8CoBYByf_jo",
-      "title": "Vocabulary word עַפְעַפִּים (ʿapʿappîm) \"Eyelashes\" from the Bible #biblestudy #hebrewbible",
+      "title": "Afappim (עַפְעַפִּים) — What \"Eyelashes\" Means in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
-        "lemma:oshb-lexicon:עפעף"
+        "lemma:oshb-lexicon:jrd"
       ],
       "status": "published",
       "mappingMethod": "user-document-target",
@@ -786,7 +2738,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=ypNnDfcnC9g",
       "embedUrl": "https://www.youtube.com/embed/ypNnDfcnC9g",
-      "title": "Vocabulary word  אֶפֶס (ʾepes) \"Nothing\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Efes (אֶפֶס) \"End\" and \"Nothing\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:bab",
@@ -803,7 +2755,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=jWQARHUmgno",
       "embedUrl": "https://www.youtube.com/embed/jWQARHUmgno",
-      "title": "Vocabulary word מַלְאָךְ (malʾāk) \"Angel\" from the Bible #biblestudy #hebrewbible",
+      "title": "Malak / Malach (מַלְאָךְ) — What \"Angel\" and \"Messenger\" Mean in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:gzb",
@@ -832,7 +2784,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=tpuLQ4Dz-W8",
       "embedUrl": "https://www.youtube.com/embed/tpuLQ4Dz-W8",
-      "title": "Vocabulary word נקם (n-q-m) \"vengeance\" from the Bible #biblestudy #hebrewbible",
+      "title": "Naqam / Nakam (נקם) — What \"Vengeance\" Means in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:imq",
@@ -863,7 +2815,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=THii40auTu4",
       "embedUrl": "https://www.youtube.com/embed/THii40auTu4",
-      "title": "Vocabulary word  ישׁב (y-š-b) \"Sit\" or \"Dwell\" from the Bible #biblestudy #hebrewbible",
+      "title": "Yashav (ישׁב) — What \"Sit\" and \"Dwell\" Mean in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:fke"
@@ -878,7 +2830,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=TgUF_cPt2_Y",
       "embedUrl": "https://www.youtube.com/embed/TgUF_cPt2_Y",
-      "title": "Vocabulary word תעה (t-ʿ-h) \"Wandering/Staggering\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Taah (תעה) \"Wandering\" and \"Staggering\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:nve"
@@ -893,7 +2845,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=gkuqeaA9Fow",
       "embedUrl": "https://www.youtube.com/embed/gkuqeaA9Fow",
-      "title": "Vocabulary word כֹּהֵן (kōhēn) \"priest\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Kohen / Cohen (כֹּהֵן) \"Priest\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:fpk",
@@ -910,7 +2862,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=uVFB_RXzHvI",
       "embedUrl": "https://www.youtube.com/embed/uVFB_RXzHvI",
-      "title": "Vocabulary word תַּנִּין (tannîn) \"Sea Monster\" from the Bible #biblestudy #hebrewbible",
+      "title": "Tannin (תַּנִּין) — What \"Sea Monster\" Means in the Hebrew Bible",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:pcp",
@@ -939,7 +2891,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=yTQNqOrVArs",
       "embedUrl": "https://www.youtube.com/embed/yTQNqOrVArs",
-      "title": "Vocabulary word כָּבוֹד (kābôd) \"glory\" from the Bible #biblestudy #hebrewbible",
+      "title": "Kavod (כָּבוֹד) — Meaning of \"Glory\" and Honor in the Hebrew Bible",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:foc",
@@ -968,7 +2920,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=gL_MlAepu5g",
       "embedUrl": "https://www.youtube.com/embed/gL_MlAepu5g",
-      "title": "Vocabulary word דַּעַת (daʿat) \"knowledge\" from the Bible #biblestudy #hebrewbible",
+      "title": "Daat (דַּעַת) — What \"Knowledge\" Means in the Hebrew Bible",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:cvy"
@@ -983,7 +2935,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=8z8Rm-oJGgY",
       "embedUrl": "https://www.youtube.com/embed/8z8Rm-oJGgY",
-      "title": "Vocabulary word ישׁר (y-š-r) \"Straight\" or \"Just\" from the Bible #biblestudy #hebrewbible",
+      "title": "Yashar (ישׁר) — What \"Straight\" and \"Upright\" Mean in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:fmc",
@@ -1001,7 +2953,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=0jKWB5P0rxI",
       "embedUrl": "https://www.youtube.com/embed/0jKWB5P0rxI",
-      "title": "Hidden Parallel in Isaiah 31 #biblestudy",
+      "title": "Isaiah 31 — The Hidden Parallel: Egypt's Horses and God's Protection",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:31"
@@ -1016,7 +2968,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=EeMhwbrQSRU",
       "embedUrl": "https://www.youtube.com/embed/EeMhwbrQSRU",
-      "title": "Vocabulary word דּוֹר (dôr) \"generation\" from the Bible #biblestudy #hebrewbible",
+      "title": "Dor (דּוֹר) — What \"Generation\" Means in the Hebrew Bible",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:csr",
@@ -1034,7 +2986,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=ztY9UGfJgy8",
       "embedUrl": "https://www.youtube.com/embed/ztY9UGfJgy8",
-      "title": "Vocabulary word חכם (ḥ-k-m) \"wisdom\" from the Bible #biblestudy #hebrewbible",
+      "title": "Chakam / Chokhmah (חכם) — What \"Wisdom\" Means in the Hebrew Bible",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:duz",
@@ -1050,7 +3002,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=nb7olRJPWsc",
       "embedUrl": "https://www.youtube.com/embed/nb7olRJPWsc",
-      "title": "Vocabulary word חָלָב (ḥālāb) \"milk\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Chalav (חָלָב) \"Milk\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:dvl",
@@ -1080,7 +3032,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=n27bkCDbAR0",
       "embedUrl": "https://www.youtube.com/embed/n27bkCDbAR0",
-      "title": "Vocabulary word תְּפִלָּה (tᵉpillâ) \"prayer\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Tefillah (תְּפִלָּה) \"Prayer\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:nwh",
@@ -1318,7 +3270,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=K-uL7tXV5VQ",
       "embedUrl": "https://www.youtube.com/embed/K-uL7tXV5VQ",
-      "title": "God teaches children line upon line: Isaiah 28-Part 2",
+      "title": "Isaiah 28:9–13 — Teaching Children \"Line Upon Line\"",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:28"
@@ -1333,7 +3285,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=Bxc0Pj6ac0w",
       "embedUrl": "https://www.youtube.com/embed/Bxc0Pj6ac0w",
-      "title": "Drunken Prophets and God's Wrath: Isaiah 28-Part 1",
+      "title": "Isaiah 28:1–8 — Drunken Prophets and the Fall of Ephraim",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:28"
@@ -1432,7 +3384,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=yBVHP4lU6Ow",
       "embedUrl": "https://www.youtube.com/embed/yBVHP4lU6Ow",
-      "title": "The true meaning of the word  שׁמר (š-m-r) from the Hebrew Bible",
+      "title": "Shamar (שׁמר) — What \"Guard\" and \"Keep\" Mean in Biblical Hebrew",
       "targetType": "unmapped",
       "targets": [],
       "status": "review",
@@ -1445,7 +3397,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=WsQoJuPjpGI",
       "embedUrl": "https://www.youtube.com/embed/WsQoJuPjpGI",
-      "title": "The true meaning of the word שֵׁם (šēm) from the Hebrew Bible",
+      "title": "What Does Shem (שֵׁם) \"Name\" Mean in the Hebrew Bible?",
       "targetType": "unmapped",
       "targets": [],
       "status": "review",
@@ -1458,7 +3410,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=I_Pmmwkm_cM",
       "embedUrl": "https://www.youtube.com/embed/I_Pmmwkm_cM",
-      "title": "Resurrection and the Dew of Light: Isaiah 26 Part 2 Bible Study",
+      "title": "Isaiah 26 (Part 2) — Resurrection and the Dew of Light",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:26"
@@ -1473,7 +3425,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=LQSO_eiTB0I",
       "embedUrl": "https://www.youtube.com/embed/LQSO_eiTB0I",
-      "title": "The true meaning of the word  שְׁאוֹל (šᵉʾôl) from the Hebrew Bible",
+      "title": "Sheol (שְׁאוֹל) — What \"Underworld\" and \"Hell\" Mean in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:mfl",
@@ -1489,7 +3441,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=Tsy3nZTEPDA",
       "embedUrl": "https://www.youtube.com/embed/Tsy3nZTEPDA",
-      "title": "Zion's gates, Peace peace, and Chiasm: Isaiah 26 Part 1",
+      "title": "Isaiah 26 (Part 1) — Zion's Gates, \"Peace, Peace,\" and Hebrew Chiasm",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:26"
@@ -1504,7 +3456,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=uyP8l0uX6n4",
       "embedUrl": "https://www.youtube.com/embed/uyP8l0uX6n4",
-      "title": "The true meaning of the word נֶפֶשׁ (nepeš) from the Hebrew Bible",
+      "title": "What Does Nephesh (נֶפֶשׁ) \"Soul\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:ikr",
@@ -1520,7 +3472,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=EC0IsJ2V8uY",
       "embedUrl": "https://www.youtube.com/embed/EC0IsJ2V8uY",
-      "title": "A Swim in a Cesspool: Isaiah 25 Part 3",
+      "title": "Isaiah 25 (Part 3) — Moab Humbled and the Hand of God",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:25"
@@ -1535,7 +3487,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=fO5rAjQ2thU",
       "embedUrl": "https://www.youtube.com/embed/fO5rAjQ2thU",
-      "title": "God Swallows Death: Isaiah 25 Part 2",
+      "title": "Isaiah 25 (Part 2) — The Mountain Feast and God Swallowing Death",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:25"
@@ -1550,7 +3502,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=V6u0KMCQWDw",
       "embedUrl": "https://www.youtube.com/embed/V6u0KMCQWDw",
-      "title": "The true meaning of the word רשׁע (r-š-ʿ) from the Hebrew Bible",
+      "title": "What Does Rasha (רשׁע) \"Evil\" and \"Guilty\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:mej",
@@ -1580,7 +3532,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=3ZiYUcgg3Lk",
       "embedUrl": "https://www.youtube.com/embed/3ZiYUcgg3Lk",
-      "title": "The true meaning of the word מִשְׁפָּט (mišpāṭ) from the Hebrew Bible",
+      "title": "Mishpat (מִשְׁפָּט) — What \"Justice\" Means in the Hebrew Bible",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:hvf"
@@ -1595,7 +3547,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=SfYQ-yU-VO8",
       "embedUrl": "https://www.youtube.com/embed/SfYQ-yU-VO8",
-      "title": "Lord Thou Art my God! Isaiah 25 Part 1",
+      "title": "Isaiah 25 (Part 1) — Song of Praise and Refuge for the Needy",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:25"
@@ -1610,7 +3562,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=jyVjIwnL-T0",
       "embedUrl": "https://www.youtube.com/embed/jyVjIwnL-T0",
-      "title": "The true meaning of the word  חָמָס (ḥāmās) from the Hebrew Bible",
+      "title": "What Does Hamas / Chamas (חָמָס) Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:dzu",
@@ -1626,7 +3578,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=5eCqtuiRftQ",
       "embedUrl": "https://www.youtube.com/embed/5eCqtuiRftQ",
-      "title": "Apocalypse of Isaiah - World Ends: Isaiah 24",
+      "title": "Isaiah 24 — The Apocalypse of Isaiah and the City of Chaos",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:24"
@@ -1641,7 +3593,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=R9w7rtX5F6A",
       "embedUrl": "https://www.youtube.com/embed/R9w7rtX5F6A",
-      "title": "The true meaning of the word כֻּתֹנֶת from the Hebrew Bible",
+      "title": "What Does Kutonet / Ketonet (כֻּתֹנֶת) Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:gal"
@@ -1656,7 +3608,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=JaGbKxb-oKE",
       "embedUrl": "https://www.youtube.com/embed/JaGbKxb-oKE",
-      "title": "Lebanese sex worker finances Jerusalem Temple: Isaiah 23",
+      "title": "Isaiah 23 — The Oracle Against Tyre and the Harbor of Nations",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:23"
@@ -1671,7 +3623,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=CkXKEnps4sE",
       "embedUrl": "https://www.youtube.com/embed/CkXKEnps4sE",
-      "title": "The true meaning of the word יָתֵד from the Hebrew Bible",
+      "title": "What Does Yated (יָתֵד) \"Stake\" or \"Nail\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:fmo"
@@ -1686,7 +3638,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=0QjDlOVrVIQ",
       "embedUrl": "https://www.youtube.com/embed/0QjDlOVrVIQ",
-      "title": "The true meaning of the word כרת from the Hebrew Bible",
+      "title": "What Does Karat (כרת) \"Cut a Covenant\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:fzh"
@@ -1701,7 +3653,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=u3VuZJkR8kw",
       "embedUrl": "https://www.youtube.com/embed/u3VuZJkR8kw",
-      "title": "The true meaning of the word מֶמְשָׁלָה from the Hebrew Bible",
+      "title": "Memshalah (מֶמְשָׁלָה) — What \"Dominion\" Means in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:hcc"
@@ -1716,7 +3668,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=ziGTaZ1DRxM",
       "embedUrl": "https://www.youtube.com/embed/ziGTaZ1DRxM",
-      "title": "The true meaning of the word תקע from the Hebrew Bible",
+      "title": "Taqa (תקע) — What \"Strike\" and \"Blow\" Mean in the Hebrew Bible",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:nxd",
@@ -1732,7 +3684,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=eUzqCz6FwIU",
       "embedUrl": "https://www.youtube.com/embed/eUzqCz6FwIU",
-      "title": "Jerusalem appoints new minister: Isaiah 22 Part 3",
+      "title": "Isaiah 22 (Part 3) — Eliakim and the Key of the House of David",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:22"
@@ -1760,7 +3712,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=fUBL-1XVzp4",
       "embedUrl": "https://www.youtube.com/embed/fUBL-1XVzp4",
-      "title": "Jerusalem's minister tossed out: Isaiah 22 Part 2",
+      "title": "Isaiah 22 (Part 2) — The Prophecy Against Shebna the Steward",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:22"
@@ -1775,7 +3727,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=ouRkDulnbK8",
       "embedUrl": "https://www.youtube.com/embed/ouRkDulnbK8",
-      "title": "The true meaning of the word עַיִן from the Hebrew Bible",
+      "title": "Ayin (עַיִן) — What \"Eye\" and \"Spring\" Mean in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:jil",
@@ -1794,7 +3746,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=qyEyyamQE1Q",
       "embedUrl": "https://www.youtube.com/embed/qyEyyamQE1Q",
-      "title": "The true meaning of the word קוֹל from the Hebrew Bible",
+      "title": "Qol / Kol (קוֹל) — What \"Voice\" and \"Sound\" Mean in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:leq"
@@ -1809,7 +3761,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=tLMCxjM9iwk",
       "embedUrl": "https://www.youtube.com/embed/tLMCxjM9iwk",
-      "title": "Jerusalem under siege: Isaiah 22",
+      "title": "Isaiah 22 (Part 1) — Jerusalem Under Siege",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:22"
@@ -1824,7 +3776,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=7Rc6drbsCcw",
       "embedUrl": "https://www.youtube.com/embed/7Rc6drbsCcw",
-      "title": "The true meaning of the word פֶּסֶל from the Hebrew Bible",
+      "title": "What Does Pesel (פֶּסֶל) \"Idol\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:khn",
@@ -1840,7 +3792,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=RVsDu3YDAXs",
       "embedUrl": "https://www.youtube.com/embed/RVsDu3YDAXs",
-      "title": "The true meaning of the word שֵׁבֶט from the Hebrew Bible",
+      "title": "Shevet (שֵׁבֶט) — What \"Rod,\" \"Scepter,\" and \"Tribe\" Mean in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:oza",
@@ -1857,7 +3809,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=b6Zr-BHCfsA",
       "embedUrl": "https://www.youtube.com/embed/b6Zr-BHCfsA",
-      "title": "Bible Prophecy of Arabia: Isaiah 21 Part 3",
+      "title": "Isaiah 21 (Part 3) — The Oracle Concerning Arabia and Qedar",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:21"
@@ -1872,7 +3824,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=tH6mXz5C_pk",
       "embedUrl": "https://www.youtube.com/embed/tH6mXz5C_pk",
-      "title": "The true meaning of the word נחש from the Hebrew Bible",
+      "title": "What Does Nachash / Nahash (נחש) \"Serpent\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:iep",
@@ -1891,7 +3843,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=JqfeRM6GRCg",
       "embedUrl": "https://www.youtube.com/embed/JqfeRM6GRCg",
-      "title": "The true meaning of the word חרב from the Hebrew Bible",
+      "title": "Cherev / Herev (חרב) — What \"Sword\" and \"Desolation\" Mean in Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:ojq",
@@ -1915,7 +3867,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=wg4Lr6Zb7JY",
       "embedUrl": "https://www.youtube.com/embed/wg4Lr6Zb7JY",
-      "title": "Watchman, What of the night? Isaiah 21 Part 2",
+      "title": "Isaiah 21 (Part 2) — Oracle Against Dumah: Watchman, What of the Night?",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:21"
@@ -1930,7 +3882,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=jkWVjDbFNQA",
       "embedUrl": "https://www.youtube.com/embed/jkWVjDbFNQA",
-      "title": "The true meaning of the word תֹּ֫הוּ from the Hebrew Bible",
+      "title": "What Does Tohu (תֹּהוּ) \"Formless\" and \"Wasteland\" Mean in the Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:noq"
@@ -1945,7 +3897,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=fkbKQ4SEsLg",
       "embedUrl": "https://www.youtube.com/embed/fkbKQ4SEsLg",
-      "title": "The true meaning of the word דשׁא from the Hebrew Bible",
+      "title": "Deshe / Dasha (דשׁא) — What \"Fresh Grass\" and \"Sprout\" Mean in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:cxh",
@@ -1961,7 +3913,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=c4gtD1wd108",
       "embedUrl": "https://www.youtube.com/embed/c4gtD1wd108",
-      "title": "The true meaning of the word קָדֹשׁ from the Hebrew Bible",
+      "title": "What Does Qadosh / Kadosh (קָדֹשׁ) \"Holy\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:lds",
@@ -1980,7 +3932,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=r5dQfbdUvzM",
       "embedUrl": "https://www.youtube.com/embed/r5dQfbdUvzM",
-      "title": "The true meaning of the word תְּהוֹם from the Hebrew Bible -",
+      "title": "Tehom (תְּהוֹם) — What \"The Deep\" Means in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:nor"
@@ -1995,7 +3947,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=9GyQ2H0uG6E",
       "embedUrl": "https://www.youtube.com/embed/9GyQ2H0uG6E",
-      "title": "Babylon's idols are smashed!-Isaiah 21 Part 1",
+      "title": "Isaiah 21 (Part 1) — The Desert of the Sea and Babylon's Fall",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:21"
@@ -2010,7 +3962,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=IWifA3C9toQ",
       "embedUrl": "https://www.youtube.com/embed/IWifA3C9toQ",
-      "title": "The true meaning of the word כָּנָף from the Hebrew Bible",
+      "title": "Kanaf (כָּנָף) — What \"Wing\" Means in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:fuz",
@@ -2026,7 +3978,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=t2y9Sii5Gm0",
       "embedUrl": "https://www.youtube.com/embed/t2y9Sii5Gm0",
-      "title": "The true meaning of the word צום from the Hebrew Bible",
+      "title": "What Does Tzom / Tsum (צום) \"Fast\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:krj",
@@ -2042,7 +3994,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=B1DpIfWJJSE",
       "embedUrl": "https://www.youtube.com/embed/B1DpIfWJJSE",
-      "title": "Religious Leader found naked in Jerusalem - Isaiah 20",
+      "title": "Isaiah 20 — Why Isaiah Walked Naked Through Jerusalem",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:20"
@@ -2057,7 +4009,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=sBiQRSFQ-3c",
       "embedUrl": "https://www.youtube.com/embed/sBiQRSFQ-3c",
-      "title": "The true meaning of the word זרע from the Hebrew Bible",
+      "title": "What Does Zera (זרע) \"Seed\" and \"Offspring\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:dlx",
@@ -2075,7 +4027,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=OF_GN9KrY3I",
       "embedUrl": "https://www.youtube.com/embed/OF_GN9KrY3I",
-      "title": "The true meaning of the word רָקִיעַ from the Hebrew Bible -",
+      "title": "What Does Raqia / Rakia (רָקִיעַ) \"Firmament\" Mean in the Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:mdw"
@@ -2090,7 +4042,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=jhPZg7zdALE",
       "embedUrl": "https://www.youtube.com/embed/jhPZg7zdALE",
-      "title": "The true meaning of the word צָבָא from the Hebrew Bible -",
+      "title": "Tsava / Sabaoth (צָבָא) — What \"Army\" and \"Hosts\" Mean in the Hebrew Bible",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:kox",
@@ -2108,7 +4060,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=1Yls_QIUbWo",
       "embedUrl": "https://www.youtube.com/embed/1Yls_QIUbWo",
-      "title": "The Lord rides a cloud to Egypt - Isaiah 19",
+      "title": "Isaiah 19 — The LORD Rides a Cloud to Egypt",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:19"
@@ -2123,7 +4075,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=6UPWP1NpT7U",
       "embedUrl": "https://www.youtube.com/embed/6UPWP1NpT7U",
-      "title": "The Pharaohs were Black and They're Coming to Zion: Isaiah 18",
+      "title": "Isaiah 18 — Cush, the Black Pharaohs, and Tribute to Zion",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:18"
@@ -2138,7 +4090,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=bQ0APO3sD6c",
       "embedUrl": "https://www.youtube.com/embed/bQ0APO3sD6c",
-      "title": "Israel, Syria, and Tumbleweeds: Isaiah 17",
+      "title": "Isaiah 17 — Oracle Against Damascus, Syria, and Israel",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:17"
@@ -2166,7 +4118,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=jpFGgrkjL9M",
       "embedUrl": "https://www.youtube.com/embed/jpFGgrkjL9M",
-      "title": "Take in the Refugees of Moab: Isaiah 16",
+      "title": "Isaiah 16 — Refuge for Moab and the Throne of David",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:16"
@@ -2181,7 +4133,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=B2SJnh7ZX80",
       "embedUrl": "https://www.youtube.com/embed/B2SJnh7ZX80",
-      "title": "God weeps at Moab's Destruction: Isaiah 15",
+      "title": "Isaiah 15 — God Weeps at Moab's Destruction",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:15"
@@ -2196,7 +4148,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=rHApqHYGlFw",
       "embedUrl": "https://www.youtube.com/embed/rHApqHYGlFw",
-      "title": "The Fiery Flying Serpent. Isaiah 14 Part 3",
+      "title": "Isaiah 14 (Part 3) — Assyria, Philistia, and the Fiery Flying Serpent",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:14"
@@ -2211,7 +4163,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=CoXMYiU2tY4",
       "embedUrl": "https://www.youtube.com/embed/CoXMYiU2tY4",
-      "title": "Cast out of Heaven into Hell, Helel Ben Shahar; Isaiah 14 Part 2",
+      "title": "Isaiah 14 (Part 2) — Helel ben Shahar and the Fall of Babylon",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:14"
@@ -2226,7 +4178,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=0BKQI9lPw4I",
       "embedUrl": "https://www.youtube.com/embed/0BKQI9lPw4I",
-      "title": "Bottom Rail on Top This Time; Isaiah 14 Part 1",
+      "title": "Isaiah 14 (Part 1) — Israel's Return and Reversal of Fortune",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:14"
@@ -2241,7 +4193,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=KzIkrZoEGUM",
       "embedUrl": "https://www.youtube.com/embed/KzIkrZoEGUM",
-      "title": "God Overthrows Babylon like Sodom and Gomorrah: Isaiah 13",
+      "title": "Isaiah 13 — Babylon Overthrown Like Sodom and Gomorrah",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:13"
@@ -2256,7 +4208,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=BoZRzqMnumI",
       "embedUrl": "https://www.youtube.com/embed/BoZRzqMnumI",
-      "title": "Discovering Joy: Wells of Salvation and Songs of Praise: Isaiah 12",
+      "title": "Isaiah 12 — Wells of Salvation and Songs of Praise",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:12"
@@ -2271,7 +4223,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=qCDRRY87A_g",
       "embedUrl": "https://www.youtube.com/embed/qCDRRY87A_g",
-      "title": "The Mighty Prophecy: The Wolf, The Lamb, The Child, and The Branch: Isaiah 11",
+      "title": "Isaiah 11 — The Wolf, the Lamb, and the Branch",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:11"
@@ -2299,7 +4251,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=qqBJ6PBQIUM",
       "embedUrl": "https://www.youtube.com/embed/qqBJ6PBQIUM",
-      "title": "He shakes his fist at the daughter of Zion: Isaiah 10 Part 4",
+      "title": "Isaiah 10:28–32 — Shaking a Fist at Daughter Zion",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:10"
@@ -2314,7 +4266,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=_0pRGiyab4Q",
       "embedUrl": "https://www.youtube.com/embed/_0pRGiyab4Q",
-      "title": "A remnant will return to the Mighty God - Isaiah 10 Part 3",
+      "title": "Isaiah 10:20–27 — A Remnant Will Return to the Mighty God",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:10"
@@ -2329,7 +4281,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=pLa6PCynZ1E",
       "embedUrl": "https://www.youtube.com/embed/pLa6PCynZ1E",
-      "title": "Woe to Assyria! 🔥 God Brings Downfall of a Superpower; Isaiah 10 Part 1",
+      "title": "Isaiah 10:5–19 — Woe to Assyria: The Fall of a Superpower",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:10"
@@ -2357,7 +4309,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=c0T66PzdFxE",
       "embedUrl": "https://www.youtube.com/embed/c0T66PzdFxE",
-      "title": "The hand of the LORD strikes! Isaiah 9 Part 2",
+      "title": "Isaiah 9 (Part 2) — The Hand of the LORD Strikes",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:9"
@@ -2385,7 +4337,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=LLEM6i5ShiI",
       "embedUrl": "https://www.youtube.com/embed/LLEM6i5ShiI",
-      "title": "The Prince of Peace Isaiah 9 Part 1",
+      "title": "Isaiah 9 (Part 1) — The Prince of Peace",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:9"
@@ -2413,7 +4365,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=yNXQrzxorEk",
       "embedUrl": "https://www.youtube.com/embed/yNXQrzxorEk",
-      "title": "Necromancers vs the Sealed Book Isaiah 8 Part 3",
+      "title": "Isaiah 8 (Part 3) — Necromancers vs. the Sealed Book",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:8"
@@ -2441,7 +4393,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=Aui6w8bziU8",
       "embedUrl": "https://www.youtube.com/embed/Aui6w8bziU8",
-      "title": "Emmanuel Fights the Mighty River Isaiah 8 Part 2",
+      "title": "Isaiah 8 (Part 2) — Immanuel and the Mighty River of Assyria",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:8"
@@ -2456,7 +4408,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=rKJL35ISxgU",
       "embedUrl": "https://www.youtube.com/embed/rKJL35ISxgU",
-      "title": "Isaiah, The Prophetess, and Their Son Isaiah 8 Part 1",
+      "title": "Isaiah 8 (Part 1) — Isaiah, the Prophetess, and Maher-Shalal-Hash-Baz",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:8"
@@ -2497,7 +4449,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=xJfquu6aZkc",
       "embedUrl": "https://www.youtube.com/embed/xJfquu6aZkc",
-      "title": "The Immanuel Prophecy Isaiah 7 Part 2",
+      "title": "Isaiah 7 (Part 2) — The Immanuel Prophecy",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:7"
@@ -2512,7 +4464,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=8C6SraLQoes",
       "embedUrl": "https://www.youtube.com/embed/8C6SraLQoes",
-      "title": "Let's read from the Dead Sea Scrolls!",
+      "title": "Let's Read from the Dead Sea Scrolls: The Great Isaiah Scroll",
       "targetType": "unmapped",
       "targets": [],
       "status": "review",
@@ -2525,7 +4477,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=NpMMZzFM_84",
       "embedUrl": "https://www.youtube.com/embed/NpMMZzFM_84",
-      "title": "Prophecy: A Remnant will Return Isaiah 7 Part 1",
+      "title": "Isaiah 7 (Part 1) — A Remnant Will Return",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:7"
@@ -2553,7 +4505,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=jhtCv11nWLU",
       "embedUrl": "https://www.youtube.com/embed/jhtCv11nWLU",
-      "title": "Isaiah 6: Biblically Accurate Theophany",
+      "title": "Isaiah 6 — Biblically Accurate Theophany",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:6"
@@ -2568,7 +4520,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=T0XzZ9k7LXI",
       "embedUrl": "https://www.youtube.com/embed/T0XzZ9k7LXI",
-      "title": "Unlock the Bible With This Book?",
+      "title": "Unlock the Bible With Strong's Concordance? History, Use, and Limits",
       "targetType": "unmapped",
       "targets": [],
       "status": "review",
@@ -2581,7 +4533,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=BtQ-52mL0rk",
       "embedUrl": "https://www.youtube.com/embed/BtQ-52mL0rk",
-      "title": "Isaiah 5: The Haunting Prophecy of Destruction!",
+      "title": "Isaiah 5 (Part 2) — Six Woes and Coming Judgment",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:5"
@@ -2596,7 +4548,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=bJeN9vuJ6gs",
       "embedUrl": "https://www.youtube.com/embed/bJeN9vuJ6gs",
-      "title": "The Man Who Saved the Bible",
+      "title": "The Man Who Saved the Bible: Johann Reuchlin's Defense of Hebrew",
       "targetType": "unmapped",
       "targets": [],
       "status": "review",
@@ -2622,7 +4574,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=Xpx3PmrhqcI",
       "embedUrl": "https://www.youtube.com/embed/Xpx3PmrhqcI",
-      "title": "Isaiah 5 - Party in the Vineyard Part 1",
+      "title": "Isaiah 5 (Part 1) — Song of the Vineyard",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:5"
@@ -2650,7 +4602,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=uWpYIPHMqEA",
       "embedUrl": "https://www.youtube.com/embed/uWpYIPHMqEA",
-      "title": "Bible Study Isaiah 4 - The Branch and his Seven Brides",
+      "title": "Isaiah 4 — The Branch and His Seven Brides",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:4"
@@ -2665,7 +4617,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=_uzqSG2yX7k",
       "embedUrl": "https://www.youtube.com/embed/_uzqSG2yX7k",
-      "title": "Non organic heart ripped from his chest - Ezekiel 36:26",
+      "title": "Ezekiel 36:26 — Heart of Stone and Heart of Flesh in Biblical Hebrew",
       "targetType": "verse",
       "targets": [
         "verse:ezek:36:26"
@@ -2695,7 +4647,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=3bpKmbKhFTM",
       "embedUrl": "https://www.youtube.com/embed/3bpKmbKhFTM",
-      "title": "Wash your heart - Jeremiah 4:14",
+      "title": "Jeremiah 4:14 — \"Wash Your Heart\" in Biblical Hebrew",
       "targetType": "verse",
       "targets": [
         "verse:jer:4:14"
@@ -2710,7 +4662,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=MsVcLDMHJdA",
       "embedUrl": "https://www.youtube.com/embed/MsVcLDMHJdA",
-      "title": "Isaiah 3 - Corrupt Politicians and Daughters Taken as Slaves",
+      "title": "Isaiah 3 — Corrupt Leaders and the Daughters of Zion",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:3"
@@ -2725,7 +4677,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=x49VzDy3qcs",
       "embedUrl": "https://www.youtube.com/embed/x49VzDy3qcs",
-      "title": "The Eyelashes of Dawn - Job 3:9",
+      "title": "Job 3:9 — \"The Eyelashes of Dawn\" in Biblical Hebrew",
       "targetType": "verse",
       "targets": [
         "verse:job:3:9"
@@ -2740,7 +4692,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=y2q6Vy233Ww",
       "embedUrl": "https://www.youtube.com/embed/y2q6Vy233Ww",
-      "title": "An Army of Stars - Isaiah 40:22",
+      "title": "Isaiah 40:26 — An Army of Stars in Biblical Hebrew",
       "targetType": "verse",
       "targets": [
         "verse:isa:40:22"
@@ -2755,7 +4707,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=nVCPEfdDEwg",
       "embedUrl": "https://www.youtube.com/embed/nVCPEfdDEwg",
-      "title": "Exodus 3:2 - The Angel of the Lord shares Hair Care Products",
+      "title": "Exodus 3:2 — The Burning Bush and the Angel of the LORD in Hebrew",
       "targetType": "verse",
       "targets": [
         "verse:exod:3:2"
@@ -2770,7 +4722,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=qOfU34EsV9I",
       "embedUrl": "https://www.youtube.com/embed/qOfU34EsV9I",
-      "title": "Isaiah 2 - Plowshare, Swords and World Peace",
+      "title": "Isaiah 2 — Swords Into Plowshares and World Peace",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:2"
@@ -2785,7 +4737,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=D8ZMABY0a6s",
       "embedUrl": "https://www.youtube.com/embed/D8ZMABY0a6s",
-      "title": "The Wife of God? Lady Wisdom - Proverbs 8:22-23",
+      "title": "Proverbs 8:22–23 — Lady Wisdom Before Creation in Biblical Hebrew",
       "targetType": "verse",
       "targets": [
         "verse:prov:8:22"
@@ -2800,7 +4752,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=vfSrTOeJLe8",
       "embedUrl": "https://www.youtube.com/embed/vfSrTOeJLe8",
-      "title": "Isaiah 1 - The Scarlet Sins",
+      "title": "Isaiah 1 — The Scarlet Sins",
       "targetType": "chapter",
       "targets": [
         "chapter:isa:1"
@@ -2815,7 +4767,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=NUROjWXgvX0",
       "embedUrl": "https://www.youtube.com/embed/NUROjWXgvX0",
-      "title": "Isaiah - Introduction Part 3 The Master of Language",
+      "title": "Isaiah Intro (Part 3) — The Master of Language",
       "targetType": "unmapped",
       "targets": [],
       "status": "review",
@@ -2828,7 +4780,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=RsI3lAllM7g",
       "embedUrl": "https://www.youtube.com/embed/RsI3lAllM7g",
-      "title": "10 Bible Verses That Can't be Translated",
+      "title": "10 Bible Verses That Can't Be Translated",
       "targetType": "unmapped",
       "targets": [],
       "status": "review",
@@ -2841,7 +4793,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=jAfBgFCz5mM",
       "embedUrl": "https://www.youtube.com/embed/jAfBgFCz5mM",
-      "title": "Isaiah 40:9 Go Tell it on the Mountain",
+      "title": "Isaiah 40:9 — The Herald of Good News in Biblical Hebrew",
       "targetType": "verse",
       "targets": [
         "verse:isa:40:9"
@@ -2856,7 +4808,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=G3Btn3w82e4",
       "embedUrl": "https://www.youtube.com/embed/G3Btn3w82e4",
-      "title": "Isaiah - Introduction Part 2 Isaiah's Origin Story",
+      "title": "Isaiah Intro (Part 2) — Isaiah's Origin Story",
       "targetType": "unmapped",
       "targets": [],
       "status": "review",
@@ -2869,7 +4821,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=NgW_IIqzJl0",
       "embedUrl": "https://www.youtube.com/embed/NgW_IIqzJl0",
-      "title": "Isaiah - Introduction Part 1 Politics of the 8th Century BCE",
+      "title": "Isaiah Intro (Part 1) — Politics of the 8th Century BCE",
       "targetType": "unmapped",
       "targets": [],
       "status": "review",
@@ -2882,7 +4834,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=xzFG8N_mJQo",
       "embedUrl": "https://www.youtube.com/embed/xzFG8N_mJQo",
-      "title": "Announcing a New Series on Isaiah, the Greatest Hebrew Prophet",
+      "title": "Isaiah Series Intro — Why Study the Book of Isaiah?",
       "targetType": "unmapped",
       "targets": [],
       "status": "review",
@@ -2895,7 +4847,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=TBaPV12ccsQ",
       "embedUrl": "https://www.youtube.com/embed/TBaPV12ccsQ",
-      "title": "The rejection of the Gods - Psalm 82",
+      "title": "Psalm 82 — The Divine Council and the Rejection of the Gods in Hebrew",
       "targetType": "chapter",
       "targets": [
         "chapter:ps:82"
@@ -2910,7 +4862,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=sxF-q4v3RBw",
       "embedUrl": "https://www.youtube.com/embed/sxF-q4v3RBw",
-      "title": "The Oath Ruth 1:17",
+      "title": "Ruth 1:17 — Ruth's Oath to Naomi in Biblical Hebrew",
       "targetType": "verse",
       "targets": [
         "verse:ruth:1:17"
@@ -2925,7 +4877,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=XZDgj88vb6E",
       "embedUrl": "https://www.youtube.com/embed/XZDgj88vb6E",
-      "title": "The Conversion Ruth 1:16",
+      "title": "Ruth 1:16 — \"Your People Shall Be My People\" in Biblical Hebrew",
       "targetType": "verse",
       "targets": [
         "verse:ruth:1:16"
@@ -2940,7 +4892,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=6UCtp9j5DeM",
       "embedUrl": "https://www.youtube.com/embed/6UCtp9j5DeM",
-      "title": "The Shadow of Death Psalm 23:4",
+      "title": "Psalm 23:4 — \"The Valley of the Shadow of Death\" in Biblical Hebrew",
       "targetType": "verse",
       "targets": [
         "verse:ps:23:4"
@@ -2955,7 +4907,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=N196ItdxAFY",
       "embedUrl": "https://www.youtube.com/embed/N196ItdxAFY",
-      "title": "A look at Jeremiah 1:1 and an old manuscript",
+      "title": "Jeremiah 1:1 — Opening Words and Manuscript Study in Biblical Hebrew",
       "targetType": "verse",
       "targets": [
         "verse:jer:1:1"
@@ -2970,7 +4922,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=-Pm0YfuN9KU",
       "embedUrl": "https://www.youtube.com/embed/-Pm0YfuN9KU",
-      "title": "Genesis 6:2 Giants!!",
+      "title": "Genesis 6:2 — The \"Sons of God\" and the Nephilim in Biblical Hebrew",
       "targetType": "verse",
       "targets": [
         "verse:gen:6:2"
@@ -2985,7 +4937,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=p13gPQBw_2A",
       "embedUrl": "https://www.youtube.com/embed/p13gPQBw_2A",
-      "title": "That's the Power of Love - Song of Songs (Song of Solomon) 8:6",
+      "title": "Song of Songs 8:6 — \"Love Is Strong as Death\" in Biblical Hebrew",
       "targetType": "verse",
       "targets": [
         "verse:song:8:6"
@@ -3000,7 +4952,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=_992eezqWhw",
       "embedUrl": "https://www.youtube.com/embed/_992eezqWhw",
-      "title": "Exploring Ezekiel 1 16",
+      "title": "Ezekiel 1:16 — \"A Wheel Within a Wheel\" in Biblical Hebrew",
       "targetType": "verse",
       "targets": [
         "verse:ezek:1:16"
@@ -3015,7 +4967,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=r31Y1OLUfKg",
       "embedUrl": "https://www.youtube.com/embed/r31Y1OLUfKg",
-      "title": "Exploring Isaiah 14:9",
+      "title": "Isaiah 14:9 — Sheol and the Shades of the Dead in Biblical Hebrew",
       "targetType": "verse",
       "targets": [
         "verse:isa:14:9"
@@ -3030,7 +4982,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=o_gF5cN-Ouw",
       "embedUrl": "https://www.youtube.com/embed/o_gF5cN-Ouw",
-      "title": "Exploring 2 Chronicles 1:4",
+      "title": "2 Chronicles 1:4 — The Ark of God and David's Tent in Biblical Hebrew",
       "targetType": "verse",
       "targets": [
         "verse:chr2:1:4"
@@ -3045,7 +4997,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=yJS_zB0wmpc",
       "embedUrl": "https://www.youtube.com/embed/yJS_zB0wmpc",
-      "title": "Exploring Joel 4:10",
+      "title": "Joel 4:10 (3:10) — \"Beat Your Plowshares Into Swords\" in Hebrew",
       "targetType": "verse",
       "targets": [
         "verse:joel:4:10"
@@ -3060,7 +5012,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=m1ptNtGVNZc",
       "embedUrl": "https://www.youtube.com/embed/m1ptNtGVNZc",
-      "title": "Exploring Deuteronomy 32:1",
+      "title": "Deuteronomy 32:1 — \"Give Ear, O Heavens\" (Song of Moses) in Hebrew",
       "targetType": "verse",
       "targets": [
         "verse:deut:32:1"
@@ -3075,7 +5027,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=DYORj7KvoiE",
       "embedUrl": "https://www.youtube.com/embed/DYORj7KvoiE",
-      "title": "Explore Jeremiah 2:13",
+      "title": "Jeremiah 2:13 — \"Broken Cisterns\" and Living Water in Biblical Hebrew",
       "targetType": "verse",
       "targets": [
         "verse:jer:2:13"
@@ -3090,7 +5042,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=IBn7z1KfjC4",
       "embedUrl": "https://www.youtube.com/embed/IBn7z1KfjC4",
-      "title": "Isaiah 2:2 - Explained",
+      "title": "Isaiah 2:2 — The Mountain of the LORD in Biblical Hebrew",
       "targetType": "verse",
       "targets": [
         "verse:isa:2:2"
@@ -3105,7 +5057,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=IrkK-MloRFw",
       "embedUrl": "https://www.youtube.com/embed/IrkK-MloRFw",
-      "title": "Genesis 1:1 BHQ with Accordance",
+      "title": "Genesis 1:1 in Biblia Hebraica Quinta (BHQ) — Accordance Walkthrough",
       "targetType": "unmapped",
       "targets": [],
       "status": "review",
@@ -3118,7 +5070,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=_fX2SkxmWs0",
       "embedUrl": "https://www.youtube.com/embed/_fX2SkxmWs0",
-      "title": "Vocabulary word שָׁוְא (šāwʾ) \"Vain\" or \"False\"  from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Shav (שָׁוְא) \"Vain\" and \"False\" Mean in Biblical Hebrew?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:mle",
@@ -3134,7 +5086,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=0R67GooyxLE",
       "embedUrl": "https://www.youtube.com/embed/0R67GooyxLE",
-      "title": "Vocabulary word אֲדָמָה (ʾadāmâ) \"ground\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Adamah (אֲדָמָה) \"Ground\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:afj"
@@ -3149,7 +5101,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=2EHpP03o2rU",
       "embedUrl": "https://www.youtube.com/embed/2EHpP03o2rU",
-      "title": "Vocabulary words  לֹא (lōʾ) and אַל (ʾal) \"no\" or \"not\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Do Lo (לֹא) and Al (אַל) \"No\" and \"Not\" Mean in Biblical Hebrew?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:gav",
@@ -3167,7 +5119,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=7jq23lvgEIg",
       "embedUrl": "https://www.youtube.com/embed/7jq23lvgEIg",
-      "title": "Vocabulary word תֵּבָה (tēbāh) \"ark\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Tevah (תֵּבָה) \"Ark\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:nnu"
@@ -3182,7 +5134,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=8LikEnPVRsg",
       "embedUrl": "https://www.youtube.com/embed/8LikEnPVRsg",
-      "title": "Vocabulary word מֶרְכָּבָה (merkābāh) \"Chariot\"  from the Bible #biblestudy #hebrewbible",
+      "title": "Merkabah / Merkavah (מֶרְכָּבָה) — \"Chariot\" in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:hpy"
@@ -3197,7 +5149,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=ASawwrf4bV8",
       "embedUrl": "https://www.youtube.com/embed/ASawwrf4bV8",
-      "title": "Vocabulary word  שָׁבַע (šābaʿ) \"oath\" \"seven\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Shava (שָׁבַע) \"Swear\" and \"Seven\" Mean in the Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:mic",
@@ -3215,7 +5167,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=Bku7NXWdeZY",
       "embedUrl": "https://www.youtube.com/embed/Bku7NXWdeZY",
-      "title": "Vocabulary word זכר (z-k-r)  \"Remember\"  from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Zakar (זכר) \"Remember\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:dig",
@@ -3231,7 +5183,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=CiAm1M5bI9c",
       "embedUrl": "https://www.youtube.com/embed/CiAm1M5bI9c",
-      "title": "Vocabulary word גאל (g-ʾ-l) \"redeem\" from the Bible #biblestudy #hebrewbible",
+      "title": "Gaal / Goel (גאל) — What \"Redeem\" Means in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:cca"
@@ -3246,7 +5198,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=CTVdcKbLGg0",
       "embedUrl": "https://www.youtube.com/embed/CTVdcKbLGg0",
-      "title": "Vocabulary word כִּסֵּא (kissēʾ) \"throne\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Kisse (כִּסֵּא) \"Throne\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:fvg"
@@ -3261,7 +5213,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=El1sc4Dum0w",
       "embedUrl": "https://www.youtube.com/embed/El1sc4Dum0w",
-      "title": "Vocabulary word עַמּוּד (ʿammûd) \"pillar\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Ammud (עַמּוּד) \"Pillar\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:jmz"
@@ -3276,7 +5228,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=eZo9850mBw8",
       "embedUrl": "https://www.youtube.com/embed/eZo9850mBw8",
-      "title": "Vocabulary word כֶּסֶף (kesep) \"silver\" from the Bible #biblestudy #hebrewbible",
+      "title": "Kesef / Kesep (כֶּסֶף) — What \"Silver\" Means in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:fwe",
@@ -3293,7 +5245,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=f83QC3qhUwA",
       "embedUrl": "https://www.youtube.com/embed/f83QC3qhUwA",
-      "title": "Vocabulary word חֶסֶד (ḥesed) \"grace\" from the Bible #biblestudy #hebrewbible",
+      "title": "Chesed / Hesed (חֶסֶד) — \"Grace\" and Covenant Loyalty in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:ecs",
@@ -3310,7 +5262,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=fjigA0ZzpPI",
       "embedUrl": "https://www.youtube.com/embed/fjigA0ZzpPI",
-      "title": "Vocabulary word שֶׁמֶן (šemen) \"oil\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Shemen (שֶׁמֶן) \"Oil\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:nad",
@@ -3328,7 +5280,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=GhGvnv_nAX4",
       "embedUrl": "https://www.youtube.com/embed/GhGvnv_nAX4",
-      "title": "Vocabulary word  עֹלָם (ʿôlām), \"eternity\" from the Bible #biblestudy #hebrewbible",
+      "title": "Olam (עֹלָם) — What \"Eternity\" and \"Forever\" Mean in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:jma",
@@ -3344,7 +5296,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=hFiUR7qGN10",
       "embedUrl": "https://www.youtube.com/embed/hFiUR7qGN10",
-      "title": "Vocabulary word  בָּשָׂר (bāśār) \"flesh\" or \"good news\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Basar (בָּשָׂר) \"Flesh\" and \"Good News\" Mean in the Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:caq",
@@ -3361,7 +5313,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=HTWAK4pAG4w",
       "embedUrl": "https://www.youtube.com/embed/HTWAK4pAG4w",
-      "title": "Vocabulary word משׁח (m-š-ḥ)  \"anoint\" from the Bible #biblestudy #hebrewbible",
+      "title": "Mashach (משׁח) — What \"Anoint\" and \"Messiah\" Mean in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:hsr",
@@ -3377,7 +5329,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=In_wFO9Tf0g",
       "embedUrl": "https://www.youtube.com/embed/In_wFO9Tf0g",
-      "title": "Vocabulary word הַר (har) \"mountain,\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Har (הַר) \"Mountain\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:dda"
@@ -3392,7 +5344,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=jch60toowcA",
       "embedUrl": "https://www.youtube.com/embed/jch60toowcA",
-      "title": "Vocabulary word מַצֵּבָה (maṣṣēbâ) \"Standing Stone\"  from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Matzevah (מַצֵּבָה) \"Standing Stone\" Mean in the Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:hkd"
@@ -3407,7 +5359,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=jgo_SMz_gDk",
       "embedUrl": "https://www.youtube.com/embed/jgo_SMz_gDk",
-      "title": "Vocabulary word  בְּרִית (bᵉrît) \"Covenant\"  from the Bible #biblestudy #hebrewbible",
+      "title": "Berit / Brit (בְּרִית) — What \"Covenant\" Means in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:bzf"
@@ -3422,7 +5374,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=Kc7FABtjhHw",
       "embedUrl": "https://www.youtube.com/embed/Kc7FABtjhHw",
-      "title": "Vocabulary word עלה (ʿ-l-h) \"To go up\"  from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Alah (עלה) \"Go Up\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:jkx"
@@ -3437,7 +5389,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=mPUhHtgwDQ4",
       "embedUrl": "https://www.youtube.com/embed/mPUhHtgwDQ4",
-      "title": "Vocabulary word חיה (ḥ-y-h) \"life\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Chayah / Chai (חיה) \"Life\" Mean in Biblical Hebrew?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:dts",
@@ -3454,7 +5406,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=mrks9SCyCVc",
       "embedUrl": "https://www.youtube.com/embed/mrks9SCyCVc",
-      "title": "Vocabulary word ספר (s-p-r) \"count/scroll\" from the Bible #biblestudy #hebrewbible",
+      "title": "Sefer / Safar (ספר) — What \"Count,\" \"Scroll,\" and \"Scribe\" Mean in Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:osf",
@@ -3472,7 +5424,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=nG-KLueCQCQ",
       "embedUrl": "https://www.youtube.com/embed/nG-KLueCQCQ",
-      "title": "Vocabulary word  ירד (y-r-d) \"To go down\"  from the Bible #biblestudy #hebrewbible",
+      "title": "Yarad (ירד) — What \"Go Down\" and \"Descend\" Mean in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:fik"
@@ -3487,7 +5439,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=nJgqHOaWjxc",
       "embedUrl": "https://www.youtube.com/embed/nJgqHOaWjxc",
-      "title": "Vocabulary word דֶּלֶת (delet) \"door\" from the Bible #biblestudy #hebrewbible",
+      "title": "Delet (דֶּלֶת) — What \"Door\" Means in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:cuu"
@@ -3502,7 +5454,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=OP9o4NX4RgI",
       "embedUrl": "https://www.youtube.com/embed/OP9o4NX4RgI",
-      "title": "Vocabulary word  יסד (y-s-d) \"lay a foundation\"  from the Bible #biblestudy #hebrewbible",
+      "title": "Yasad (יסד) — What \"Foundation\" Means in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:fdb",
@@ -3518,7 +5470,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=OQpgh6dO_e0",
       "embedUrl": "https://www.youtube.com/embed/OQpgh6dO_e0",
-      "title": "Vocabulary word אַמָּה (ʾammâ) \"cubit\" from the Bible #biblestudy #hebrewbible",
+      "title": "Ammah (אַמָּה) — What \"Cubit\" Means in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:auy",
@@ -3534,7 +5486,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=Ot1_WOhpZu4",
       "embedUrl": "https://www.youtube.com/embed/Ot1_WOhpZu4",
-      "title": "Vocabulary word פרץ (p-r-ṣ) \"break through\" from the Bible #biblestudy #hebrewbible",
+      "title": "Parats (פרץ) — What \"Break Through\" and \"Breach\" Mean in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:klq"
@@ -3549,7 +5501,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=PLOPOjiTQJA",
       "embedUrl": "https://www.youtube.com/embed/PLOPOjiTQJA",
-      "title": "Vocabulary word כשׁף (k-š-p) \"sorcery\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Kashaf (כשׁף) \"Sorcery\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:fzu",
@@ -3565,7 +5517,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=pSpJKvOq528",
       "embedUrl": "https://www.youtube.com/embed/pSpJKvOq528",
-      "title": "Vocabulary word עשׂה (ʿ-ś-h) \"do\" or \"make\" from the Bible #biblestudy #hebrewbible",
+      "title": "Asah (עשׂה) — What \"Do\" and \"Make\" Mean in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:jxj"
@@ -3580,7 +5532,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=q45R_ka6kuA",
       "embedUrl": "https://www.youtube.com/embed/q45R_ka6kuA",
-      "title": "Vocabulary word אָדָם (ʾādām) \"man\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Adam (אָדָם) \"Mankind\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:afb",
@@ -3596,7 +5548,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=SlHBOpV2_rA",
       "embedUrl": "https://www.youtube.com/embed/SlHBOpV2_rA",
-      "title": "Vocabulary word צוה (ṣ-w-h) \"command\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Tsavah (צוה) \"Command\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:krd"
@@ -3611,7 +5563,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=TKQFH5utK84",
       "embedUrl": "https://www.youtube.com/embed/TKQFH5utK84",
-      "title": "Vocabulary word אֹהֶל (ʾōhel) \"tent\" from the Bible #biblestudy #hebrewbible",
+      "title": "Ohel (אֹהֶל) — What \"Tent\" Means in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:agu",
@@ -3628,7 +5580,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=tURFdTnCgac",
       "embedUrl": "https://www.youtube.com/embed/tURFdTnCgac",
-      "title": "Vocabulary word  אֱמֶת (ʾemet) \"truth\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Emet (אֱמֶת) \"Truth\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:aww"
@@ -3643,7 +5595,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=u-1WsESreIQ",
       "embedUrl": "https://www.youtube.com/embed/u-1WsESreIQ",
-      "title": "Vocabulary word בַּיִת (bayit) \"house\" from the Bible #biblestudy #hebrewbible",
+      "title": "Bayit (בַּיִת) — What \"House\" and \"Household\" Mean in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:bog",
@@ -3659,7 +5611,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=Uwzj1aXiUAU",
       "embedUrl": "https://www.youtube.com/embed/Uwzj1aXiUAU",
-      "title": "Vocabulary word ברך (b-r-k) \"blessing\" from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Barak (ברך) \"Bless\" Mean in the Hebrew Bible?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:bzi",
@@ -3677,7 +5629,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=VB3cekWb-rE",
       "embedUrl": "https://www.youtube.com/embed/VB3cekWb-rE",
-      "title": "Vocabulary word  רעה (r-ʿ-h) \"shepherd\"  from the Bible #biblestudy #hebrewbible",
+      "title": "What Does Raah (רעה) \"Shepherd\" Mean in Biblical Hebrew?",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:maj",
@@ -3697,7 +5649,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=VIR30NhsF8o",
       "embedUrl": "https://www.youtube.com/embed/VIR30NhsF8o",
-      "title": "Vocabulary word  כפר (k-p-r) \"atonement\" from the Bible #biblestudy #hebrewbible",
+      "title": "Kipper / Kafar (כפר) — What \"Atonement\" Means in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:fxa",
@@ -3717,7 +5669,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=VMev3j_zvHo",
       "embedUrl": "https://www.youtube.com/embed/VMev3j_zvHo",
-      "title": "Vocabulary word קסם (q-s-m) \"Divination\"  from the Bible #biblestudy #hebrewbible",
+      "title": "Qesem / Qasam (קסם) — What \"Divination\" Means in the Hebrew Bible",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:ljp",
@@ -3733,7 +5685,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=WAM6MSS91kM",
       "embedUrl": "https://www.youtube.com/embed/WAM6MSS91kM",
-      "title": "Vocabulary word זִכָּרוֹן (zikkārôn) \"Memorial\"  from the Bible #biblestudy #hebrewbible",
+      "title": "Zikkaron (זִכָּרוֹן) — What \"Memorial\" Means in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:dii"
@@ -3748,7 +5700,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=WCgBubrwtXE",
       "embedUrl": "https://www.youtube.com/embed/WCgBubrwtXE",
-      "title": "Vocabulary word  אֶבֶן (ʾeben) \"stone\"  from the Bible #biblestudy #hebrewbible",
+      "title": "Even (אֶבֶן) — What \"Stone\" Means in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:acs",
@@ -3764,7 +5716,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=xj_FEtTpJa4",
       "embedUrl": "https://www.youtube.com/embed/xj_FEtTpJa4",
-      "title": "Vocabulary word גּוֹרָל (gôrāl) \"Dice/lot\"  from the Bible #biblestudy #hebrewbible",
+      "title": "Goral (גּוֹרָל) — What \"Lot\" and Casting Lots Mean in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:chs"
@@ -3779,7 +5731,7 @@
       "kind": "video",
       "url": "https://www.youtube.com/watch?v=Xxn4sOrpcrc",
       "embedUrl": "https://www.youtube.com/embed/Xxn4sOrpcrc",
-      "title": "Vocabulary word נצח (n-ṣ-ḥ) \"strength\" \"forever\" from the Bible #biblestudy #hebrewbible",
+      "title": "Netzach (נצח) — \"Forever\" and \"Strength\" in Biblical Hebrew",
       "targetType": "lemma",
       "targets": [
         "lemma:oshb-lexicon:ilk",
@@ -3791,5 +5743,6 @@
       "mappingMethod": "user-approved-title-lexicon-targets",
       "notes": "Vocabulary Short without a corresponding longform vocabulary video; targets reviewed and approved by the user."
     }
-  ]
+  ],
+  "crawledAt": "2026-11-27T17:47:52.542559Z"
 }

@@ -306,7 +306,7 @@ async function buildGilgamesh() {
   }
   const manualAliases: Record<string, string[]> = {
     מים: ['gvs'],
-    עפעפים: ['עפעף'],
+    עפעפים: ['jrd'],
   }
   const resources: CatalogResource[] = []
   for (const entry of source.entries) {
