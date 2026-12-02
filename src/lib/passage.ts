@@ -13,6 +13,23 @@ export function passagePath(bookId: string, chapter: number): string {
   return `/${bookId}/${chapter}`
 }
 
+/** Shareable path anchored directly to a verse, e.g. `/deut/6#v4`. */
+export function versePath(bookId: string, chapter: number, verse: number): string {
+  if (!Number.isInteger(verse) || verse < 1) {
+    throw new Error(`Invalid verse "${verse}".`)
+  }
+  return `${passagePath(bookId, chapter)}#v${verse}`
+}
+
+/** Parses `#v4`, `#4`, or `#verse-deut-6-4` into a positive verse number. */
+export function parseVerseHash(hash: string): number | undefined {
+  const trimmed = hash.replace(/^#/, '').trim()
+  if (!trimmed) return undefined
+  const match = trimmed.match(/^(?:v(\d+)|(\d+)|verse-[a-z0-9]+-\d+-(\d+))$/i)
+  const num = Number(match?.[1] ?? match?.[2] ?? match?.[3])
+  return Number.isInteger(num) && num >= 1 ? num : undefined
+}
+
 /** Every addressable passage, in canonical order. 929 entries. */
 export function listPassages(): Array<{ book: string; chapter: number }> {
   return books.flatMap((book) =>
@@ -25,10 +42,21 @@ export function passageTitle(book: Book, chapter: number): string {
   return `${book.name} ${chapter} (${book.hebrewName}) in Hebrew – Open Hebrew Bible`
 }
 
+/** Search-result title for a single-verse link page. */
+export function verseTitle(book: Book, chapter: number, verse: number): string {
+  return `${book.name} ${chapter}:${verse} (${book.hebrewName}) in Hebrew – Open Hebrew Bible`
+}
+
 /** Search-result description for a chapter page. */
 export function passageDescription(book: Book, chapter: number): string {
   return (
     `Read ${book.name} ${chapter} in Hebrew with clickable morphology, ` +
     `BDB lexicon entries, English translations, chapter audio and manuscript links.`
   )
+}
+
+/** Search-result description for a single-verse link page. */
+export function verseDescription(book: Book, chapter: number, verse: number, english?: string): string {
+  const snippet = english ? ` "${english.slice(0, 140)}${english.length > 140 ? '…' : ''}"` : ''
+  return `Read ${book.name} ${chapter}:${verse} in Hebrew with clickable morphology and BDB lexicon.${snippet}`
 }

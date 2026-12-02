@@ -56,6 +56,15 @@ export function noteKindLabel(note: NoteResource): string {
  * separate from `aria-label`: coupling the two caused the tooltip to break
  * every time the accessible name was reworded.
  */
+function renderWordText(word: Word) {
+  if (!word.segments?.length) return word.text
+  return word.segments.map((segment, index) => (
+    segment.kind === 'normal'
+      ? segment.text
+      : <span key={index} className={`letter-${segment.kind}`}>{segment.text}</span>
+  ))
+}
+
 export const HebrewVerse = memo(function HebrewVerse({
   verse,
   selectedWordId,
@@ -72,6 +81,7 @@ export const HebrewVerse = memo(function HebrewVerse({
   onOpenNote: (note: NoteResource) => void
 }) {
   if (!verse.words.length) return <>{verse.hebrew}</>
+  const hasReversedNun = Boolean(verse.punctuation?.includes('׆'))
   return (
     <>
       {verse.words.map((word) => (
@@ -82,10 +92,13 @@ export const HebrewVerse = memo(function HebrewVerse({
           onClick={() => onSelectWord(word)}
           aria-label={wordLabel(word)}
         >
-          {word.text}
+          {renderWordText(word)}
         </button>
       ))}
       <span className="verse-end-mark" aria-label="sof pasuq">׃</span>
+      {hasReversedNun && (
+        <span className="reversed-nun" aria-label="inverted nun" title="Inverted nun">׆</span>
+      )}
       {notes?.map((note) => (
         <span key={note.id}>
           <button

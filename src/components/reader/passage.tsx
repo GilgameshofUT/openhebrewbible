@@ -13,6 +13,9 @@ type SharedProps = {
   translation: TranslationId
   selectedWordId: string | undefined
   activeWordId: string | undefined
+  highlightedVerse?: number | null
+  copiedVerse?: number | null
+  onCopyVerseLink?: (verseNumber: number) => void
   onSelectWord: (word: Word) => void
   verseNotes: Record<string, NoteResource[]>
   onOpenNote: (note: NoteResource) => void
@@ -52,9 +55,32 @@ function VersePlayButton({ verse, verseStarts, onPlayFromVerse }: { verse: Verse
   )
 }
 
+function VerseLinkButton({
+  verseNumber,
+  copied,
+  onCopy,
+}: {
+  verseNumber: number
+  copied: boolean
+  onCopy?: (n: number) => void
+}) {
+  if (!onCopy) return null
+  return (
+    <button
+      type="button"
+      className={copied ? 'verse-link copied' : 'verse-link'}
+      onClick={(event) => { event.stopPropagation(); onCopy(verseNumber) }}
+      aria-label={copied ? `Copied link to verse ${verseNumber}` : `Copy link to verse ${verseNumber}`}
+      title={copied ? 'Link copied' : 'Copy direct link to this verse'}
+    >
+      {copied ? '✓' : '#'}
+    </button>
+  )
+}
+
 /** Single-column Hebrew reading view, optionally with English beneath. */
 export function PassageView({
-  book, chapter, verses, chapterLoading, translation, selectedWordId, activeWordId, onSelectWord, verseNotes, onOpenNote, englishMode, verseStarts, onPlayFromVerse,
+  book, chapter, verses, chapterLoading, translation, selectedWordId, activeWordId, highlightedVerse, copiedVerse, onCopyVerseLink, onSelectWord, verseNotes, onOpenNote, englishMode, verseStarts, onPlayFromVerse,
 }: SharedProps & { englishMode: EnglishMode }) {
   return (
     <article className="passage" aria-label={`${book.name} chapter ${chapter}`}>
@@ -65,10 +91,16 @@ export function PassageView({
       {verses.length === 0
         ? chapterLoading ? <ChapterLoading /> : <EmptyChapter />
         : verses.map((verse) => (
-        <div className="verse" id={`verse-${book.id}-${chapter}-${verse.number}`} key={verse.number}>
+        <div
+          className={highlightedVerse === verse.number ? 'verse highlighted-verse' : 'verse'}
+          id={`verse-${book.id}-${chapter}-${verse.number}`}
+          key={verse.number}
+        >
+          <span id={`v${verse.number}`} className="verse-anchor" aria-hidden="true" />
           <div className="verse-number">
             {verse.number}
             <VersePlayButton verse={verse} verseStarts={verseStarts} onPlayFromVerse={onPlayFromVerse} />
+            <VerseLinkButton verseNumber={verse.number} copied={copiedVerse === verse.number} onCopy={onCopyVerseLink} />
           </div>
           <div className="verse-body">
             <div className="hebrew" lang="he" dir="rtl">
@@ -99,7 +131,7 @@ export function PassageView({
 
 /** Two-column Hebrew and English view. */
 export function ParallelView({
-  book, chapter, verses, chapterLoading, translation, selectedWordId, activeWordId, onSelectWord, verseNotes, onOpenNote, verseStarts, onPlayFromVerse,
+  book, chapter, verses, chapterLoading, translation, selectedWordId, activeWordId, highlightedVerse, copiedVerse, onCopyVerseLink, onSelectWord, verseNotes, onOpenNote, verseStarts, onPlayFromVerse,
 }: SharedProps) {
   return (
     <div className="parallel-table" aria-label={`${book.name} chapter ${chapter} parallel text`}>
@@ -108,11 +140,17 @@ export function ParallelView({
         <div>English text <span className="source-chip">{translationLabel(translation)}</span></div>
       </div>
       {verses.length === 0 && chapterLoading ? <ChapterLoading /> : verses.map((verse) => (
-        <div className="parallel-row" id={`verse-${book.id}-${chapter}-${verse.number}`} key={verse.number}>
+        <div
+          className={highlightedVerse === verse.number ? 'parallel-row highlighted-verse' : 'parallel-row'}
+          id={`verse-${book.id}-${chapter}-${verse.number}`}
+          key={verse.number}
+        >
+          <span id={`v${verse.number}`} className="verse-anchor" aria-hidden="true" />
           <div className="parallel-hebrew">
             <div className="verse-number">
               {verse.number}
               <VersePlayButton verse={verse} verseStarts={verseStarts} onPlayFromVerse={onPlayFromVerse} />
+              <VerseLinkButton verseNumber={verse.number} copied={copiedVerse === verse.number} onCopy={onCopyVerseLink} />
             </div>
             <div className="hebrew" lang="he" dir="rtl">
               <HebrewVerse

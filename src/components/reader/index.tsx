@@ -2,7 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { books, findBook, getBookById, loadChapter, loadLexiconEntry, loadPlacesForLexicon, parseReference, type Book, type GeoPlace, type LexiconEntry, type Verse, type Word } from '@/data/tanakh'
-import { passagePath, passageTitle } from '@/lib/passage'
+import { parseVerseHash, passagePath, passageTitle, versePath, verseTitle } from '@/lib/passage'
 import { ChapterResources } from './chapter-resources'
 import { ContextBar, NavigationDrawer, ReaderToolbar, TopBar } from './chrome'
 import { ImageViewer, NoteModal, OccurrencesModal } from './modals'
@@ -51,6 +51,9 @@ export default function Reader({
   const [pendingReference, setPendingReference] = useState<PendingReference | null>(
     initialVerse ? { bookId: initialBook.id, chapter: initialChapter ?? 1, verse: initialVerse } : null,
   )
+  const [highlightedVerse, setHighlightedVerse] = useState<number | null>(initialVerse ?? null)
+  const [copiedVerse, setCopiedVerse] = useState<number | null>(null)
+  const copyTimerRef = useRef<number | null>(null)
   const [referenceQuery, setReferenceQuery] = useState('')
   const [query, setQuery] = useState('')
   const [menuOpen, setMenuOpen] = useState(false)
@@ -84,13 +87,46 @@ export default function Reader({
   // Server-rendered chapters arrive with their verses, so the first effect run
   // must not refetch (and flash "Loading chapter…") for the same passage.
   const initialKeyRef = useRef(initialVerses ? `${initialBook.id}:${initialChapter ?? 1}:jps` : null)
+  const initialUrlRef = useRef<{ bookId: string; chapter: number } | null>(
+    initialBookId ? { bookId: initialBook.id, chapter: initialChapter ?? 1 } : null,
+  )
 
-  // Keep the address bar shareable: every navigation updates the passage URL.
+  // Support #v5 / #verse-gen-1-5 on load and when the hash changes.
+  useEffect(() => {
+    if (typeof window === 'undefined') return
+    const syncFromHash = () => {
+      const target = parseVerseHash(window.location.hash)
+      if (!target) return
+      setHighlightedVerse(target)
+      setPendingReference({ bookId: book.id, chapter, verse: target })
+    }
+    if (!initialVerse) syncFromHash()
+    window.addEventListener('hashchange', syncFromHash)
+    return () => window.removeEventListener('hashchange', syncFromHash)
+  }, [book.id, chapter, initialVerse])
+
+  // Keep the address bar shareable: every navigation updates the passage URL
+  // without wiping a verse hash already pointing at the current chapter.
   useEffect(() => {
     if (!syncUrl || typeof window === 'undefined') return
-    window.history.replaceState(null, '', passagePath(book.id, chapter))
+    if (
+      initialVerse
+      && initialUrlRef.current?.bookId === book.id
+      && initialUrlRef.current?.chapter === chapter
+    ) {
+      document.title = verseTitle(book, chapter, initialVerse)
+      return
+    }
+    initialUrlRef.current = null
+    const targetPath = passagePath(book.id, chapter)
+    const nextUrl = window.location.pathname === targetPath
+      ? `${targetPath}${window.location.hash}`
+      : highlightedVerse
+        ? versePath(book.id, chapter, highlightedVerse)
+        : targetPath
+    window.history.replaceState(null, '', nextUrl)
     document.title = passageTitle(book, chapter)
-  }, [syncUrl, book, chapter])
+  }, [syncUrl, book, chapter, initialVerse, highlightedVerse])
 
   useEffect(() => {
     if (initialKeyRef.current === `${book.id}:${chapter}:${translation}`) {
@@ -152,13 +188,26 @@ export default function Reader({
     if (pendingReference.verse && !targetVerse) return
     setPendingReference(null)
     if (targetVerse) {
+      setHighlightedVerse(targetVerse.number)
       requestAnimationFrame(() => {
         document
           .getElementById(`verse-${pendingReference.bookId}-${pendingReference.chapter}-${pendingReference.verse}`)
-          ?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+          ?.scrollIntoView({ behavior: 'instant', block: 'start' })
       })
     }
   }, [verses, pendingReference])
+
+  const copyVerseLink = useCallback((verseNumber: number) => {
+    setHighlightedVerse(verseNumber)
+    const relative = versePath(book.id, chapter, verseNumber)
+    if (typeof window !== 'undefined') {
+      window.history.replaceState(null, '', relative)
+      void window.navigator.clipboard?.writeText(`${window.location.origin}${relative}`).catch(() => {})
+      if (copyTimerRef.current) window.clearTimeout(copyTimerRef.current)
+      setCopiedVerse(verseNumber)
+      copyTimerRef.current = window.setTimeout(() => setCopiedVerse(null), 1600)
+    }
+  }, [book.id, chapter])
 
   async function openOccurrences() {
     if (!selectedWord?.lexiconId) return
@@ -196,12 +245,18 @@ export default function Reader({
     setBook(target)
     setChapter(1)
     setVerses([])
+    setHighlightedVerse(null)
     setQuery('')
     setMenuOpen(false)
     setSelectedWord(null)
     setSelectedEntry(null)
     setSelectedPlaces([])
     setOccurrencesOpen(false)
+  }
+
+  function selectChapter(nextChapter: number) {
+    setHighlightedVerse(null)
+    setChapter(nextChapter)
   }
 
   function navigate(value: string) {
@@ -214,12 +269,19 @@ export default function Reader({
     if (!parsed) return
     setBook(parsed.book)
     setChapter(parsed.chapter)
-    setVerses([])
+    setHighlightedVerse(parsed.verse ?? null)
+    if (parsed.book.id !== book.id || parsed.chapter !== chapter) setVerses([])
     setSelectedWord(null)
     setSelectedEntry(null)
     setSelectedPlaces([])
     setOccurrencesOpen(false)
     setPendingReference({ bookId: parsed.book.id, chapter: parsed.chapter, verse: parsed.verse })
+    if (syncUrl && typeof window !== 'undefined') {
+      const nextUrl = parsed.verse
+        ? versePath(parsed.book.id, parsed.chapter, parsed.verse)
+        : passagePath(parsed.book.id, parsed.chapter)
+      window.history.replaceState(null, '', nextUrl)
+    }
     setReferenceQuery('')
   }
 
@@ -229,6 +291,7 @@ export default function Reader({
     if (!target) return
     setBook(target)
     setChapter(occurrence.chapter)
+    setHighlightedVerse(occurrence.verse)
     setVerses([])
     setSelectedEntry(null)
     setPendingOccurrence(occurrence)
@@ -279,6 +342,9 @@ export default function Reader({
     translation,
     selectedWordId: selectedWord?.id,
     activeWordId,
+    highlightedVerse,
+    copiedVerse,
+    onCopyVerseLink: copyVerseLink,
     onSelectWord: selectWord,
     verseNotes,
     onOpenNote: setNoteOpen,
@@ -309,7 +375,7 @@ export default function Reader({
         />
       )}
 
-      <ContextBar book={book} chapter={chapter} setChapter={setChapter} />
+      <ContextBar book={book} chapter={chapter} setChapter={selectChapter} />
       <ReaderToolbar
         englishMode={englishMode}
         setEnglishMode={setEnglishMode}

@@ -15,9 +15,13 @@ const generated = join(process.cwd(), 'data', 'generated')
 const external = join(process.cwd(), 'data', 'external')
 const sourcesDir = join(process.cwd(), 'data', 'sources')
 
+export type WordSegmentKind = 'normal' | 'large' | 'small' | 'suspended'
+export type WordSegment = { text: string; kind: WordSegmentKind }
+
 export type CorpusWord = {
   id: string
   text: string
+  segments?: WordSegment[]
   qere?: string
   lemma: string
   morphology: string

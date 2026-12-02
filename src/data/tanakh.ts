@@ -40,9 +40,13 @@ export type LexiconEntry = {
   references: string[]
 }
 
+export type WordSegmentKind = 'normal' | 'large' | 'small' | 'suspended'
+export type WordSegment = { text: string; kind: WordSegmentKind }
+
 export type Word = {
   id: string
   text: string
+  segments?: WordSegment[]
   qere?: string
   lemma: string
   morphology: string
@@ -92,6 +96,7 @@ type ChapterResponse = {
     words: Array<{
       id: string
       text: string
+      segments?: WordSegment[]
       qere?: string
       lemma: string
       morphology: string

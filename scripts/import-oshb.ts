@@ -31,7 +31,9 @@ const translationFiles: Record<string, number> = {
   ezra: 36, neh: 37, chr1: 38, chr2: 39,
 }
 
-type ImportedWord = { id: string; text: string; qere?: string; lemma: string; morphology: string; morphologyLabel?: string }
+export type WordSegmentKind = 'normal' | 'large' | 'small' | 'suspended'
+export type WordSegment = { text: string; kind: WordSegmentKind }
+type ImportedWord = { id: string; text: string; segments?: WordSegment[]; qere?: string; lemma: string; morphology: string; morphologyLabel?: string }
 type ImportedVerse = { number: number; hebrew: string; punctuation: string; english?: string; words: ImportedWord[] }
 type ImportedBook = Record<string, ImportedVerse[]>
 type LexiconSense = { number?: string; stem?: string; text: string; references: string[]; senses?: LexiconSense[] }
@@ -57,6 +59,49 @@ type ImportedLexiconEntry = {
 type ImportedLexicon = Record<string, ImportedLexiconEntry>
 
 const parser = new XMLParser({ ignoreAttributes: false, attributeNamePrefix: '@_', isArray: (name) => ['div', 'chapter', 'verse', 'w', 'seg', 'entryFree', 'entry', 'part', 'xref', 'def', 'sense'].includes(name) })
+const orderedParser = new XMLParser({ preserveOrder: true, ignoreAttributes: false, attributeNamePrefix: '@_', trimValues: false })
+
+const segmentKinds: Record<string, WordSegmentKind> = {
+  'x-large': 'large',
+  'x-small': 'small',
+  'x-suspended': 'suspended',
+}
+
+/**
+ * Extracts ordered text+seg runs for any <w> containing inline <seg> markers
+ * (e.g. x-large in Deut 6:4, x-small in Isa 44:14, x-suspended in Judg 18:30).
+ *
+ * The unordered parser drops or separates <seg> text from surrounding #text,
+ * which silently omitted letters like the large ayin/dalet in Deut 6:4.
+ */
+function extractSpecialWordSegments(xml: string): Map<string, WordSegment[]> {
+  const result = new Map<string, WordSegment[]>()
+  for (const match of xml.matchAll(/<w\b[^>]*>[\s\S]*?<\/w>/g)) {
+    const raw = match[0]
+    if (!raw.includes('<seg')) continue
+    const parsed = orderedParser.parse(raw) as Array<Record<string, unknown>>
+    const wNode = parsed.find((node) => 'w' in node)
+    const attrs = (wNode?.[':@'] as Record<string, string> | undefined) ?? {}
+    const id = attrs['@_id']
+    const children = (wNode?.w as Array<Record<string, unknown>> | undefined) ?? []
+    if (!id || !children.length) continue
+    const segments: WordSegment[] = []
+    for (const child of children) {
+      if ('#text' in child) {
+        const piece = String(child['#text']).replaceAll('/', '')
+        if (piece) segments.push({ text: piece, kind: 'normal' })
+      } else if ('seg' in child) {
+        const segAttrs = (child[':@'] as Record<string, string> | undefined) ?? {}
+        const kind = segmentKinds[segAttrs['@_type']] ?? 'normal'
+        const segChildren = (child.seg as Array<Record<string, unknown>> | undefined) ?? []
+        const piece = segChildren.map((c) => String(c['#text'] ?? '')).join('').replaceAll('/', '')
+        if (piece) segments.push({ text: piece, kind })
+      }
+    }
+    if (segments.some((s) => s.kind !== 'normal')) result.set(id, segments)
+  }
+  return result
+}
 
 function list(value: any): any[] { return value == null ? [] : Array.isArray(value) ? value : [value] }
 function text(value: any): string {
@@ -234,6 +279,7 @@ async function main() {
 
   for (const [filename, bookId] of sourceBooks) {
     const xml = await download(`${filename}.xml`)
+    const specialWordSegments = extractSpecialWordSegments(xml)
     const tree = parser.parse(xml)
     const book = tree.osis.osisText.div[0]
     const chapters = list(book.chapter)
@@ -313,7 +359,9 @@ async function main() {
           }
         }
         const words = verseWordNodes.map((wordNode: any, index: number) => {
-          const wordText = text(wordNode).replaceAll('/', '')
+          const wordId = wordNode['@_id'] ?? `${bookId}-${verseNode['@_osisID']}-${index}`
+          const segments = specialWordSegments.get(wordId)
+          const wordText = segments ? segments.map((segment) => segment.text).join('') : text(wordNode).replaceAll('/', '')
           const assignment = assignments.get(index)
           const qereText = assignment?.qereText
           const qereNode = assignment?.qereNode
@@ -322,8 +370,9 @@ async function main() {
           const lemma = qereNode?.['@_lemma'] ?? wordNode['@_lemma'] ?? ''
           const morph = qereNode?.['@_morph'] ?? morphCode
           return {
-            id: wordNode['@_id'] ?? `${bookId}-${verseNode['@_osisID']}-${index}`,
+            id: wordId,
             text: wordText,
+            ...(segments ? { segments } : {}),
             ...(qereText ? { qere: qereText } : {}),
             lemma,
             morphology: morph,
