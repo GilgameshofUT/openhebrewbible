@@ -16,7 +16,7 @@ const sourcesDir = join(root, 'data', 'sources')
 const derived = existsSync(corpusPath)
 const maybe = derived ? describe : describe.skip
 
-type Corpus = Record<string, Record<string, Array<{ number: number }>>>
+type Corpus = Record<string, Record<string, Array<{ number: number; english?: string }>>>
 
 function readBook(translationId: string, kjvFile: string) {
   return JSON.parse(readFileSync(join(sourcesDir, translationId, `${kjvFile}.json`), 'utf8')) as {
@@ -43,7 +43,7 @@ const FIXED_VERSE_TEXT: Array<[string, string, string]> = [
 maybe('committed translations', () => {
   const corpus = JSON.parse(readFileSync(corpusPath, 'utf8')) as Corpus
 
-  for (const id of ['web', 'ylt', 'bsb'] as const) {
+  for (const id of ['kjv', 'web', 'ylt', 'bsb'] as const) {
     it(`${id} covers every corpus verse`, () => {
       const files = readdirSync(join(sourcesDir, id)).filter((file) => file.endsWith('.json'))
       expect(files).toHaveLength(books.length)
@@ -84,6 +84,29 @@ maybe('committed translations', () => {
       expect(stored.text.length, key).toBeGreaterThan(0)
       expect(stored.text.toLowerCase(), key).toContain(needle.toLowerCase())
     }
+  })
+
+  it('aligns all four chapters of Jonah in JPS and KJV (regression: upstream Obadiah/Jonah chapter-1 split)', () => {
+    const jonah = corpus.jonah
+    expect(Object.keys(jonah).sort()).toEqual(['1', '2', '3', '4'])
+    for (const [chapter, expectedCount] of [['1', 16], ['2', 11], ['3', 10], ['4', 11]] as const) {
+      const verses = jonah[chapter]
+      expect(verses).toHaveLength(expectedCount)
+      for (const verse of verses) {
+        expect((verse.english ?? '').length, `JPS jonah:${chapter}:${verse.number}`).toBeGreaterThan(0)
+      }
+    }
+    expect(jonah['1'].find((v) => v.number === 1)!.english).toContain('Amittai')
+    expect(jonah['2'].find((v) => v.number === 1)!.english).toContain('great fish')
+    expect(jonah['3'].find((v) => v.number === 1)!.english).toContain('second time')
+    expect(jonah['4'].find((v) => v.number === 1)!.english).toContain('displeased Jonah')
+    expect(jonah['4'].find((v) => v.number === 11)!.english).toContain('cattle')
+
+    const kjvJonah = readBook('kjv', 'Jonah')
+    const kjvCh2 = kjvJonah.chapters.find((c) => c.chapter === '2')!
+    expect(kjvCh2.verses).toHaveLength(11)
+    expect(kjvCh2.verses.find((v) => v.verse === '1')!.text).toContain('great fish')
+    expect(kjvCh2.verses.find((v) => v.verse === '11')!.text).toContain('vomited')
   })
 })
 

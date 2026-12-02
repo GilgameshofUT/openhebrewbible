@@ -51,8 +51,26 @@ function cleanTranslation(value: string) {
 
 type Verse = { number: number; english?: string }
 type Corpus = Record<string, Record<string, Verse[]>>
-type TranslationChapter = { verses?: Array<{ verse: number; text?: string[] }> }
+type TranslationChapter = { number?: number; verses?: Array<{ verse: number; text?: string[] }> }
 type TranslationBook = { chapters?: TranslationChapter[] }
+
+function normalizeJpsBooks(jpsBooks: Map<number, TranslationBook>) {
+  const obadiah = jpsBooks.get(18)
+  const jonah = jpsBooks.get(19)
+  const obadiahChapter = obadiah?.chapters?.[0]
+  const obadiahVerses = obadiahChapter?.verses
+  if (obadiahChapter && Array.isArray(obadiahVerses) && jonah) {
+    const splitIndex = obadiahVerses.findIndex((item, index) => index > 0 && item.verse === 1)
+    if (splitIndex > 0) {
+      const jonahCh1Verses = obadiahVerses.slice(splitIndex)
+      obadiahChapter.verses = obadiahVerses.slice(0, splitIndex)
+      const chapters = Array.isArray(jonah.chapters) ? jonah.chapters : []
+      if (!chapters.some((chapter) => chapter.number === 1)) {
+        jonah.chapters = [{ number: 1, verses: jonahCh1Verses }, ...chapters]
+      }
+    }
+  }
+}
 
 async function main() {
   const corpus = JSON.parse(await readFile(join(generated, 'oshb-corpus.json'), 'utf8')) as Corpus
@@ -62,6 +80,7 @@ async function main() {
     const raw = await readFile(join(sourceDir, `translation-${fileNumber}.json`), 'utf8')
     cache.set(fileNumber, JSON5.parse(raw) as TranslationBook)
   }
+  normalizeJpsBooks(cache)
 
   let updated = 0
   let withBreaks = 0
@@ -70,9 +89,10 @@ async function main() {
     const translation = cache.get(translationFiles[bookId])
     if (!translation) continue
     for (const [chapter, verses] of Object.entries(chapters)) {
-      const chapterIndex = Number(chapter) - 1
+      const chapterNumber = Number(chapter)
+      const translationChapter = translation.chapters?.find((item) => item.number === chapterNumber)
       for (const verse of verses) {
-        const match = translation.chapters?.[chapterIndex]?.verses?.find((item) => item.verse === verse.number)
+        const match = translationChapter?.verses?.find((item) => item.verse === verse.number)
         const text = cleanTranslation(match?.text?.[0] ?? '')
         if (text !== verse.english) updated += 1
         if (text.includes('\n')) withBreaks += 1

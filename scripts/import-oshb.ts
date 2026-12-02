@@ -265,6 +265,29 @@ function collectEntries(value: any): any[] {
   return found.concat(Object.values(value).flatMap((child) => collectEntries(child)))
 }
 
+/**
+ * Upstream Yakubovich/tanakh/english/18.json (Obadiah) accidentally includes
+ * Jonah chapter 1 (verses 1–16) appended after Obadiah 1:21, while 19.json
+ * (Jonah) starts at chapter 2. Split that overflow back into Jonah 1 when
+ * Jonah has no chapter 1 yet.
+ */
+function normalizeJpsBooks(jpsBooks: Map<number, any>) {
+  const obadiah = jpsBooks.get(18)
+  const jonah = jpsBooks.get(19)
+  const obadiahVerses = obadiah?.chapters?.[0]?.verses
+  if (Array.isArray(obadiahVerses) && jonah) {
+    const splitIndex = obadiahVerses.findIndex((item: any, index: number) => index > 0 && item.verse === 1)
+    if (splitIndex > 0) {
+      const jonahCh1Verses = obadiahVerses.slice(splitIndex)
+      obadiah.chapters[0].verses = obadiahVerses.slice(0, splitIndex)
+      const chapters = Array.isArray(jonah.chapters) ? jonah.chapters : []
+      if (!chapters.some((chapter: any) => chapter.number === 1)) {
+        jonah.chapters = [{ number: 1, verses: jonahCh1Verses }, ...chapters]
+      }
+    }
+  }
+}
+
 async function main() {
   await mkdir(output, { recursive: true })
   await mkdir(sourceDir, { recursive: true })
@@ -274,8 +297,9 @@ async function main() {
   const morphologyXml = parser.parse(await downloadMorphology('Oshm.xml'))
   const morphology: Record<string, string> = {}
   for (const entry of list(morphologyXml.TEI?.text?.body?.entryFree)) morphology[entry['@_n']] = text(entry).trim()
-   const jpsBooks = new Map<number, any>()
-   for (const fileNumber of new Set(Object.values(translationFiles))) jpsBooks.set(fileNumber, JSON5.parse(await downloadTranslation(`${fileNumber}.json`)))
+  const jpsBooks = new Map<number, any>()
+  for (const fileNumber of new Set(Object.values(translationFiles))) jpsBooks.set(fileNumber, JSON5.parse(await downloadTranslation(`${fileNumber}.json`)))
+  normalizeJpsBooks(jpsBooks)
 
   for (const [filename, bookId] of sourceBooks) {
     const xml = await download(`${filename}.xml`)
@@ -381,8 +405,9 @@ async function main() {
         })
         const punctuation = list(verseNode.seg).map((part: any) => part['@_type'] === 'x-sof-pasuq' ? '׃' : text(part)).join('')
         const verseNumber = Number(String(verseNode['@_osisID']).split('.').at(-1))
-         const translationBook = jpsBooks.get(translationFiles[bookId])
-         const translationVerse = translationBook?.chapters?.[chapterNumber - 1]?.verses?.find((item: any) => item.verse === verseNumber)
+        const translationBook = jpsBooks.get(translationFiles[bookId])
+        const translationChapter = translationBook?.chapters?.find((item: any) => item.number === chapterNumber)
+        const translationVerse = translationChapter?.verses?.find((item: any) => item.verse === verseNumber)
          const translation = cleanTranslation(translationVerse?.text?.[0] ?? '')
          const hebrew = `${(words.map((word) => word.text).join(' ') + punctuation).replace(/[־׀]+׃$/, '׃').replace(/׃+$/, '')}׃`
          chapterVerses.push({ number: verseNumber, hebrew, punctuation, english: translation, words })
