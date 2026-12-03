@@ -15,11 +15,11 @@ type TourStep = {
 const STEPS: TourStep[] = [
   {
     id: 'navigation',
-    kicker: 'Navigation',
-    title: 'Jump to any book, chapter, or verse',
+    kicker: 'Search & Navigation',
+    title: 'Search books, abbreviations, and jump to any verse',
     description:
-      'Open Navigate to browse all 39 books across Torah, Nevi’im, and Ketuvim, or type a reference like Gen 1:1, Jonah 2, or בראשית 1:1 into Go to.',
-    selector: '.topbar-start',
+      'Open Navigate to search any of the 39 books by English name, abbreviation, or Hebrew (בראשית), or enter any reference like Gen 1:1, Jonah 2, or תה 23 in Go to.',
+    selector: '.navigation-drawer .nav-search, .topbar-start',
   },
   {
     id: 'translations',
@@ -39,26 +39,34 @@ const STEPS: TourStep[] = [
   },
   {
     id: 'lexicon',
-    kicker: 'Word Study',
-    title: 'Tap any Hebrew word for BDB lexicon & occurrences',
+    kicker: 'BDB Lexicon & Occurrence Search',
+    title: 'Explore morphology, BDB senses, roots & Bible-wide search',
     description:
-      'Select any word in a verse to inspect its Brown-Driver-Briggs entry, grammatical parsing, related roots, and every occurrence across the Hebrew Bible.',
+      'Tap any Hebrew word for its Brown-Driver-Briggs entry: headword, linked vocabulary videos, morphology, hierarchical verbal stems (Qal, Niphal, Piel…), clickable related roots, place maps, and Bible-wide Occurrences search.',
     selector: '.study-panel',
+  },
+  {
+    id: 'notes',
+    kicker: 'Videos & Scholarly Papers',
+    title: 'Watch linked lessons and read journal articles',
+    description:
+      'Verses and lemmas link to Hebrew grammar & vocabulary videos (Daily Dose of Hebrew, Carmen Joy Imes, Ken Schenck, Hebreways, Henry Abramson, Gilgamesh) alongside peer-reviewed Vetus Testamentum scholarly papers (🎓) and study notes (📝).',
+    selector: '.verse .note-link, .chapter-resource-links .resource-link',
   },
   {
     id: 'audio',
     kicker: 'Chapter Audio & Highlighting',
     title: 'Listen with word-by-word reading highlights',
     description:
-      'Play Project 929 or Mechon Mamre recordings (with speed controls on Mechon Mamre), or tap ▶ next to any verse number. Spoken words highlight in gold—including the read [qere] form.',
+      'Play Project 929 or Mechon Mamre recordings (with 0.5×–1× speed controls on Mechon Mamre), or tap ▶ next to any verse number. Spoken words highlight in gold—including the read [qere] form.',
     selector: '.chapter-audio-controls, .chapter-audio',
   },
   {
     id: 'manuscripts',
-    kicker: 'Manuscripts & Study Notes',
+    kicker: 'Manuscripts',
     title: 'Inspect the 1008 CE Leningrad Codex',
     description:
-      'Open high-resolution folio scans of the Leningrad Codex for the current chapter—click any page to pan and zoom—alongside linked grammar and exegesis videos.',
+      'Open high-resolution folio scans of the Leningrad Codex for the current chapter—click any page inside the viewer to pan and zoom.',
     selector: '.chapter-resource-links .manuscript-link, .chapter-resource-links',
   },
   {
@@ -66,7 +74,7 @@ const STEPS: TourStep[] = [
     kicker: 'Biblical Atlas',
     title: 'Explore places mentioned in the chapter',
     description:
-      'Click any Places chip to open an interactive map with identification confidence, modern names, and linked geographical context for every place in the chapter.',
+      'Click any Places chip to open an interactive map with identification confidence, modern names, Wikidata links, and geographical context for every place in the chapter.',
     selector: '.chapter-place-links, .chapter-places-toggle',
   },
   {
@@ -149,6 +157,10 @@ export function SiteTour({
   onJumpReference,
   onSelectSampleWord,
   hasSelectedWord,
+  canOpenOccurrences,
+  onOpenOccurrences,
+  hasVerseNotes,
+  onOpenFirstVerseNote,
   onOpenAudio,
   hasManuscript,
   onOpenManuscript,
@@ -169,6 +181,10 @@ export function SiteTour({
   onJumpReference: (reference: string) => void
   onSelectSampleWord: () => void
   hasSelectedWord: boolean
+  canOpenOccurrences: boolean
+  onOpenOccurrences: () => void
+  hasVerseNotes: boolean
+  onOpenFirstVerseNote: () => void
   onOpenAudio: () => void
   hasManuscript: boolean
   onOpenManuscript: () => void
@@ -233,11 +249,11 @@ export function SiteTour({
     }
     const timer = window.setTimeout(measure, 180)
     return () => window.clearTimeout(timer)
-  }, [open, stepIndex, step.id, step.selector, book.id, chapter, englishMode, qereDisplay, hasSelectedWord, measure])
+  }, [open, stepIndex, step.id, step.selector, book.id, chapter, englishMode, qereDisplay, hasSelectedWord, hasVerseNotes, measure])
 
   useLayoutEffect(() => {
     measure()
-  }, [measure, stepIndex, book.id, chapter, englishMode, translation, qereDisplay, hasSelectedWord, menuOpen])
+  }, [measure, stepIndex, book.id, chapter, englishMode, translation, qereDisplay, hasSelectedWord, hasVerseNotes, menuOpen])
 
   useEffect(() => {
     if (!open) return
@@ -324,8 +340,16 @@ export function SiteTour({
         <div className="tour-actions-inline">
           {step.id === 'navigation' && (
             <>
-              <button type="button" className="tour-try-button" onClick={() => setMenuOpen(!menuOpen)}>
-                {menuOpen ? 'Close book drawer' : 'Open book drawer'}
+              <button
+                type="button"
+                className={menuOpen ? 'tour-try-button active' : 'tour-try-button'}
+                onClick={() => {
+                  const next = !menuOpen
+                  setMenuOpen(next)
+                  if (next) window.setTimeout(() => document.getElementById('book-search')?.focus(), 50)
+                }}
+              >
+                {menuOpen ? 'Close book search' : 'Open book search'}
               </button>
               <button type="button" className="tour-try-button" onClick={() => jumpToExample('Jonah 1:1')}>
                 Try Jonah 1:1
@@ -387,9 +411,28 @@ export function SiteTour({
           )}
 
           {step.id === 'lexicon' && (
-            <button type="button" className="tour-try-button" onClick={onSelectSampleWord}>
-              {hasSelectedWord ? 'Select another word' : 'Select a word now'}
-            </button>
+            <>
+              <button type="button" className="tour-try-button" onClick={onSelectSampleWord}>
+                {hasSelectedWord ? 'Select another word' : 'Select a word now'}
+              </button>
+              {canOpenOccurrences && (
+                <button type="button" className="tour-try-button" onClick={onOpenOccurrences}>
+                  Search all occurrences ↗
+                </button>
+              )}
+            </>
+          )}
+
+          {step.id === 'notes' && (
+            hasVerseNotes ? (
+              <button type="button" className="tour-try-button" onClick={onOpenFirstVerseNote}>
+                Open verse videos &amp; papers
+              </button>
+            ) : (
+              <button type="button" className="tour-try-button" onClick={() => jumpToExample('Gen 1:1')}>
+                See Gen 1:1 videos &amp; papers →
+              </button>
+            )
           )}
 
           {step.id === 'audio' && (

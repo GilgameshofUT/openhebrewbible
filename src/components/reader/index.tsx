@@ -115,6 +115,13 @@ export default function Reader({
   }, {}), [verses, verseStartById])
   const { chapterNotes, verseNotes, lemmaNotes, loadLemmaNotes } = useNotes(book.id, chapter)
   const manuscriptNote = useMemo(() => chapterNotes.find((note) => note.title.startsWith('Manuscript')), [chapterNotes])
+  const firstVerseNote = useMemo(() => {
+    if (highlightedVerse && verseNotes[String(highlightedVerse)]?.length) {
+      return verseNotes[String(highlightedVerse)][0]
+    }
+    const firstKey = Object.keys(verseNotes).map(Number).sort((a, b) => a - b).find((num) => verseNotes[String(num)]?.length)
+    return firstKey !== undefined ? verseNotes[String(firstKey)][0] : undefined
+  }, [highlightedVerse, verseNotes])
   // A passage URL always wins over the stored position; the stored position
   // is only restored on the root page, which passes no initial book.
   useReadingPosition(book, chapter, setBook, setChapter, setPendingReference, initialBookId === undefined)
@@ -492,6 +499,10 @@ export default function Reader({
         onJumpReference={navigateReference}
         onSelectSampleWord={selectSampleWord}
         hasSelectedWord={Boolean(selectedWord)}
+        canOpenOccurrences={Boolean(selectedWord?.lexiconId)}
+        onOpenOccurrences={() => { void openOccurrences() }}
+        hasVerseNotes={Boolean(firstVerseNote)}
+        onOpenFirstVerseNote={() => { if (firstVerseNote) setNoteOpen(firstVerseNote) }}
         onOpenAudio={() => audio.setOpen(true)}
         hasManuscript={Boolean(manuscriptNote)}
         onOpenManuscript={() => { if (manuscriptNote) setNoteOpen(manuscriptNote) }}

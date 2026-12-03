@@ -40,7 +40,7 @@ describe('SiteTour', () => {
     expect(startFromStudy).toHaveBeenCalledTimes(1)
   })
 
-  it('walks through all 8 steps and invokes interactive feature actions', () => {
+  it('walks through all 9 steps and invokes interactive feature actions', () => {
     const onClose = vi.fn()
     const setEnglishMode = vi.fn()
     const setTranslation = vi.fn()
@@ -48,6 +48,8 @@ describe('SiteTour', () => {
     const onToggleQere = vi.fn()
     const onJumpReference = vi.fn()
     const onSelectSampleWord = vi.fn()
+    const onOpenOccurrences = vi.fn()
+    const onOpenFirstVerseNote = vi.fn()
     const onOpenAudio = vi.fn()
     const onOpenManuscript = vi.fn()
     const setMenuOpen = vi.fn()
@@ -67,7 +69,11 @@ describe('SiteTour', () => {
         onToggleQere={onToggleQere}
         onJumpReference={onJumpReference}
         onSelectSampleWord={onSelectSampleWord}
-        hasSelectedWord={false}
+        hasSelectedWord
+        canOpenOccurrences
+        onOpenOccurrences={onOpenOccurrences}
+        hasVerseNotes
+        onOpenFirstVerseNote={onOpenFirstVerseNote}
         onOpenAudio={onOpenAudio}
         hasManuscript
         onOpenManuscript={onOpenManuscript}
@@ -76,9 +82,9 @@ describe('SiteTour', () => {
       />,
     )
 
-    // Step 1: Navigation
-    expect(screen.getByRole('dialog').textContent).toContain('Jump to any book, chapter, or verse')
-    fireEvent.click(screen.getByRole('button', { name: 'Open book drawer' }))
+    // Step 1: Search & Navigation
+    expect(screen.getByRole('dialog').textContent).toContain('Search books, abbreviations, and jump to any verse')
+    fireEvent.click(screen.getByRole('button', { name: 'Open book search' }))
     expect(setMenuOpen).toHaveBeenCalledWith(true)
 
     // Step 2: Translations & Parallel
@@ -99,31 +105,39 @@ describe('SiteTour', () => {
     fireEvent.click(screen.getByRole('button', { name: /See Jer 2:33 example/ }))
     expect(onJumpReference).toHaveBeenCalledWith('Jer 2:33')
 
-    // Step 4: Lexicon
+    // Step 4: Lexicon & Occurrence Search
     fireEvent.click(screen.getByRole('button', { name: 'Next →' }))
-    expect(screen.getByRole('dialog').textContent).toContain('Tap any Hebrew word for BDB lexicon')
-    fireEvent.click(screen.getByRole('button', { name: 'Select a word now' }))
+    expect(screen.getByRole('dialog').textContent).toContain('Explore morphology, BDB senses, roots & Bible-wide search')
+    fireEvent.click(screen.getByRole('button', { name: 'Select another word' }))
     expect(onSelectSampleWord).toHaveBeenCalledTimes(1)
+    fireEvent.click(screen.getByRole('button', { name: /Search all occurrences/ }))
+    expect(onOpenOccurrences).toHaveBeenCalledTimes(1)
 
-    // Step 5: Audio
+    // Step 5: Linked Videos & Scholarly Papers
+    fireEvent.click(screen.getByRole('button', { name: 'Next →' }))
+    expect(screen.getByRole('dialog').textContent).toContain('Watch linked lessons and read journal articles')
+    fireEvent.click(screen.getByRole('button', { name: /Open verse videos & papers/ }))
+    expect(onOpenFirstVerseNote).toHaveBeenCalledTimes(1)
+
+    // Step 6: Audio
     fireEvent.click(screen.getByRole('button', { name: 'Next →' }))
     expect(screen.getByRole('dialog').textContent).toContain('Listen with word-by-word reading highlights')
     fireEvent.click(screen.getByRole('button', { name: 'Open audio player' }))
     expect(onOpenAudio).toHaveBeenCalledTimes(1)
 
-    // Step 6: Manuscripts
+    // Step 7: Manuscripts
     fireEvent.click(screen.getByRole('button', { name: 'Next →' }))
     expect(screen.getByRole('dialog').textContent).toContain('Inspect the 1008 CE Leningrad Codex')
     fireEvent.click(screen.getByRole('button', { name: 'Open manuscript scan' }))
     expect(onOpenManuscript).toHaveBeenCalledTimes(1)
 
-    // Step 7: Biblical Atlas
+    // Step 8: Biblical Atlas
     fireEvent.click(screen.getByRole('button', { name: 'Next →' }))
     expect(screen.getByRole('dialog').textContent).toContain('Explore places mentioned in the chapter')
     fireEvent.click(screen.getByRole('button', { name: /See Jonah 1 places/ }))
     expect(onJumpReference).toHaveBeenCalledWith('Jonah 1')
 
-    // Step 8: Share & Resume -> Done
+    // Step 9: Share & Resume -> Done
     fireEvent.click(screen.getByRole('button', { name: 'Next →' }))
     expect(screen.getByRole('dialog').textContent).toContain('Direct verse links and saved position')
     fireEvent.click(screen.getByRole('button', { name: 'Done' }))
