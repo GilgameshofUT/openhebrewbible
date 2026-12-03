@@ -51,6 +51,7 @@ export function StudyPanel({
   onDismiss,
   onOpenOccurrences,
   onSelectRelationship,
+  onStartTour,
 }: {
   word: Word | null
   entry: LexiconEntry | undefined
@@ -61,6 +62,7 @@ export function StudyPanel({
   onDismiss: () => void
   onOpenOccurrences: () => void
   onSelectRelationship: (relationship: Relationship) => void
+  onStartTour?: () => void
 }) {
   if (!word) {
     return (
@@ -72,6 +74,11 @@ export function StudyPanel({
           <div className="study-tip">
             <strong>Reading tip</strong>
             <span>Use the Hebrew-only view for a focused reading, or keep the translation beneath the text.</span>
+            {onStartTour ? (
+              <button type="button" className="study-tour-link" onClick={onStartTour}>
+                Take the interactive site tour →
+              </button>
+            ) : null}
           </div>
         </div>
       </aside>

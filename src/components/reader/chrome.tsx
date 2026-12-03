@@ -68,12 +68,14 @@ export function TopBar({
   onNavigateReference,
   menuOpen,
   setMenuOpen,
+  onStartTour,
 }: {
   referenceQuery: string
   setReferenceQuery: (value: string) => void
   onNavigateReference: (value: string) => void
   menuOpen: boolean
   setMenuOpen: (open: boolean) => void
+  onStartTour: () => void
 }) {
   const [aboutOpen, setAboutOpen] = useState(false)
   return (
@@ -103,6 +105,7 @@ export function TopBar({
           </div>
         </div>
         <div className="top-actions">
+          <button type="button" className="tour-button" onClick={onStartTour}>Site tour</button>
           <button type="button" className="about-button" onClick={() => setAboutOpen(true)}>About the sources</button>
           <a className="social-link" href={REPO_URL} target="_blank" rel="noreferrer" aria-label="Open Hebrew Bible on GitHub"><GitHubIcon /></a>
           <a className="social-link" href={CHANNEL_URL} target="_blank" rel="noreferrer" aria-label="Hebrew Bible with Gilgamesh on YouTube"><img className="social-avatar" src="/gilgamesh-profile.jpg" alt="" /></a>

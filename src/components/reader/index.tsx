@@ -8,6 +8,7 @@ import { ContextBar, NavigationDrawer, ReaderToolbar, TopBar } from './chrome'
 import { ImageViewer, NoteModal, OccurrencesModal } from './modals'
 import { ParallelView, PassageView } from './passage'
 import { ChapterPlaces } from './places-bar'
+import { SiteTour } from './site-tour'
 import { StudyPanel } from './study-panel'
 import type { EnglishMode, NoteResource, Occurrence, PendingReference, QereDisplay, TranslationId } from './types'
 import { useAudio } from './use-audio'
@@ -60,6 +61,7 @@ export default function Reader({
 
   const [noteOpen, setNoteOpen] = useState<NoteResource | null>(null)
   const [imageOpen, setImageOpen] = useState<NoteResource | null>(null)
+  const [tourOpen, setTourOpen] = useState(false)
 
   const [englishMode, setEnglishMode] = useState<EnglishMode>('hidden')
   const [translation, setTranslation] = useState<TranslationId>('jps')
@@ -366,6 +368,17 @@ export default function Reader({
     )
   }, [])
 
+  const selectSampleWord = useCallback(() => {
+    const highlighted = highlightedVerse
+      ? verses.find((verse) => verse.number === highlightedVerse)?.words ?? []
+      : []
+    const allWords = [...highlighted, ...verses.flatMap((verse) => verse.words)]
+    const candidate = allWords.find((word) => word.qere && word.id !== selectedWord?.id)
+      ?? allWords.find((word) => word.lexiconId && word.id !== selectedWord?.id)
+      ?? allWords[0]
+    if (candidate) selectWord(candidate)
+  }, [verses, highlightedVerse, selectedWord?.id, selectWord])
+
   const passageProps = {
     book,
     chapter,
@@ -397,6 +410,7 @@ export default function Reader({
         onNavigateReference={navigateReference}
         menuOpen={menuOpen}
         setMenuOpen={setMenuOpen}
+        onStartTour={() => setTourOpen(true)}
       />
 
       {menuOpen && (
@@ -442,6 +456,7 @@ export default function Reader({
           }}
           onOpenOccurrences={openOccurrences}
           onSelectRelationship={selectRelationship}
+          onStartTour={() => setTourOpen(true)}
         />
       </section>
 
@@ -460,6 +475,26 @@ export default function Reader({
           onOpenOccurrence={openOccurrence}
         />
       )}
+
+      <SiteTour
+        open={tourOpen}
+        onClose={() => setTourOpen(false)}
+        book={book}
+        chapter={chapter}
+        englishMode={englishMode}
+        setEnglishMode={setEnglishMode}
+        translation={translation}
+        setTranslation={setTranslation}
+        qereDisplay={qereDisplay}
+        onToggleKetiv={toggleKetiv}
+        onToggleQere={toggleQere}
+        onJumpReference={navigateReference}
+        onSelectSampleWord={selectSampleWord}
+        hasSelectedWord={Boolean(selectedWord)}
+        onOpenAudio={() => audio.setOpen(true)}
+        menuOpen={menuOpen}
+        setMenuOpen={setMenuOpen}
+      />
 
       <footer className="site-footer">
         <span>Open Hebrew Bible · a work in progress</span>
