@@ -39,10 +39,10 @@ const STEPS: TourStep[] = [
   },
   {
     id: 'lexicon',
-    kicker: 'BDB Lexicon & Occurrence Search',
-    title: 'Explore morphology, BDB senses, roots & Bible-wide search',
+    kicker: 'OSHB Hebrew Lexicon & Occurrence Search',
+    title: 'Explore morphology, lexicon senses, roots & Bible-wide search',
     description:
-      'Tap any Hebrew word for its Brown-Driver-Briggs entry: headword, linked vocabulary videos, morphology, hierarchical verbal stems (Qal, Niphal, Piel…), clickable related roots, place maps, and Bible-wide Occurrences search.',
+      'Tap any Hebrew word for its entry in the OSHB Hebrew Lexicon: headword, linked vocabulary videos, morphology, hierarchical verbal stems (Qal, Niphal, Piel…), clickable related roots, place maps, and Bible-wide Occurrences search.',
     selector: '.study-panel',
   },
   {

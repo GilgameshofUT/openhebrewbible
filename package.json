@@ -2,7 +2,7 @@
   "name": "open-hebrew-bible",
   "version": "0.1.0",
   "license": "MIT",
-  "description": "A Hebrew-first reader for the Tanakh with morphology, BDB lexicon, and linked study resources.",
+  "description": "A Hebrew-first reader for the Tanakh with morphology, the OSHB Hebrew Lexicon, and linked study resources.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

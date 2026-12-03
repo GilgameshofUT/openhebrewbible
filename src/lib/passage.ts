@@ -51,12 +51,12 @@ export function verseTitle(book: Book, chapter: number, verse: number): string {
 export function passageDescription(book: Book, chapter: number): string {
   return (
     `Read ${book.name} ${chapter} in Hebrew with clickable morphology, ` +
-    `BDB lexicon entries, English translations, chapter audio and manuscript links.`
+    `the OSHB Hebrew Lexicon, English translations, chapter audio and manuscript links.`
   )
 }
 
 /** Search-result description for a single-verse link page. */
 export function verseDescription(book: Book, chapter: number, verse: number, english?: string): string {
   const snippet = english ? ` "${english.slice(0, 140)}${english.length > 140 ? '…' : ''}"` : ''
-  return `Read ${book.name} ${chapter}:${verse} in Hebrew with clickable morphology and BDB lexicon.${snippet}`
+  return `Read ${book.name} ${chapter}:${verse} in Hebrew with clickable morphology and the OSHB Hebrew Lexicon.${snippet}`
 }

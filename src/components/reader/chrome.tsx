@@ -38,7 +38,7 @@ function AboutModal({ onClose }: { onClose: () => void }) {
           </li>
           <li>
             <strong>Lexicon</strong>
-            <span>Brown-Driver-Briggs Hebrew and English Lexicon (1906, public domain), machine-readable encoding by Open Scriptures · <a href="https://github.com/openscriptures/HebrewLexicon" target="_blank" rel="noreferrer">openscriptures/HebrewLexicon</a> · CC BY 4.0</span>
+            <span>The OSHB Hebrew Lexicon (Open Scriptures Hebrew Lexicon) · <a href="https://github.com/openscriptures/HebrewLexicon" target="_blank" rel="noreferrer">openscriptures/HebrewLexicon</a> · CC BY 4.0</span>
           </li>
           <li>
             <strong>Translations</strong>

@@ -107,7 +107,7 @@ describe('SiteTour', () => {
 
     // Step 4: Lexicon & Occurrence Search
     fireEvent.click(screen.getByRole('button', { name: 'Next →' }))
-    expect(screen.getByRole('dialog').textContent).toContain('Explore morphology, BDB senses, roots & Bible-wide search')
+    expect(screen.getByRole('dialog').textContent).toContain('Explore morphology, lexicon senses, roots & Bible-wide search')
     fireEvent.click(screen.getByRole('button', { name: 'Select another word' }))
     expect(onSelectSampleWord).toHaveBeenCalledTimes(1)
     fireEvent.click(screen.getByRole('button', { name: /Search all occurrences/ }))

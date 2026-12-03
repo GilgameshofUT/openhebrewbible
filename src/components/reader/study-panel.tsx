@@ -21,9 +21,9 @@ export function mapLinkUrl(place: GeoPlace) {
 }
 
 /**
- * Renders the BDB sense tree as an outline. Verb entries group senses by
- * verbal stem, so a stem heading may carry no text of its own and exist only
- * to label the numbered senses nested beneath it.
+ * Renders the OSHB Hebrew Lexicon sense tree as an outline. Verb entries group
+ * senses by verbal stem, so a stem heading may carry no text of its own and
+ * exist only to label the numbered senses nested beneath it.
  */
 function SenseList({ senses, depth = 0 }: { senses: LexiconSense[]; depth?: number }) {
   return (
@@ -166,7 +166,7 @@ export function StudyPanel({
 
       {entry.senses?.length ? (
         <div className="study-section senses">
-          <span className="label">BDB senses</span>
+          <span className="label">OSHB lexicon senses</span>
           <SenseList senses={entry.senses} />
         </div>
       ) : null}
