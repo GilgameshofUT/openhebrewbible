@@ -247,6 +247,51 @@ server {
     gzip_types application/json application/javascript text/css;
     gzip_min_length 1024;
 
+    # Vocabulary Builder PWA (built from openhebrewbible-vocab/app/dist)
+    location = /vocab {
+        return 301 /vocab/;
+    }
+
+    location = /vocab/ {
+        alias /var/www/openhebrewbible-vocab/index.html;
+        add_header Cache-Control "no-cache";
+    }
+
+    location = /vocab/index.html {
+        alias /var/www/openhebrewbible-vocab/index.html;
+        add_header Cache-Control "no-cache";
+    }
+
+    location = /vocab/sw.js {
+        alias /var/www/openhebrewbible-vocab/sw.js;
+        add_header Cache-Control "no-cache";
+    }
+
+    location = /vocab/registerSW.js {
+        alias /var/www/openhebrewbible-vocab/registerSW.js;
+        add_header Cache-Control "no-cache";
+    }
+
+    location = /vocab/manifest.webmanifest {
+        alias /var/www/openhebrewbible-vocab/manifest.webmanifest;
+        add_header Cache-Control "no-cache";
+    }
+
+    location ^~ /vocab/assets/ {
+        alias /var/www/openhebrewbible-vocab/assets/;
+        add_header Cache-Control "public, max-age=31536000, immutable";
+    }
+
+    location ^~ /vocab/media/ {
+        alias /var/www/openhebrewbible-vocab/media/;
+        add_header Cache-Control "public, max-age=3600, s-maxage=86400";
+    }
+
+    location ^~ /vocab/ {
+        alias /var/www/openhebrewbible-vocab/;
+        try_files $uri $uri/ /vocab/index.html;
+    }
+
     location / {
         proxy_pass http://127.0.0.1:3000;
         proxy_http_version 1.1;

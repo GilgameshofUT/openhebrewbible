@@ -1,10 +1,12 @@
 'use client'
 
-import type { GeoPlace, LexiconEntry, LexiconSense, Word } from '@/data/tanakh'
+import { useEffect, useRef, useState } from 'react'
+import type { GeoPlace, LexiconEntry, LexiconSense, PublicLexiconEntry, PublicLexiconSection, Word } from '@/data/tanakh'
 import { PlaceMap } from './place-map'
 import type { NoteResource } from './types'
 
 type Relationship = NonNullable<LexiconEntry['lexicalRelationships']>[number]
+type LexiconTab = 'oshb' | 'modern'
 
 /**
  * Keyless Google Maps embed for a coordinate pair. lonlat is stored as
@@ -41,9 +43,74 @@ function SenseList({ senses, depth = 0 }: { senses: LexiconSense[]; depth?: numb
   )
 }
 
+function PublicSenseTree({ sections, entryId }: { sections: PublicLexiconSection[]; entryId: number }) {
+  const [expanded, setExpanded] = useState<Record<string, boolean>>({})
+
+  useEffect(() => {
+    setExpanded({})
+  }, [entryId])
+
+  if (!sections.length) return null
+
+  return (
+    <div className="public-sense-tree">
+      {sections.map((section, secIndex) => (
+        <div key={`${section.label || 'default'}-${secIndex}`} className="public-sense-section">
+          {section.label ? (
+            <div className="public-sense-stem">
+              <span className="sense-stem">{section.label}</span>
+              {section.is_conjectural ? <span className="public-sense-note">conjectural</span> : null}
+            </div>
+          ) : null}
+          {section.summary ? <p className="public-sense-summary">{section.summary}</p> : null}
+          {section.senses.length ? (
+            <ol className="sense-list">
+              {section.senses.map((sense, senseIndex) => {
+                const subKey = `${secIndex}-${sense.number || senseIndex}`
+                const isOpen = Boolean(expanded[subKey])
+                return (
+                  <li key={subKey}>
+                    {sense.number ? <span className="sense-number">{sense.number}.</span> : null}
+                    {sense.condition ? <span className="public-sense-cond">{sense.condition}: </span> : null}
+                    {sense.gloss ? <span className="sense-text">{sense.gloss}</span> : null}
+                    {sense.sub_senses.length > 0 ? (
+                      <>
+                        <button
+                          type="button"
+                          className="public-subsense-toggle"
+                          aria-expanded={isOpen}
+                          onClick={() => setExpanded((prev) => ({ ...prev, [subKey]: !prev[subKey] }))}
+                        >
+                          {isOpen ? 'Hide' : `+${sense.sub_senses.length}`} detail{sense.sub_senses.length === 1 ? '' : 's'}
+                        </button>
+                        {isOpen ? (
+                          <ol className="sense-list nested">
+                            {sense.sub_senses.map((sub, subIndex) => (
+                              <li key={`${subKey}-${sub.label || subIndex}`}>
+                                {sub.label ? <span className="sense-number">{sub.label}.</span> : null}
+                                {sub.condition ? <span className="public-sense-cond">{sub.condition}: </span> : null}
+                                <span className="sense-text">{sub.gloss}</span>
+                              </li>
+                            ))}
+                          </ol>
+                        ) : null}
+                      </>
+                    ) : null}
+                  </li>
+                )
+              })}
+            </ol>
+          ) : null}
+        </div>
+      ))}
+    </div>
+  )
+}
+
 export function StudyPanel({
   word,
   entry,
+  publicEntry,
   loading,
   lemmaNotes,
   places,
@@ -55,6 +122,7 @@ export function StudyPanel({
 }: {
   word: Word | null
   entry: LexiconEntry | undefined
+  publicEntry?: PublicLexiconEntry
   loading: boolean
   lemmaNotes: NoteResource[]
   places: GeoPlace[]
@@ -64,6 +132,51 @@ export function StudyPanel({
   onSelectRelationship: (relationship: Relationship) => void
   onStartTour?: () => void
 }) {
+  const [lexiconTab, setLexiconTab] = useState<LexiconTab>('oshb')
+  const [playingAudio, setPlayingAudio] = useState(false)
+  const wordAudioRef = useRef<HTMLAudioElement | null>(null)
+
+  useEffect(() => {
+    try {
+      const saved = window.localStorage.getItem('web-tanakh-lexicon-tab')
+      if (saved === 'oshb' || saved === 'modern') setLexiconTab(saved)
+    } catch { /* ignore storage errors */ }
+  }, [])
+
+  useEffect(() => {
+    const el = wordAudioRef.current
+    if (el) {
+      el.pause()
+      el.currentTime = 0
+    }
+    setPlayingAudio(false)
+    return () => {
+      if (wordAudioRef.current) {
+        wordAudioRef.current.pause()
+        wordAudioRef.current = null
+      }
+    }
+  }, [word?.id, publicEntry?.id])
+
+  function chooseTab(next: LexiconTab) {
+    setLexiconTab(next)
+    try { window.localStorage.setItem('web-tanakh-lexicon-tab', next) } catch { /* ignore */ }
+  }
+
+  function playWordAudio() {
+    if (!publicEntry?.audio) return
+    const src = `/vocab/media/audio/halot_${publicEntry.id}_word.mp3`
+    if (wordAudioRef.current) {
+      wordAudioRef.current.pause()
+      wordAudioRef.current.currentTime = 0
+    }
+    const audio = new Audio(src)
+    wordAudioRef.current = audio
+    audio.onended = () => setPlayingAudio(false)
+    audio.onerror = () => setPlayingAudio(false)
+    setPlayingAudio(true)
+    void audio.play().catch(() => setPlayingAudio(false))
+  }
   if (!word) {
     return (
       <aside className="study-panel" aria-live="polite">
@@ -111,6 +224,8 @@ export function StudyPanel({
     )
   }
 
+  const activeTab: LexiconTab = publicEntry ? lexiconTab : 'oshb'
+
   return (
     <aside className="study-panel" aria-live="polite">
       <div className="panel-kicker">
@@ -132,7 +247,20 @@ export function StudyPanel({
       ) : null}
 
       <div className="study-head">
-        <h2 lang="he">{entry.headword}</h2>
+        <div className="study-head-row">
+          <h2 lang="he">{entry.headword}</h2>
+          {publicEntry?.audio ? (
+            <button
+              type="button"
+              className={playingAudio ? 'word-audio-button playing' : 'word-audio-button'}
+              onClick={playWordAudio}
+              aria-label={`Pronounce ${entry.headword}`}
+              title="Pronounce word"
+            >
+              ▶
+            </button>
+          ) : null}
+        </div>
         <p>{entry.transliteration}</p>
       </div>
 
@@ -142,50 +270,113 @@ export function StudyPanel({
         </div>
       )}
 
-      <div className="study-section entry-meta">
-        <div><span className="label">Gloss</span><strong>{entry.gloss}</strong></div>
-        {entry.partOfSpeech?.length ? (
-          <div><span className="label">Part of speech</span><strong>{entry.partOfSpeech.join(' · ')}</strong></div>
-        ) : null}
-      </div>
-
       <div className="study-section">
         <span className="label">Morphology</span>
         <strong>{word.morphologyLabel}</strong>
         <code>{word.morphology}</code>
       </div>
 
-      {/* The gloss above is the short form; show the fuller definition only
-          when it actually says more. */}
-      {entry.definition && entry.definition !== entry.gloss ? (
-        <div className="study-section definition">
-          <span className="label">Definition</span>
-          <p>{entry.definition}</p>
+      {publicEntry ? (
+        <div className="lexicon-tabs" role="tablist" aria-label="Lexicon source">
+          <button
+            type="button"
+            role="tab"
+            className={activeTab === 'oshb' ? 'lexicon-tab selected' : 'lexicon-tab'}
+            aria-selected={activeTab === 'oshb'}
+            onClick={() => chooseTab('oshb')}
+          >
+            OSHB Lexicon
+          </button>
+          <button
+            type="button"
+            role="tab"
+            className={activeTab === 'modern' ? 'lexicon-tab selected' : 'lexicon-tab'}
+            aria-selected={activeTab === 'modern'}
+            onClick={() => chooseTab('modern')}
+          >
+            Modern
+          </button>
         </div>
       ) : null}
 
-      {entry.senses?.length ? (
-        <div className="study-section senses">
-          <span className="label">OSHB lexicon senses</span>
-          <SenseList senses={entry.senses} />
-        </div>
-      ) : null}
-
-      {entry.etymology ? (
-        <div className="study-section">
-          <span className="label">Lexical relationship</span>
-          {entry.lexicalRelationships?.length ? (
-            <div className="relationship-list">
-              {entry.lexicalRelationships.map((relationship) => (
-                <button type="button" key={relationship.id} onClick={() => onSelectRelationship(relationship)}>
-                  <strong lang="he">{relationship.headword}</strong>
-                  <span>{relationship.transliteration} · {relationship.gloss}</span>
-                </button>
-              ))}
+      {activeTab === 'modern' && publicEntry ? (
+        <div role="tabpanel" aria-label="Modern lexicon">
+          <div className="study-section entry-meta">
+            <div className="public-lexicon-head">
+              <span className="label">Lexical entry</span>
+              <strong>
+                {publicEntry.hnum ? <span className="public-hnum">{publicEntry.hnum} </span> : null}
+                <bdi lang="he" dir="rtl">{publicEntry.hw}</bdi>
+              </strong>
             </div>
-          ) : <p className="metadata-text">No related entries listed.</p>}
+            {publicEntry.pos ? (
+              <div><span className="label">Part of speech</span><strong>{publicEntry.pos}</strong></div>
+            ) : null}
+          </div>
+
+          {publicEntry.def ? (
+            <div className="study-section definition">
+              <span className="label">Overview</span>
+              <p>{publicEntry.def}</p>
+            </div>
+          ) : null}
+
+          {publicEntry.sections.length > 0 ? (
+            <div className="study-section senses">
+              <span className="label">Senses</span>
+              <PublicSenseTree sections={publicEntry.sections} entryId={publicEntry.id} />
+            </div>
+          ) : null}
+
+          <div className="study-section">
+            {/* eslint-disable-next-line @next/next/no-html-link-for-pages -- /vocab/ is a static PWA served outside Next.js */}
+            <a className="public-vocab-link" href="/vocab/#/study">
+              Open in Vocabulary Builder ↗
+            </a>
+          </div>
         </div>
-      ) : null}
+      ) : (
+        <div role="tabpanel" aria-label="OSHB Hebrew Lexicon">
+          <div className="study-section entry-meta">
+            <div><span className="label">Gloss</span><strong>{entry.gloss}</strong></div>
+            {entry.partOfSpeech?.length ? (
+              <div><span className="label">Part of speech</span><strong>{entry.partOfSpeech.join(' · ')}</strong></div>
+            ) : null}
+          </div>
+
+          {/* The gloss above is the short form; show the fuller definition only
+              when it actually says more. */}
+          {entry.definition && entry.definition !== entry.gloss ? (
+            <div className="study-section definition">
+              <span className="label">Definition</span>
+              <p>{entry.definition}</p>
+            </div>
+          ) : null}
+
+          {entry.senses?.length ? (
+            <div className="study-section senses">
+              <span className="label">OSHB lexicon senses</span>
+              <SenseList senses={entry.senses} />
+            </div>
+          ) : null}
+
+          {entry.etymology ? (
+            <div className="study-section">
+              <span className="label">Lexical relationship</span>
+              {entry.lexicalRelationships?.length ? (
+                <div className="relationship-list">
+                  {entry.lexicalRelationships.map((relationship) => (
+                    <button type="button" key={relationship.id} onClick={() => onSelectRelationship(relationship)}>
+                      <strong lang="he">{relationship.headword}</strong>
+                      <span>{relationship.transliteration} · {relationship.gloss}</span>
+                    </button>
+                  ))}
+                </div>
+              ) : <p className="metadata-text">No related entries listed.</p>}
+            </div>
+          ) : null}
+        </div>
+      )}
 
       <div className="study-section">
         <span className="label">Occurrences</span>

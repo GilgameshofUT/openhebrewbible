@@ -351,3 +351,23 @@ button.chapter-places-label:hover, button.chapter-places-label:focus-visible { c
 .tour-next { border: 1px solid var(--maroon); border-radius: 3px; padding: 6px 13px; background: var(--maroon); color: var(--white); font: 11px Arial, sans-serif; cursor: pointer; }
 .tour-next:hover, .tour-next:focus-visible { border-color: var(--ink); background: var(--ink); }
 @media (max-width: 640px) { .tour-card { top: auto !important; left: 12px !important; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); width: auto; } }
+
+/* Vocabulary link, word audio button, and dual-lexicon tabs in StudyPanel. */
+.vocab-nav-link { text-decoration: none; display: inline-flex; align-items: center; }
+.study-head-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.word-audio-button { flex: 0 0 auto; width: 30px; height: 30px; border: 1px solid #cdbba8; border-radius: 50%; background: var(--paper); color: var(--maroon); font: 11px Arial, sans-serif; display: grid; place-items: center; padding-left: 2px; }
+.word-audio-button:hover, .word-audio-button:focus-visible, .word-audio-button.playing { border-color: var(--maroon); background: #ead3d0; }
+.lexicon-tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-bottom: 1px solid var(--line); margin-top: 2px; }
+.lexicon-tab { border: 0; border-bottom: 2px solid transparent; padding: 10px 8px; background: transparent; color: var(--muted); font: 11px Arial, sans-serif; letter-spacing: .08em; text-transform: uppercase; text-align: center; }
+.lexicon-tab:hover, .lexicon-tab:focus-visible { color: var(--maroon); }
+.lexicon-tab.selected { color: var(--maroon); border-bottom-color: var(--maroon); font-weight: 700; }
+.public-lexicon-head strong { font-family: 'Ezra SIL', 'Times New Roman', serif; font-size: 26px; }
+.public-sense-tree { display: grid; gap: 12px; }
+.public-sense-section { display: grid; gap: 6px; }
+.public-sense-stem { display: flex; align-items: center; gap: 8px; }
+.public-sense-note { color: var(--muted); font: 10px Arial, sans-serif; font-style: italic; }
+.public-sense-summary { margin: 0; color: #4f4740; font-size: 14px; line-height: 1.45; }
+.public-sense-cond { color: var(--muted); font-style: italic; }
+.public-subsense-toggle { display: inline-block; margin-left: 6px; border: 0; padding: 0; background: transparent; color: var(--maroon); font: 10px Arial, sans-serif; text-decoration: underline; }
+.public-vocab-link { color: var(--maroon); font: 12px Arial, sans-serif; text-decoration: none; }
+.public-vocab-link:hover, .public-vocab-link:focus-visible { text-decoration: underline; }

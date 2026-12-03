@@ -40,6 +40,37 @@ export type LexiconEntry = {
   references: string[]
 }
 
+export type PublicLexiconSubSense = {
+  label: string
+  condition: string
+  gloss: string
+}
+
+export type PublicLexiconSense = {
+  number: string
+  condition: string
+  gloss: string
+  sub_senses: PublicLexiconSubSense[]
+}
+
+export type PublicLexiconSection = {
+  label: string
+  kind: 'default' | 'section' | 'stem'
+  is_conjectural: boolean
+  summary: string
+  senses: PublicLexiconSense[]
+}
+
+export type PublicLexiconEntry = {
+  id: number
+  hw: string
+  hnum: string
+  pos: string
+  def: string
+  audio: boolean
+  sections: PublicLexiconSection[]
+}
+
 export type WordSegmentKind = 'normal' | 'large' | 'small' | 'suspended'
 export type WordSegment = { text: string; kind: WordSegmentKind }
 
@@ -122,12 +153,17 @@ export async function loadChapter(bookId: string, chapter: number, translation: 
   }))
 }
 
-/** Fetches the full BDB entry for a selected word on demand. */
-export async function loadLexiconEntry(id: string): Promise<LexiconEntry | undefined> {
-  const response = await fetch(`/api/lexicon?id=${encodeURIComponent(id)}`)
-  if (!response.ok) return undefined
-  const data = await response.json() as { entry?: LexiconEntry }
-  return data.entry
+/** Fetches the OSHB Hebrew Lexicon entry (and matching modern lexicon entry) for a selected word on demand. */
+export async function loadLexiconEntry(
+  id: string,
+  wordId?: string,
+): Promise<{ entry?: LexiconEntry; publicEntry?: PublicLexiconEntry }> {
+  const query = wordId
+    ? `/api/lexicon?id=${encodeURIComponent(id)}&wordId=${encodeURIComponent(wordId)}`
+    : `/api/lexicon?id=${encodeURIComponent(id)}`
+  const response = await fetch(query)
+  if (!response.ok) return {}
+  return await response.json() as { entry?: LexiconEntry; publicEntry?: PublicLexiconEntry }
 }
 
 /** Places linked to a lexicon entry, for the word-study panel. */

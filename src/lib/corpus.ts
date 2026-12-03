@@ -73,6 +73,42 @@ export type CitationMap = { jewishToChristian: Record<string, { book: string; ch
 /** entryId -> [bookId, chapter, verse][] */
 export type OccurrenceIndex = Record<string, Array<[string, number, number]>>
 
+export type PublicLexiconSubSense = {
+  label: string
+  condition: string
+  gloss: string
+}
+
+export type PublicLexiconSense = {
+  number: string
+  condition: string
+  gloss: string
+  sub_senses: PublicLexiconSubSense[]
+}
+
+export type PublicLexiconSection = {
+  label: string
+  kind: 'default' | 'section' | 'stem'
+  is_conjectural: boolean
+  summary: string
+  senses: PublicLexiconSense[]
+}
+
+export type PublicLexiconEntry = {
+  id: number
+  hw: string
+  hnum: string
+  pos: string
+  def: string
+  audio: boolean
+  sections: PublicLexiconSection[]
+}
+
+export type VocabWordMap = {
+  byLexiconId: Record<string, number>
+  byWordId: Record<string, number>
+}
+
 export type ExternalResource = {
   id: string
   provider: string
@@ -193,6 +229,24 @@ export const getGeocodingGeometry = memoize(() =>
 export const getExternalCatalog = memoizeByKey<{ resources: ExternalResource[] }>((name) =>
   readJson<{ resources: ExternalResource[] }>(join(external, name)),
 )
+
+export const getPublicLexicon = memoize(() =>
+  readJson<Record<string, PublicLexiconEntry>>(join(external, 'public-lexicon.json')),
+)
+
+export const getVocabWordMap = memoize(() =>
+  readJson<VocabWordMap>(join(external, 'vocab-word-map.json')),
+)
+
+export async function getPublicLexiconForWord(
+  lexiconId: string,
+  wordId?: string | null,
+): Promise<PublicLexiconEntry | undefined> {
+  const [lexicon, wordMap] = await Promise.all([getPublicLexicon(), getVocabWordMap()])
+  const aid = (wordId ? wordMap.byWordId[wordId] : undefined) ?? wordMap.byLexiconId[lexiconId]
+  if (aid == null) return undefined
+  return lexicon[String(aid)]
+}
 
 type TranslationBook = { book: string; chapters: Array<{ chapter: string; verses: Array<{ verse: string; text: string }> }> }
 

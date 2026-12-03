@@ -105,6 +105,8 @@ export function TopBar({
           </div>
         </div>
         <div className="top-actions">
+          {/* eslint-disable-next-line @next/next/no-html-link-for-pages -- /vocab/ is a static PWA served outside Next.js */}
+          <a className="tour-button vocab-nav-link" href="/vocab/">Vocabulary</a>
           <button type="button" className="tour-button" onClick={onStartTour}>Site tour</button>
           <button type="button" className="about-button" onClick={() => setAboutOpen(true)}>About the sources</button>
           <a className="social-link" href={REPO_URL} target="_blank" rel="noreferrer" aria-label="Open Hebrew Bible on GitHub"><GitHubIcon /></a>

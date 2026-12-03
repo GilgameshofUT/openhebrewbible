@@ -1,7 +1,7 @@
 'use client'
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { books, findBook, getBookById, loadChapter, loadLexiconEntry, loadPlacesForLexicon, parseReference, type Book, type GeoPlace, type LexiconEntry, type Verse, type Word } from '@/data/tanakh'
+import { books, findBook, getBookById, loadChapter, loadLexiconEntry, loadPlacesForLexicon, parseReference, type Book, type GeoPlace, type LexiconEntry, type PublicLexiconEntry, type Verse, type Word } from '@/data/tanakh'
 import { parseVerseHash, passagePath, passageTitle, versePath, verseTitle } from '@/lib/passage'
 import { ChapterResources } from './chapter-resources'
 import { ContextBar, NavigationDrawer, ReaderToolbar, TopBar } from './chrome'
@@ -37,6 +37,7 @@ export default function Reader({
 
   const [selectedWord, setSelectedWord] = useState<Word | null>(null)
   const [selectedEntry, setSelectedEntry] = useState<LexiconEntry | null>(null)
+  const [selectedPublicEntry, setSelectedPublicEntry] = useState<PublicLexiconEntry | null>(null)
   const [selectedPlaces, setSelectedPlaces] = useState<GeoPlace[]>([])
   const [entryLoading, setEntryLoading] = useState(false)
   // Guards against a slow lexicon fetch resolving after a newer selection.
@@ -186,12 +187,13 @@ export default function Reader({
     return () => { active = false }
   }, [book.id, chapter, translation])
 
-  const loadEntry = useCallback((id: string, request?: number) => {
+  const loadEntry = useCallback((id: string, request?: number, wordId?: string) => {
     const guard = request ?? ++entryRequestRef.current
     setEntryLoading(true)
-    void loadLexiconEntry(id).then((entry) => {
+    void loadLexiconEntry(id, wordId).then(({ entry, publicEntry }) => {
       if (entryRequestRef.current === guard) {
         setSelectedEntry(entry ?? null)
+        setSelectedPublicEntry(publicEntry ?? null)
         setEntryLoading(false)
       }
     })
@@ -209,7 +211,7 @@ export default function Reader({
     setSelectedWord(targetWord)
     if (targetWord.lexiconId) {
       const request = ++entryRequestRef.current
-      loadEntry(targetWord.lexiconId, request)
+      loadEntry(targetWord.lexiconId, request, targetWord.id)
       void loadPlacesForLexicon(targetWord.lexiconId).then((places) => {
         if (entryRequestRef.current === request) setSelectedPlaces(places)
       })
@@ -271,12 +273,13 @@ export default function Reader({
     const request = ++entryRequestRef.current
     setSelectedWord(word)
     setSelectedEntry(null)
+    setSelectedPublicEntry(null)
     setSelectedPlaces([])
     setOccurrencesOpen(false)
     setOccurrences([])
     void loadLemmaNotes(word.lexiconId)
     if (word.lexiconId) {
-      loadEntry(word.lexiconId, request)
+      loadEntry(word.lexiconId, request, word.id)
       void loadPlacesForLexicon(word.lexiconId).then((places) => {
         if (entryRequestRef.current === request) setSelectedPlaces(places)
       })
@@ -292,6 +295,7 @@ export default function Reader({
     setMenuOpen(false)
     setSelectedWord(null)
     setSelectedEntry(null)
+    setSelectedPublicEntry(null)
     setSelectedPlaces([])
     setOccurrencesOpen(false)
   }
@@ -315,6 +319,7 @@ export default function Reader({
     if (parsed.book.id !== book.id || parsed.chapter !== chapter) setVerses([])
     setSelectedWord(null)
     setSelectedEntry(null)
+    setSelectedPublicEntry(null)
     setSelectedPlaces([])
     setOccurrencesOpen(false)
     setPendingReference({ bookId: parsed.book.id, chapter: parsed.chapter, verse: parsed.verse })
@@ -336,6 +341,7 @@ export default function Reader({
     setHighlightedVerse(occurrence.verse)
     setVerses([])
     setSelectedEntry(null)
+    setSelectedPublicEntry(null)
     setPendingOccurrence(occurrence)
     setOccurrencesOpen(false)
   }
@@ -357,6 +363,7 @@ export default function Reader({
       lexiconId: relationship.id,
     })
     setSelectedEntry(null)
+    setSelectedPublicEntry(null)
     setSelectedPlaces([])
     setOccurrences([])
     setOccurrencesOpen(false)
@@ -453,6 +460,7 @@ export default function Reader({
         <StudyPanel
           word={selectedWord}
           entry={selectedLexicon ?? undefined}
+          publicEntry={selectedPublicEntry ?? undefined}
           loading={entryLoading}
           lemmaNotes={lemmaNotes}
           places={selectedPlaces}
@@ -460,6 +468,7 @@ export default function Reader({
           onDismiss={() => {
             setSelectedWord(null)
             setSelectedEntry(null)
+            setSelectedPublicEntry(null)
             setSelectedPlaces([])
           }}
           onOpenOccurrences={openOccurrences}
