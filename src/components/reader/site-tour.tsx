@@ -32,7 +32,7 @@ const STEPS: TourStep[] = [
   {
     id: 'qere',
     kicker: 'Ketiv & Qere',
-    title: 'Sefaria-style brackets with live toggles',
+    title: 'Traditional brackets with live toggles',
     description:
       'Traditional scribal differences appear inline: written (ketiv) in parentheses and read [qere] in square brackets. Toggle either off anytime for clean Qere reading or consonantal Ketiv study.',
     selector: '#verse-jer-2-33 .word.has-qere, .word.has-qere, .qere-toggles',

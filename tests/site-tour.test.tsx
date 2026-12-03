@@ -88,7 +88,7 @@ describe('SiteTour', () => {
 
     // Step 3: Ketiv / Qere
     fireEvent.click(screen.getByRole('button', { name: 'Next →' }))
-    expect(screen.getByRole('dialog').textContent).toContain('Sefaria-style brackets with live toggles')
+    expect(screen.getByRole('dialog').textContent).toContain('Traditional brackets with live toggles')
     fireEvent.click(screen.getByRole('button', { name: /Ketiv \( \): On/ }))
     expect(onToggleKetiv).toHaveBeenCalledTimes(1)
     fireEvent.click(screen.getByRole('button', { name: /Qere \[ \]: On/ }))

@@ -46,7 +46,7 @@ const qereVerse: Verse = {
 }
 
 describe('ketiv and qere display', () => {
-  it('defaults to Sefaria-style (ketiv) [qere] inline display', () => {
+  it('defaults to traditional (ketiv) [qere] inline display', () => {
     const { container } = render(
       <HebrewVerse
         verse={qereVerse}
