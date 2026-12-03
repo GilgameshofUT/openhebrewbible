@@ -30,6 +30,7 @@ export type NoteResource = {
 }
 
 export type EnglishMode = 'hidden' | 'beneath' | 'parallel'
+export type QereDisplay = { showKetiv: boolean; showQere: boolean }
 export type { TranslationId } from '@/lib/translations'
 
 /** Mechon Mamre entries are plain audio files; everything else is a SoundCloud embed. */

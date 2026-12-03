@@ -9,7 +9,7 @@ import { ImageViewer, NoteModal, OccurrencesModal } from './modals'
 import { ParallelView, PassageView } from './passage'
 import { ChapterPlaces } from './places-bar'
 import { StudyPanel } from './study-panel'
-import type { EnglishMode, NoteResource, Occurrence, PendingReference, TranslationId } from './types'
+import type { EnglishMode, NoteResource, Occurrence, PendingReference, QereDisplay, TranslationId } from './types'
 import { useAudio } from './use-audio'
 import { useKaraoke } from './use-karaoke'
 import { useNotes } from './use-notes'
@@ -63,6 +63,38 @@ export default function Reader({
 
   const [englishMode, setEnglishMode] = useState<EnglishMode>('hidden')
   const [translation, setTranslation] = useState<TranslationId>('jps')
+  const [qereDisplay, setQereDisplay] = useState<QereDisplay>({ showKetiv: true, showQere: true })
+
+  useEffect(() => {
+    try {
+      const saved = window.localStorage.getItem('web-tanakh-qere-display')
+      if (!saved) return
+      const parsed = JSON.parse(saved) as Partial<QereDisplay>
+      const showKetiv = typeof parsed.showKetiv === 'boolean' ? parsed.showKetiv : true
+      const showQere = typeof parsed.showQere === 'boolean' ? parsed.showQere : true
+      if (showKetiv || showQere) setQereDisplay({ showKetiv, showQere })
+    } catch { /* ignore malformed storage */ }
+  }, [])
+
+  const updateQereDisplay = useCallback((updater: (prev: QereDisplay) => QereDisplay) => {
+    setQereDisplay((prev) => {
+      const next = updater(prev)
+      try { window.localStorage.setItem('web-tanakh-qere-display', JSON.stringify(next)) } catch { /* ignore */ }
+      return next
+    })
+  }, [])
+
+  const toggleKetiv = useCallback(() => {
+    updateQereDisplay((prev) => prev.showKetiv && !prev.showQere
+      ? { showKetiv: false, showQere: true }
+      : { showKetiv: !prev.showKetiv, showQere: prev.showQere })
+  }, [updateQereDisplay])
+
+  const toggleQere = useCallback(() => {
+    updateQereDisplay((prev) => prev.showQere && !prev.showKetiv
+      ? { showKetiv: true, showQere: false }
+      : { showKetiv: prev.showKetiv, showQere: !prev.showQere })
+  }, [updateQereDisplay])
 
   const audio = useAudio(book.id, chapter)
   const { activeWordId, words } = useKaraoke(audio.frame, audio.nativeAudio, audio.open, audio.active, book.id, chapter)
@@ -342,6 +374,8 @@ export default function Reader({
     translation,
     selectedWordId: selectedWord?.id,
     activeWordId,
+    showKetiv: qereDisplay.showKetiv,
+    showQere: qereDisplay.showQere,
     highlightedVerse,
     copiedVerse,
     onCopyVerseLink: copyVerseLink,
@@ -381,6 +415,9 @@ export default function Reader({
         setEnglishMode={setEnglishMode}
         translation={translation}
         setTranslation={setTranslation}
+        qereDisplay={qereDisplay}
+        onToggleKetiv={toggleKetiv}
+        onToggleQere={toggleQere}
       />
 
       <ChapterResources chapterNotes={chapterNotes} renderNoteButton={renderNoteButton} audio={audio} />

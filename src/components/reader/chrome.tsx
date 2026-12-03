@@ -4,7 +4,7 @@ import { useState } from 'react'
 import { books, type Book, type Division } from '@/data/tanakh'
 import { TRANSLATIONS } from '@/lib/translations'
 import { Modal } from './modal'
-import type { EnglishMode, TranslationId } from './types'
+import type { EnglishMode, QereDisplay, TranslationId } from './types'
 
 const divisions: Division[] = ['Torah', 'Nevi\'im', 'Ketuvim']
 
@@ -198,11 +198,17 @@ export function ReaderToolbar({
   setEnglishMode,
   translation,
   setTranslation,
+  qereDisplay,
+  onToggleKetiv,
+  onToggleQere,
 }: {
   englishMode: EnglishMode
   setEnglishMode: (mode: EnglishMode) => void
   translation: TranslationId
   setTranslation: (translation: TranslationId) => void
+  qereDisplay: QereDisplay
+  onToggleKetiv: () => void
+  onToggleQere: () => void
 }) {
   const modes: Array<[EnglishMode, string]> = [
     ['hidden', 'Hebrew only'],
@@ -222,6 +228,18 @@ export function ReaderToolbar({
             {label}
           </button>
         ))}
+      </div>
+      <div className="toolbar-group qere-toggles" role="group" aria-label="Ketiv and Qere display">
+        <label className="toggle" title="Show written form (ketiv) in parentheses">
+          <input type="checkbox" checked={qereDisplay.showKetiv} onChange={onToggleKetiv} />
+          <span aria-hidden="true" />
+          Ketiv ( )
+        </label>
+        <label className="toggle" title="Show read form (qere) in square brackets">
+          <input type="checkbox" checked={qereDisplay.showQere} onChange={onToggleQere} />
+          <span aria-hidden="true" />
+          Qere [ ]
+        </label>
       </div>
       <div className="toolbar-group">
         <select

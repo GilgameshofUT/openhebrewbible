@@ -13,6 +13,8 @@ type SharedProps = {
   translation: TranslationId
   selectedWordId: string | undefined
   activeWordId: string | undefined
+  showKetiv?: boolean
+  showQere?: boolean
   highlightedVerse?: number | null
   copiedVerse?: number | null
   onCopyVerseLink?: (verseNumber: number) => void
@@ -80,7 +82,7 @@ function VerseLinkButton({
 
 /** Single-column Hebrew reading view, optionally with English beneath. */
 export function PassageView({
-  book, chapter, verses, chapterLoading, translation, selectedWordId, activeWordId, highlightedVerse, copiedVerse, onCopyVerseLink, onSelectWord, verseNotes, onOpenNote, englishMode, verseStarts, onPlayFromVerse,
+  book, chapter, verses, chapterLoading, translation, selectedWordId, activeWordId, showKetiv = true, showQere = true, highlightedVerse, copiedVerse, onCopyVerseLink, onSelectWord, verseNotes, onOpenNote, englishMode, verseStarts, onPlayFromVerse,
 }: SharedProps & { englishMode: EnglishMode }) {
   return (
     <article className="passage" aria-label={`${book.name} chapter ${chapter}`}>
@@ -108,6 +110,8 @@ export function PassageView({
                 verse={verse}
                 selectedWordId={selectedWordId}
                 activeWordId={activeWordId}
+                showKetiv={showKetiv}
+                showQere={showQere}
                 onSelectWord={onSelectWord}
                 notes={verseNotes[String(verse.number)]}
                 onOpenNote={onOpenNote}
@@ -131,7 +135,7 @@ export function PassageView({
 
 /** Two-column Hebrew and English view. */
 export function ParallelView({
-  book, chapter, verses, chapterLoading, translation, selectedWordId, activeWordId, highlightedVerse, copiedVerse, onCopyVerseLink, onSelectWord, verseNotes, onOpenNote, verseStarts, onPlayFromVerse,
+  book, chapter, verses, chapterLoading, translation, selectedWordId, activeWordId, showKetiv = true, showQere = true, highlightedVerse, copiedVerse, onCopyVerseLink, onSelectWord, verseNotes, onOpenNote, verseStarts, onPlayFromVerse,
 }: SharedProps) {
   return (
     <div className="parallel-table" aria-label={`${book.name} chapter ${chapter} parallel text`}>
@@ -157,6 +161,8 @@ export function ParallelView({
                 verse={verse}
                 selectedWordId={selectedWordId}
                 activeWordId={activeWordId}
+                showKetiv={showKetiv}
+                showQere={showQere}
                 onSelectWord={onSelectWord}
                 notes={verseNotes[String(verse.number)]}
                 onOpenNote={onOpenNote}

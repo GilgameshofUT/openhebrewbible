@@ -113,8 +113,14 @@ export function StudyPanel({
 
       {word.qere ? (
         <div className="qere-display">
-          <span className="label">Qere</span>
-          <strong dir="rtl" lang="he">{word.qere}</strong>
+          <div>
+            <span className="label">Qere (read)</span>
+            <strong dir="rtl" lang="he">{word.qere}</strong>
+          </div>
+          <div>
+            <span className="label">Ketiv (written)</span>
+            <strong className="ketiv-value" dir="rtl" lang="he">{word.text}</strong>
+          </div>
         </div>
       ) : null}
 

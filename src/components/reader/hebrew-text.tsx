@@ -12,8 +12,16 @@ export function wordLabel(word: Word) {
     : `${word.lemma}, ${word.morphologyLabel}`
 }
 
-export function wordClass(word: Word, selected: boolean, active: boolean) {
-  return `${selected ? 'word selected-word' : 'word'}${active ? ' active-word' : ''}${word.qere ? ' has-qere' : ''}`
+export function wordClass(
+  word: Word,
+  selected: boolean,
+  active: boolean,
+  showKetiv = true,
+  showQere = true,
+) {
+  const hasInlinePair = Boolean(word.qere && showKetiv && showQere)
+  const hasTooltip = Boolean(word.qere && !showQere)
+  return `${selected ? 'word selected-word' : 'word'}${active ? ' active-word' : ''}${word.qere ? ' has-qere' : ''}${hasInlinePair ? ' has-ketiv-qere' : ''}${hasTooltip ? ' qere-tooltip' : ''}`
 }
 
 const NOTE_KIND_EMOJI: Record<string, string> = {
@@ -65,10 +73,27 @@ function renderWordText(word: Word) {
   ))
 }
 
+function renderWordContent(word: Word, showKetiv: boolean, showQere: boolean) {
+  if (!word.qere) return renderWordText(word)
+  if (showKetiv && showQere) {
+    return (
+      <>
+        <span className="ketiv-form">({renderWordText(word)})</span>
+        {' '}
+        <span className="qere-form">[{word.qere}]</span>
+      </>
+    )
+  }
+  if (showQere) return <span className="qere-form">{word.qere}</span>
+  return <span className="ketiv-form">{renderWordText(word)}</span>
+}
+
 export const HebrewVerse = memo(function HebrewVerse({
   verse,
   selectedWordId,
   activeWordId,
+  showKetiv = true,
+  showQere = true,
   onSelectWord,
   notes,
   onOpenNote,
@@ -76,29 +101,37 @@ export const HebrewVerse = memo(function HebrewVerse({
   verse: Verse
   selectedWordId: string | undefined
   activeWordId: string | undefined
+  showKetiv?: boolean
+  showQere?: boolean
   onSelectWord: (word: Word) => void
   notes: NoteResource[] | undefined
   onOpenNote: (note: NoteResource) => void
 }) {
   if (!verse.words.length) return <>{verse.hebrew}</>
   const hasReversedNun = Boolean(verse.punctuation?.includes('׆'))
+  const lastIndex = verse.words.length - 1
+  const lastWord = verse.words[lastIndex]
+  const renderWord = (word: Word) => (
+    <button
+      key={word.id}
+      className={wordClass(word, selectedWordId === word.id, activeWordId === word.id, showKetiv, showQere)}
+      data-qere={word.qere}
+      onClick={() => onSelectWord(word)}
+      aria-label={wordLabel(word)}
+    >
+      {renderWordContent(word, showKetiv, showQere)}
+    </button>
+  )
   return (
     <>
-      {verse.words.map((word) => (
-        <button
-          key={word.id}
-          className={wordClass(word, selectedWordId === word.id, activeWordId === word.id)}
-          data-qere={word.qere}
-          onClick={() => onSelectWord(word)}
-          aria-label={wordLabel(word)}
-        >
-          {renderWordText(word)}
-        </button>
-      ))}
-      <span className="verse-end-mark" aria-label="sof pasuq">׃</span>
-      {hasReversedNun && (
-        <span className="reversed-nun" aria-label="inverted nun" title="Inverted nun">׆</span>
-      )}
+      {verse.words.slice(0, lastIndex).map(renderWord)}
+      <span className="verse-end-group">
+        {renderWord(lastWord)}
+        <span className="verse-end-mark" aria-label="sof pasuq">׃</span>
+        {hasReversedNun && (
+          <span className="reversed-nun" aria-label="inverted nun" title="Inverted nun">׆</span>
+        )}
+      </span>
       {notes?.map((note) => (
         <span key={note.id}>
           <button

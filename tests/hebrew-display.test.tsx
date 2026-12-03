@@ -8,7 +8,10 @@
  */
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
+import { render } from '@testing-library/react'
 import { describe, expect, it } from 'vitest'
+import { HebrewVerse } from '@/components/reader/hebrew-text'
+import type { Verse } from '@/data/tanakh'
 import { withSofPasuq, plainTranslation, normalizeTranslation } from '@/lib/text'
 
 const css = readFileSync(join(process.cwd(), 'src', 'app', 'globals.css'), 'utf8')
@@ -17,21 +20,112 @@ const hebrewText = readFileSync(join(process.cwd(), 'src', 'components', 'reader
 const readerIndex = readFileSync(join(process.cwd(), 'src', 'components', 'reader', 'index.tsx'), 'utf8')
 const reader = `${hebrewText}\n${readerIndex}`
 
-describe('qere tooltip', () => {
-  it('keeps the ::after rule that renders the tooltip', () => {
-    expect(css).toContain('.word.has-qere::after')
+const qereVerse: Verse = {
+  number: 33,
+  hebrew: 'למדתי׃',
+  english: 'thou hast taught',
+  words: [
+    {
+      id: '24Xjv',
+      text: 'הָרָע֔וֹת',
+      lemma: '7451',
+      morphology: 'HTd/Aafpa',
+      morphologyLabel: 'noun',
+      lexiconId: 'abc',
+    },
+    {
+      id: '24WVH',
+      text: 'למדתי',
+      qere: 'לִמַּ֖דְתְּ',
+      lemma: '3925',
+      morphology: 'HVpp2fs',
+      morphologyLabel: 'verb',
+      lexiconId: 'def',
+    },
+  ],
+}
+
+describe('ketiv and qere display', () => {
+  it('defaults to Sefaria-style (ketiv) [qere] inline display', () => {
+    const { container } = render(
+      <HebrewVerse
+        verse={qereVerse}
+        selectedWordId={undefined}
+        activeWordId={undefined}
+        onSelectWord={() => {}}
+        notes={undefined}
+        onOpenNote={() => {}}
+      />,
+    )
+    const buttons = container.querySelectorAll('button.word')
+    expect(buttons).toHaveLength(2)
+    expect(buttons[1].textContent).toBe('(למדתי) [לִמַּ֖דְתְּ]')
+    expect(buttons[1].className).toContain('has-ketiv-qere')
+    expect(buttons[1].className).not.toContain('qere-tooltip')
   })
 
-  it('drives the tooltip from data-qere, not aria-label', () => {
-    // aria-label is rewritten whenever the accessible name changes; coupling
-    // the tooltip to it is what caused the repeated regressions.
+  it('supports Qere-only and Ketiv-only toggle modes', () => {
+    const { container: qereOnly } = render(
+      <HebrewVerse
+        verse={qereVerse}
+        selectedWordId={undefined}
+        activeWordId={undefined}
+        showKetiv={false}
+        showQere={true}
+        onSelectWord={() => {}}
+        notes={undefined}
+        onOpenNote={() => {}}
+      />,
+    )
+    const qBtn = qereOnly.querySelectorAll('button.word')[1]
+    expect(qBtn.textContent).toBe('לִמַּ֖דְתְּ')
+    expect(qBtn.className).not.toContain('has-ketiv-qere')
+    expect(qBtn.className).not.toContain('qere-tooltip')
+
+    const { container: ketivOnly } = render(
+      <HebrewVerse
+        verse={qereVerse}
+        selectedWordId={undefined}
+        activeWordId={undefined}
+        showKetiv={true}
+        showQere={false}
+        onSelectWord={() => {}}
+        notes={undefined}
+        onOpenNote={() => {}}
+      />,
+    )
+    const kBtn = ketivOnly.querySelectorAll('button.word')[1]
+    expect(kBtn.textContent).toBe('למדתי')
+    expect(kBtn.className).toContain('qere-tooltip')
+    expect(kBtn.getAttribute('data-qere')).toBe('לִמַּ֖דְתְּ')
+  })
+
+  it('keeps reading highlighting active across all Ketiv/Qere display modes', () => {
+    for (const [showKetiv, showQere] of [[true, true], [false, true], [true, false]] as const) {
+      const { container } = render(
+        <HebrewVerse
+          verse={qereVerse}
+          selectedWordId={undefined}
+          activeWordId="24WVH"
+          showKetiv={showKetiv}
+          showQere={showQere}
+          onSelectWord={() => {}}
+          notes={undefined}
+          onOpenNote={() => {}}
+        />,
+      )
+      const btn = container.querySelectorAll('button.word')[1]
+      expect(btn.className).toContain('active-word')
+    }
+    expect(css).toContain('.word.has-ketiv-qere.active-word .qere-form')
+  })
+
+  it('keeps the ::after tooltip rule for Ketiv-only mode, driven by data-qere', () => {
+    expect(css).toContain('.word.has-qere.qere-tooltip::after')
     expect(css).toContain('content: attr(data-qere)')
     expect(css).not.toContain('content: attr(aria-label)')
-  })
-
-  it('reveals the tooltip on hover and keyboard focus', () => {
-    expect(css).toMatch(/\.word\.has-qere:hover::after/)
-    expect(css).toMatch(/\.word\.has-qere:focus-visible::after/)
+    expect(css).toMatch(/\.word\.has-qere\.qere-tooltip:hover::after/)
+    expect(css).toMatch(/\.word\.has-qere\.qere-tooltip:focus-visible::after/)
   })
 
   it('emits data-qere at every word render site', () => {
