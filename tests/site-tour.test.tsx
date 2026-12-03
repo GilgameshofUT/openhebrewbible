@@ -40,7 +40,7 @@ describe('SiteTour', () => {
     expect(startFromStudy).toHaveBeenCalledTimes(1)
   })
 
-  it('walks through all 7 steps and invokes interactive feature actions', () => {
+  it('walks through all 8 steps and invokes interactive feature actions', () => {
     const onClose = vi.fn()
     const setEnglishMode = vi.fn()
     const setTranslation = vi.fn()
@@ -49,6 +49,7 @@ describe('SiteTour', () => {
     const onJumpReference = vi.fn()
     const onSelectSampleWord = vi.fn()
     const onOpenAudio = vi.fn()
+    const onOpenManuscript = vi.fn()
     const setMenuOpen = vi.fn()
 
     render(
@@ -68,6 +69,8 @@ describe('SiteTour', () => {
         onSelectSampleWord={onSelectSampleWord}
         hasSelectedWord={false}
         onOpenAudio={onOpenAudio}
+        hasManuscript
+        onOpenManuscript={onOpenManuscript}
         menuOpen={false}
         setMenuOpen={setMenuOpen}
       />,
@@ -108,11 +111,19 @@ describe('SiteTour', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Open audio player' }))
     expect(onOpenAudio).toHaveBeenCalledTimes(1)
 
-    // Step 6: Resources
+    // Step 6: Manuscripts
     fireEvent.click(screen.getByRole('button', { name: 'Next →' }))
-    expect(screen.getByRole('dialog').textContent).toContain('Leningrad Codex scans, study notes & maps')
+    expect(screen.getByRole('dialog').textContent).toContain('Inspect the 1008 CE Leningrad Codex')
+    fireEvent.click(screen.getByRole('button', { name: 'Open manuscript scan' }))
+    expect(onOpenManuscript).toHaveBeenCalledTimes(1)
 
-    // Step 7: Share & Resume -> Done
+    // Step 7: Biblical Atlas
+    fireEvent.click(screen.getByRole('button', { name: 'Next →' }))
+    expect(screen.getByRole('dialog').textContent).toContain('Explore places mentioned in the chapter')
+    fireEvent.click(screen.getByRole('button', { name: /See Jonah 1 places/ }))
+    expect(onJumpReference).toHaveBeenCalledWith('Jonah 1')
+
+    // Step 8: Share & Resume -> Done
     fireEvent.click(screen.getByRole('button', { name: 'Next →' }))
     expect(screen.getByRole('dialog').textContent).toContain('Direct verse links and saved position')
     fireEvent.click(screen.getByRole('button', { name: 'Done' }))

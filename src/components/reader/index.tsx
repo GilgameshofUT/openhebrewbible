@@ -114,6 +114,7 @@ export default function Reader({
     return map
   }, {}), [verses, verseStartById])
   const { chapterNotes, verseNotes, lemmaNotes, loadLemmaNotes } = useNotes(book.id, chapter)
+  const manuscriptNote = useMemo(() => chapterNotes.find((note) => note.title.startsWith('Manuscript')), [chapterNotes])
   // A passage URL always wins over the stored position; the stored position
   // is only restored on the root page, which passes no initial book.
   useReadingPosition(book, chapter, setBook, setChapter, setPendingReference, initialBookId === undefined)
@@ -492,6 +493,8 @@ export default function Reader({
         onSelectSampleWord={selectSampleWord}
         hasSelectedWord={Boolean(selectedWord)}
         onOpenAudio={() => audio.setOpen(true)}
+        hasManuscript={Boolean(manuscriptNote)}
+        onOpenManuscript={() => { if (manuscriptNote) setNoteOpen(manuscriptNote) }}
         menuOpen={menuOpen}
         setMenuOpen={setMenuOpen}
       />

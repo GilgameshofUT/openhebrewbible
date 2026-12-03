@@ -51,15 +51,23 @@ const STEPS: TourStep[] = [
     title: 'Listen with word-by-word reading highlights',
     description:
       'Play Project 929 or Mechon Mamre recordings (with speed controls on Mechon Mamre), or tap ▶ next to any verse number. Spoken words highlight in gold—including the read [qere] form.',
-    selector: '.chapter-audio, .chapter-resources',
+    selector: '.chapter-audio-controls, .chapter-audio',
   },
   {
-    id: 'resources',
-    kicker: 'Manuscripts, Videos & Places',
-    title: 'Leningrad Codex scans, study notes & maps',
+    id: 'manuscripts',
+    kicker: 'Manuscripts & Study Notes',
+    title: 'Inspect the 1008 CE Leningrad Codex',
     description:
-      'Explore high-resolution Leningrad Codex (1008 CE) page scans, linked grammar & exegesis videos, and clickable Places chips that open biblical geography maps.',
-    selector: '.chapter-places, .chapter-resources',
+      'Open high-resolution folio scans of the Leningrad Codex for the current chapter—click any page to pan and zoom—alongside linked grammar and exegesis videos.',
+    selector: '.chapter-resource-links .manuscript-link, .chapter-resource-links',
+  },
+  {
+    id: 'atlas',
+    kicker: 'Biblical Atlas',
+    title: 'Explore places mentioned in the chapter',
+    description:
+      'Click any Places chip to open an interactive map with identification confidence, modern names, and linked geographical context for every place in the chapter.',
+    selector: '.chapter-place-links, .chapter-places-toggle',
   },
   {
     id: 'links',
@@ -142,6 +150,8 @@ export function SiteTour({
   onSelectSampleWord,
   hasSelectedWord,
   onOpenAudio,
+  hasManuscript,
+  onOpenManuscript,
   menuOpen,
   setMenuOpen,
 }: {
@@ -160,6 +170,8 @@ export function SiteTour({
   onSelectSampleWord: () => void
   hasSelectedWord: boolean
   onOpenAudio: () => void
+  hasManuscript: boolean
+  onOpenManuscript: () => void
   menuOpen: boolean
   setMenuOpen: (open: boolean) => void
 }) {
@@ -205,9 +217,13 @@ export function SiteTour({
     setCardPos(clampPopoverPosition(padded, cardRect?.width ?? 360, cardRect?.height ?? 260))
   }, [open, step.selector])
 
-  // Scroll the highlighted element into view when changing steps.
+  // Scroll the highlighted element into view when changing steps, and expand
+  // collapsed chapter places so the atlas chips themselves are spotlighted.
   useEffect(() => {
     if (!open || typeof window === 'undefined') return
+    if (step.id === 'atlas') {
+      document.querySelector<HTMLButtonElement>('.chapter-places-toggle[aria-expanded="false"]')?.click()
+    }
     const el = findTargetElement(step.selector)
     if (el) {
       const r = el.getBoundingClientRect()
@@ -217,7 +233,7 @@ export function SiteTour({
     }
     const timer = window.setTimeout(measure, 180)
     return () => window.clearTimeout(timer)
-  }, [open, stepIndex, step.selector, book.id, chapter, englishMode, qereDisplay, hasSelectedWord, measure])
+  }, [open, stepIndex, step.id, step.selector, book.id, chapter, englishMode, qereDisplay, hasSelectedWord, measure])
 
   useLayoutEffect(() => {
     measure()
@@ -237,6 +253,7 @@ export function SiteTour({
   useEffect(() => {
     if (!open) return
     const onKeyDown = (event: KeyboardEvent) => {
+      if (document.querySelector('[role="dialog"][aria-modal="true"]')) return
       const tag = (event.target as HTMLElement | null)?.tagName
       if (event.key === 'Escape') {
         event.preventDefault()
@@ -381,10 +398,37 @@ export function SiteTour({
             </button>
           )}
 
-          {step.id === 'resources' && !hasPlacesInView && (
-            <button type="button" className="tour-try-button" onClick={() => jumpToExample('Jonah 1')}>
-              See Jonah 1 (places + scans) →
-            </button>
+          {step.id === 'manuscripts' && (
+            hasManuscript ? (
+              <button type="button" className="tour-try-button" onClick={onOpenManuscript}>
+                Open manuscript scan
+              </button>
+            ) : (
+              <button type="button" className="tour-try-button" onClick={() => jumpToExample('Jonah 1')}>
+                See Jonah 1 manuscript →
+              </button>
+            )
+          )}
+
+          {step.id === 'atlas' && (
+            hasPlacesInView ? (
+              <button
+                type="button"
+                className="tour-try-button"
+                onClick={() => {
+                  document.querySelector<HTMLButtonElement>('.chapter-places-toggle[aria-expanded="false"]')?.click()
+                  window.setTimeout(() => {
+                    document.querySelector<HTMLButtonElement>('.place-chip')?.click()
+                  }, 0)
+                }}
+              >
+                Open place map
+              </button>
+            ) : (
+              <button type="button" className="tour-try-button" onClick={() => jumpToExample('Jonah 1')}>
+                See Jonah 1 places →
+              </button>
+            )
           )}
 
           {step.id === 'links' && (
